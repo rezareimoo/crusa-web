@@ -78,12 +78,10 @@ export default function FreeITEquipmentPickup() {
               Georgia
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
-              <strong>
-                Complimentary IT equipment pickup for businesses and corporate
-                organizations throughout Georgia and the Southeast. Professional,
-                convenient, and free when your project meets location-based
-                minimum volume requirements.
-              </strong>
+              Complimentary IT equipment pickup for businesses and corporate
+              organizations throughout Georgia and the Southeast. Professional,
+              convenient, and free when your project meets location-based
+              minimum volume requirements.
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -106,13 +104,11 @@ export default function FreeITEquipmentPickup() {
                 Effortless IT Equipment Pickup Throughout Georgia
               </h2>
               <p className="text-lg text-gray-600 mb-4">
-                <strong>
-                  We provide complimentary pickup for businesses and corporate
-                  organizations throughout Georgia and Southeast States for all
-                  types of IT equipment, regardless of age or condition. Our
-                  professional team handles the logistics so you can focus on
-                  your business operations.
-                </strong>
+                We provide complimentary pickup for businesses and corporate
+                organizations throughout Georgia and Southeast States for all
+                types of IT equipment, regardless of age or condition. Our
+                professional team handles the logistics so you can focus on
+                your business operations.
               </p>
               <p className="text-sm text-gray-500 mb-8">
                 Complimentary pickup is for businesses and corporate
@@ -170,7 +166,7 @@ export default function FreeITEquipmentPickup() {
           </div>
 
           {/* 3-Step Process Section */}
-          <div className="mb-16 bg-primary-green rounded-2xl p-8 text-white">
+          <div className="mb-16 bg-surface-deep rounded-2xl p-8 text-white">
             <h2 className="text-3xl font-bold mb-8 text-center">
               Simple 3-Step Process
             </h2>
@@ -181,8 +177,8 @@ export default function FreeITEquipmentPickup() {
                     1
                   </span>
                 </div>
-                <h3 className="text-xl font-bold mb-3">Inform Us</h3>
-                <p className="text-gray-100">
+                <h3 className="text-xl font-bold mb-3 text-brand-lime">Inform Us</h3>
+                <p className="text-ink-inverse-muted">
                   Tell us about the types and quantities of IT equipment you
                   need picked up. Computers, servers, monitors, printers - we
                   handle it all.
@@ -194,8 +190,8 @@ export default function FreeITEquipmentPickup() {
                     2
                   </span>
                 </div>
-                <h3 className="text-xl font-bold mb-3">Schedule Pickup</h3>
-                <p className="text-gray-100">
+                <h3 className="text-xl font-bold mb-3 text-brand-lime">Schedule Pickup</h3>
+                <p className="text-ink-inverse-muted">
                   We&apos;ll arrange a convenient pickup time that works with
                   your schedule, including evenings and weekends if needed.
                 </p>
@@ -206,8 +202,8 @@ export default function FreeITEquipmentPickup() {
                     3
                   </span>
                 </div>
-                <h3 className="text-xl font-bold mb-3">We Pick Up</h3>
-                <p className="text-gray-100">
+                <h3 className="text-xl font-bold mb-3 text-brand-lime">We Pick Up</h3>
+                <p className="text-ink-inverse-muted">
                   Our professional team arrives on time, handles all loading,
                   and provides complete documentation for your records.
                 </p>
@@ -223,9 +219,9 @@ export default function FreeITEquipmentPickup() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div className="space-y-6">
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-4 h-4 text-primary-green"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
@@ -249,9 +245,9 @@ export default function FreeITEquipmentPickup() {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-4 h-4 text-primary-green"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
@@ -276,9 +272,9 @@ export default function FreeITEquipmentPickup() {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-4 h-4 text-primary-green"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
@@ -305,9 +301,9 @@ export default function FreeITEquipmentPickup() {
 
               <div className="space-y-6">
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-4 h-4 text-primary-green"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
@@ -331,9 +327,9 @@ export default function FreeITEquipmentPickup() {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-4 h-4 text-primary-green"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
@@ -357,9 +353,9 @@ export default function FreeITEquipmentPickup() {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-4 h-4 text-primary-green"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
@@ -418,9 +414,9 @@ export default function FreeITEquipmentPickup() {
                   key={equipment}
                   className="bg-white rounded-lg p-4 text-center shadow-sm"
                 >
-                  <div className="w-8 h-8 bg-primary-green rounded-full mx-auto mb-3 flex items-center justify-center">
+                  <div className="w-8 h-8 bg-surface-tint rounded-full mx-auto mb-3 flex items-center justify-center">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-4 h-4 text-primary-green"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
@@ -452,7 +448,7 @@ export default function FreeITEquipmentPickup() {
       {/* Pickup Form Modal */}
       {showPickupForm && (
         <div
-          className="fixed inset-0 z-[999999] bg-black bg-opacity-75 backdrop-blur-md transition-all duration-300 ease-out"
+          className="fixed inset-0 z-[999999] bg-black/75 backdrop-blur-md transition-all duration-300 ease-out"
           style={{ animation: "fadeIn 300ms ease-out forwards" }}
         >
           <div className="h-full w-full flex items-center justify-center p-0 sm:p-4">

@@ -76,11 +76,9 @@ export default function ResponsibleElectronicsRecycling() {
               Georgia
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
-              <strong>
-                R2 v3 certified electronics recycling with zero landfill
-                guarantee and 95%+ material recovery throughout Georgia and
-                Southeast States.
-              </strong>
+              R2 v3 certified electronics recycling with zero landfill
+              guarantee and 95%+ material recovery throughout Georgia and
+              Southeast States.
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -103,13 +101,11 @@ export default function ResponsibleElectronicsRecycling() {
                 Leading the Way in Environmental Responsibility
               </h2>
               <p className="text-lg text-gray-600 mb-8">
-                <strong>
-                  Our R2 v3 certified facility ensures environmentally
-                  responsible recycling of all electronic equipment using
-                  industry-leading processes that minimize environmental impact
-                  while maximizing material recovery throughout Georgia and
-                  Southeast States.
-                </strong>
+                Our R2 v3 certified facility ensures environmentally
+                responsible recycling of all electronic equipment using
+                industry-leading processes that minimize environmental impact
+                while maximizing material recovery throughout Georgia and
+                Southeast States.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
@@ -207,9 +203,9 @@ export default function ResponsibleElectronicsRecycling() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               <div className="bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-primary-green transition-all duration-300">
-                <div className="w-16 h-16 bg-primary-green rounded-lg flex items-center justify-center mb-6">
+                <div className="w-16 h-16 bg-surface-tint rounded-lg flex items-center justify-center mb-6">
                   <svg
-                    className="w-8 h-8 text-white"
+                    className="w-8 h-8 text-primary-green"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -233,9 +229,9 @@ export default function ResponsibleElectronicsRecycling() {
               </div>
 
               <div className="bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-primary-green transition-all duration-300">
-                <div className="w-16 h-16 bg-primary-green rounded-lg flex items-center justify-center mb-6">
+                <div className="w-16 h-16 bg-surface-tint rounded-lg flex items-center justify-center mb-6">
                   <svg
-                    className="w-8 h-8 text-white"
+                    className="w-8 h-8 text-primary-green"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -259,9 +255,9 @@ export default function ResponsibleElectronicsRecycling() {
               </div>
 
               <div className="bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-primary-green transition-all duration-300">
-                <div className="w-16 h-16 bg-primary-green rounded-lg flex items-center justify-center mb-6">
+                <div className="w-16 h-16 bg-surface-tint rounded-lg flex items-center justify-center mb-6">
                   <svg
-                    className="w-8 h-8 text-white"
+                    className="w-8 h-8 text-primary-green"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -285,9 +281,9 @@ export default function ResponsibleElectronicsRecycling() {
               </div>
 
               <div className="bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-primary-green transition-all duration-300">
-                <div className="w-16 h-16 bg-primary-green rounded-lg flex items-center justify-center mb-6">
+                <div className="w-16 h-16 bg-surface-tint rounded-lg flex items-center justify-center mb-6">
                   <svg
-                    className="w-8 h-8 text-white"
+                    className="w-8 h-8 text-primary-green"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -311,9 +307,9 @@ export default function ResponsibleElectronicsRecycling() {
               </div>
 
               <div className="bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-primary-green transition-all duration-300">
-                <div className="w-16 h-16 bg-primary-green rounded-lg flex items-center justify-center mb-6">
+                <div className="w-16 h-16 bg-surface-tint rounded-lg flex items-center justify-center mb-6">
                   <svg
-                    className="w-8 h-8 text-white"
+                    className="w-8 h-8 text-primary-green"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -337,9 +333,9 @@ export default function ResponsibleElectronicsRecycling() {
               </div>
 
               <div className="bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-primary-green transition-all duration-300">
-                <div className="w-16 h-16 bg-primary-green rounded-lg flex items-center justify-center mb-6">
+                <div className="w-16 h-16 bg-surface-tint rounded-lg flex items-center justify-center mb-6">
                   <svg
-                    className="w-8 h-8 text-white"
+                    className="w-8 h-8 text-primary-green"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -378,8 +374,8 @@ export default function ResponsibleElectronicsRecycling() {
             <div className="grid md:grid-cols-2 gap-8">
               <div className="space-y-6">
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                    <span className="text-white font-bold text-sm">1</span>
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <span className="text-primary-green font-bold text-sm">1</span>
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-2">
@@ -393,8 +389,8 @@ export default function ResponsibleElectronicsRecycling() {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                    <span className="text-white font-bold text-sm">2</span>
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <span className="text-primary-green font-bold text-sm">2</span>
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-2">
@@ -408,8 +404,8 @@ export default function ResponsibleElectronicsRecycling() {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                    <span className="text-white font-bold text-sm">3</span>
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <span className="text-primary-green font-bold text-sm">3</span>
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-2">
@@ -425,8 +421,8 @@ export default function ResponsibleElectronicsRecycling() {
 
               <div className="space-y-6">
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                    <span className="text-white font-bold text-sm">4</span>
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <span className="text-primary-green font-bold text-sm">4</span>
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-2">
@@ -440,8 +436,8 @@ export default function ResponsibleElectronicsRecycling() {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                    <span className="text-white font-bold text-sm">5</span>
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <span className="text-primary-green font-bold text-sm">5</span>
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-2">
@@ -455,8 +451,8 @@ export default function ResponsibleElectronicsRecycling() {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                    <span className="text-white font-bold text-sm">6</span>
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <span className="text-primary-green font-bold text-sm">6</span>
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-2">
@@ -487,7 +483,7 @@ export default function ResponsibleElectronicsRecycling() {
       {/* Pickup Form Modal */}
       {showPickupForm && (
         <div
-          className="fixed inset-0 z-[999999] bg-black bg-opacity-75 backdrop-blur-md transition-all duration-300 ease-out"
+          className="fixed inset-0 z-[999999] bg-black/75 backdrop-blur-md transition-all duration-300 ease-out"
           style={{ animation: "fadeIn 300ms ease-out forwards" }}
         >
           <div className="h-full w-full flex items-center justify-center p-0 sm:p-4">

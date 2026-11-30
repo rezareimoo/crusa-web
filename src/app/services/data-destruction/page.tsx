@@ -76,11 +76,9 @@ export default function DataDestructionHub() {
               in Georgia
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
-              <strong>
-                Choose the right NIST SP 800-88 path for your media—physical
-                shredding or logical sanitization—under R2v3 Appendix B at our
-                Suwanee facility.
-              </strong>
+              Choose the right NIST SP 800-88 path for your media—physical
+              shredding or logical sanitization—under R2v3 Appendix B at our
+              Suwanee facility.
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4 px-4">
               <Link
@@ -242,30 +240,30 @@ export default function DataDestructionHub() {
             </div>
           </div>
 
-          <div className="mb-16 bg-primary-green rounded-2xl p-8 text-white">
+          <div className="mb-16 bg-surface-deep rounded-2xl p-8 text-white">
             <h2 className="text-3xl font-bold mb-8 text-center">
               What Every Pickup Includes
             </h2>
             <div className="grid md:grid-cols-3 gap-8">
               <div className="text-center">
-                <h3 className="text-xl font-bold mb-3">
+                <h3 className="text-xl font-bold mb-3 text-brand-lime">
                   Certificate of Destruction
                 </h3>
-                <p className="text-gray-100">
+                <p className="text-ink-inverse-muted">
                   Serialized documentation for each pickup—make, model,
                   serial, method, and date as applicable.
                 </p>
               </div>
               <div className="text-center">
-                <h3 className="text-xl font-bold mb-3">Audit Report</h3>
-                <p className="text-gray-100">
+                <h3 className="text-xl font-bold mb-3 text-brand-lime">Audit Report</h3>
+                <p className="text-ink-inverse-muted">
                   Full reporting for compliance reviews. Typical turnaround is
                   5–10 business days from pickup.
                 </p>
               </div>
               <div className="text-center">
-                <h3 className="text-xl font-bold mb-3">Standard Fallback</h3>
-                <p className="text-gray-100">
+                <h3 className="text-xl font-bold mb-3 text-brand-lime">Standard Fallback</h3>
+                <p className="text-ink-inverse-muted">
                   If logical sanitization is unsuccessful, the device must be
                   physically destroyed—built into the standard.
                 </p>
@@ -357,7 +355,7 @@ export default function DataDestructionHub() {
 
       {showPickupForm && (
         <div
-          className="fixed inset-0 z-[999999] bg-black bg-opacity-75 backdrop-blur-md transition-all duration-300 ease-out"
+          className="fixed inset-0 z-[999999] bg-black/75 backdrop-blur-md transition-all duration-300 ease-out"
           style={{ animation: "fadeIn 300ms ease-out forwards" }}
         >
           <div className="h-full w-full flex items-center justify-center p-0 sm:p-4">

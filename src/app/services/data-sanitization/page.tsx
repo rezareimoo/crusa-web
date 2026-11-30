@@ -80,11 +80,9 @@ export default function DataSanitization() {
               R2v3 Appendix B
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
-              <strong>
-                Hard drive wiping in Georgia under R2v3 Appendix B—so devices
-                can be reused with confidence that private data is not
-                recoverable.
-              </strong>
+              Hard drive wiping in Georgia under R2v3 Appendix B—so devices
+              can be reused with confidence that private data is not
+              recoverable.
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -186,14 +184,14 @@ export default function DataSanitization() {
             </figure>
           </div>
 
-          <div className="mb-16 bg-primary-green rounded-2xl p-8 text-white">
+          <div className="mb-16 bg-surface-deep rounded-2xl p-8 text-white">
             <h2 className="text-3xl font-bold mb-8 text-center">
               The Sanitization Process
             </h2>
             <div className="grid md:grid-cols-2 gap-8">
               <div>
-                <h3 className="text-xl font-bold mb-3">Software, Not Manual Reset</h3>
-                <p className="text-gray-100">
+                <h3 className="text-xl font-bold mb-3 text-brand-lime">Software, Not Manual Reset</h3>
+                <p className="text-ink-inverse-muted">
                   Media is sanitized using software rather than manually reset,
                   to ensure a level of rigor, transparency, and accountability
                   that can be relied on. A qualified technician performs the
@@ -202,10 +200,10 @@ export default function DataSanitization() {
                 </p>
               </div>
               <div>
-                <h3 className="text-xl font-bold mb-3">
+                <h3 className="text-xl font-bold mb-3 text-brand-lime">
                   Verification & Fallback
                 </h3>
-                <p className="text-gray-100">
+                <p className="text-ink-inverse-muted">
                   Appendix B(13) requires a minimum of 5% of logically sanitized
                   storage media to be verified by a competent and independent
                   party, demonstrating that data is not recoverable using
@@ -308,7 +306,7 @@ export default function DataSanitization() {
 
       {showPickupForm && (
         <div
-          className="fixed inset-0 z-[999999] bg-black bg-opacity-75 backdrop-blur-md transition-all duration-300 ease-out"
+          className="fixed inset-0 z-[999999] bg-black/75 backdrop-blur-md transition-all duration-300 ease-out"
           style={{ animation: "fadeIn 300ms ease-out forwards" }}
         >
           <div className="h-full w-full flex items-center justify-center p-0 sm:p-4">

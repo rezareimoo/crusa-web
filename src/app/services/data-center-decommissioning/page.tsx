@@ -80,9 +80,9 @@ const faqs = [
 
 function CheckIcon() {
   return (
-    <div className="w-5 h-5 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+    <div className="w-5 h-5 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
       <svg
-        className="w-3 h-3 text-white"
+        className="w-3 h-3 text-primary-green"
         fill="currentColor"
         viewBox="0 0 20 20"
         aria-hidden="true"
@@ -189,11 +189,9 @@ export default function DataCenterDecommissioning() {
               in Georgia
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
-              <strong>
-                Retire servers, storage, and network equipment with a certified
-                ITAD partner in Suwanee, GA: full asset testing, enterprise data
-                sanitization or shredding, and value recovery.
-              </strong>
+              Retire servers, storage, and network equipment with a certified
+              ITAD partner in Suwanee, GA: full asset testing, enterprise data
+              sanitization or shredding, and value recovery.
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -281,7 +279,7 @@ export default function DataCenterDecommissioning() {
                   </p>
                 </div>
               </div>
-              <p className="text-xs text-gray-500">
+              <p className="text-xs text-gray-600">
                 Computer Recyclers USA is an independent ITAD provider and is
                 not affiliated with or endorsed by QTS.
               </p>
@@ -299,16 +297,16 @@ export default function DataCenterDecommissioning() {
             </div>
           </div>
 
-          <div className="mb-16 bg-primary-green rounded-2xl p-8 text-white">
+          <div className="mb-16 bg-surface-deep rounded-2xl p-8 text-white">
             <h2 className="text-3xl font-bold mb-8 text-center">
               Sanitize or Shred? Protect Data and Value
             </h2>
             <div className="grid md:grid-cols-2 gap-8">
               <div>
-                <h3 className="text-xl font-bold mb-3">
+                <h3 className="text-xl font-bold mb-3 text-brand-lime">
                   Enterprise Data Sanitization
                 </h3>
-                <p className="text-gray-100">
+                <p className="text-ink-inverse-muted">
                   Software-based sanitization under R2v3 Appendix B leaves
                   drives, and the servers and arrays they sit in, ready for
                   reuse. It is the better choice for asset value recovery:
@@ -318,15 +316,15 @@ export default function DataCenterDecommissioning() {
                 </p>
               </div>
               <div>
-                <h3 className="text-xl font-bold mb-3">Physical Shredding</h3>
-                <p className="text-gray-100">
+                <h3 className="text-xl font-bold mb-3 text-brand-lime">Physical Shredding</h3>
+                <p className="text-ink-inverse-muted">
                   When your policy requires the NIST 800-88 Destroy outcome,
                   hard drives, SSDs, and other media are shredded at our
                   Suwanee facility, with each destroyed drive recorded by serial
                   number. Onsite{" "}
                   <Link
                     href="/services/hard-drive-shredding#onsite-witnessed-destruction"
-                    className="underline font-semibold hover:text-gray-200"
+                    className="underline font-semibold hover:text-brand-lime"
                   >
                     witnessed destruction
                   </Link>{" "}
@@ -477,7 +475,7 @@ export default function DataCenterDecommissioning() {
 
       {showPickupForm && (
         <div
-          className="fixed inset-0 z-[999999] bg-black bg-opacity-75 backdrop-blur-md transition-all duration-300 ease-out"
+          className="fixed inset-0 z-[999999] bg-black/75 backdrop-blur-md transition-all duration-300 ease-out"
           style={{ animation: "fadeIn 300ms ease-out forwards" }}
         >
           <div className="h-full w-full flex items-center justify-center p-0 sm:p-4">

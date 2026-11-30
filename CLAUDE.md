@@ -67,7 +67,19 @@ This is the Computer Recyclers USA website recreation based on a provided screen
 ### Design Notes
 
 - Modern professional design optimized for corporate clients
-- Green color scheme (#22c55e for buttons, #16a34a for darker green)
+- Brand colors come from the logo (`public/logo2.png`): forest `#106838` and lime `#8BC441`. All tokens live in `src/app/globals.css` (`:root` + `@theme inline`); `tailwind.config.js` is not loaded by Tailwind v4.
+  - `primary-green` / `brand-forest` `#106838` (hover `primary-green-dark` / `brand-forest-dark` `#0B4F2A`): buttons, links, H1 accent words, icons, focus ring.
+  - `brand-lime` `#8BC441` (hover `brand-lime-dark` `#7CB236`): accent only. `brand-leaf` `#569A42`: decorative only (particles).
+  - Surfaces: `surface-page` `#F6F7F2` (alternating sections), `surface-raised` white (cards), `surface-tint` `#E9F4DC` (icon tiles, soft panels), `surface-deep` `#0B2E1C` (contact section, footer, feature bands).
+  - Text: `ink` `#14231A` (headings), `ink-muted` `#4B5B51` (body), `ink-subtle` `#5F6F64` (captions, minimum for any text), `ink-inverse-muted` `#A8C3B0` (secondary text on `surface-deep`). Borders: `line` `#DCE3D6`.
+  - **Tailwind's `gray-*` scale is intentionally retinted** to sage-green neutrals in `globals.css` (same lightness steps as stock gray). `gray-*` classes are fine to use; they will not look blue-slate.
+- Color usage rules:
+  - On light surfaces, primary actions are forest with white text. On `surface-deep`, primary actions are lime with `text-surface-deep` text (7.08:1).
+  - Lime is never text on white or light surfaces (2.09:1).
+  - No large saturated green blocks. Big bands use `surface-deep` or `surface-tint`; solid forest is for buttons and small elements. Icon tiles and check bullets are `bg-surface-tint` with a `text-primary-green` icon.
+  - All text must reach at least 4.5:1 contrast (3:1 for text 24px+ or 19px+ bold). No `text-gray-400` on light backgrounds; `text-xs` uses `text-gray-600` or darker.
+  - Don't wrap whole paragraphs in `<strong>`; use it only for an inline phrase.
+  - Use Tailwind v4 opacity syntax (`bg-black/75`), not v3 `bg-opacity-*` (it produces no CSS in v4).
 - Custom CSS animations (fade-in, slide-up, pulse-gentle)
 - Logo background handling with mix-blend-multiply for transparency
 - Responsive design with mobile-first approach using Tailwind CSS v4

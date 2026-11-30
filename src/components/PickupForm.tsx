@@ -290,7 +290,7 @@ export default function PickupForm({ onClose }: PickupFormProps) {
               aria-label="Close form"
             >
               <svg
-                className="w-3 h-3 text-gray-400 hover:text-gray-600"
+                className="w-3 h-3 text-gray-500 hover:text-gray-700"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -340,7 +340,7 @@ export default function PickupForm({ onClose }: PickupFormProps) {
           Tell us how to reach you. We&apos;ll respond within 24 hours.
         </p>
         <div className="mt-2 flex items-center justify-center text-sm text-gray-500">
-          <svg className="w-4 h-4 mr-1 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+          <svg className="w-4 h-4 mr-1 text-primary-green" fill="currentColor" viewBox="0 0 20 20">
             <path
               fillRule="evenodd"
               d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
@@ -456,7 +456,7 @@ export default function PickupForm({ onClose }: PickupFormProps) {
           Interested in a specific service? Select any that apply — or skip if you&apos;re not sure yet.
         </p>
         <div className="mt-2 flex items-center justify-center text-sm text-gray-500">
-          <svg className="w-4 h-4 mr-1 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+          <svg className="w-4 h-4 mr-1 text-primary-green" fill="currentColor" viewBox="0 0 20 20">
             <path
               fillRule="evenodd"
               d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
@@ -473,7 +473,7 @@ export default function PickupForm({ onClose }: PickupFormProps) {
             key={option.value}
             className={`relative p-4 border-2 rounded-lg cursor-pointer transition-all duration-200 hover:shadow-md ${
               formData.services.includes(option.value)
-                ? "border-primary-green bg-primary-green bg-opacity-5 shadow-md"
+                ? "border-primary-green bg-primary-green/5 shadow-md"
                 : "border-gray-200 hover:border-gray-300"
             }`}
             onClick={() => handleServiceToggle(option.value)}
@@ -533,7 +533,7 @@ export default function PickupForm({ onClose }: PickupFormProps) {
           Share what you know about your equipment — all fields are optional.
         </p>
         <div className="mt-2 flex items-center justify-center text-sm text-gray-500">
-          <svg className="w-4 h-4 mr-1 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+          <svg className="w-4 h-4 mr-1 text-primary-green" fill="currentColor" viewBox="0 0 20 20">
             <path
               fillRule="evenodd"
               d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
@@ -613,7 +613,7 @@ export default function PickupForm({ onClose }: PickupFormProps) {
                   aria-label="Close form"
                 >
                   <svg
-                    className="w-3 h-3 text-gray-400 hover:text-gray-600"
+                    className="w-3 h-3 text-gray-500 hover:text-gray-700"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -633,8 +633,8 @@ export default function PickupForm({ onClose }: PickupFormProps) {
         </div>
 
         <div className="flex flex-col items-center justify-center px-4 sm:px-6 lg:px-8 text-center pt-8">
-          <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6">
-            <svg className="w-8 h-8 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+          <div className="w-16 h-16 bg-surface-tint rounded-full flex items-center justify-center mb-6">
+            <svg className="w-8 h-8 text-primary-green" fill="currentColor" viewBox="0 0 20 20">
               <path
                 fillRule="evenodd"
                 d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
@@ -674,8 +674,8 @@ export default function PickupForm({ onClose }: PickupFormProps) {
       {renderHeader()}
 
       {showContactCapturedBanner && currentStep >= 2 && (
-        <div className="mx-4 sm:mx-6 lg:mx-8 mt-4 p-4 bg-green-50 border border-green-200 rounded-lg">
-          <p className="text-green-900 text-sm text-center font-medium">
+        <div className="mx-4 sm:mx-6 lg:mx-8 mt-4 p-4 bg-surface-tint border border-line rounded-lg">
+          <p className="text-ink text-sm text-center font-medium">
             We received your contact info — you&apos;ll hear from us soon. The steps below are optional and help us prepare.
           </p>
         </div>
@@ -786,9 +786,9 @@ export default function PickupForm({ onClose }: PickupFormProps) {
           </div>
 
           <div className="mt-4 pt-4 border-t border-gray-200">
-            <div className="flex flex-wrap items-center justify-center gap-6 text-xs text-gray-500">
+            <div className="flex flex-wrap items-center justify-center gap-6 text-xs text-gray-600">
               <div className="flex items-center">
-                <svg className="w-4 h-4 mr-1 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                <svg className="w-4 h-4 mr-1 text-primary-green" fill="currentColor" viewBox="0 0 20 20">
                   <path
                     fillRule="evenodd"
                     d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
@@ -798,7 +798,7 @@ export default function PickupForm({ onClose }: PickupFormProps) {
                 Secure & Confidential
               </div>
               <div className="flex items-center">
-                <svg className="w-4 h-4 mr-1 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                <svg className="w-4 h-4 mr-1 text-primary-green" fill="currentColor" viewBox="0 0 20 20">
                   <path
                     fillRule="evenodd"
                     d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
@@ -808,7 +808,7 @@ export default function PickupForm({ onClose }: PickupFormProps) {
                 Free Consultation
               </div>
               <div className="flex items-center">
-                <svg className="w-4 h-4 mr-1 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                <svg className="w-4 h-4 mr-1 text-primary-green" fill="currentColor" viewBox="0 0 20 20">
                   <path
                     fillRule="evenodd"
                     d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z"

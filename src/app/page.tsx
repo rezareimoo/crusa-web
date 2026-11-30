@@ -26,16 +26,14 @@ export default function Home() {
           <div className="text-center animate-fade-in">
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-4 sm:mb-6">
               Georgia Computer Recycling,{" "}
-              <span className="text-primary-green">
+              <span className="text-primary-green underline decoration-brand-lime decoration-4 underline-offset-8">
                 Data Destruction & IT Asset Disposition
               </span>
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
-              <strong>
-                R2v3-certified ITAD for Georgia businesses — certified data
-                destruction, logical data sanitization, and value recovery on
-                retired IT assets. Free pickup statewide.
-              </strong>
+              R2v3-certified ITAD for Georgia businesses — certified data
+              destruction, logical data sanitization, and value recovery on
+              retired IT assets. Free pickup statewide.
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -92,14 +90,14 @@ export default function Home() {
                   <div className="text-gray-600 text-xs">Businesses Served</div>
                 </div>
               </div>
-              <div className="text-gray-500 text-xs mt-1">Since 2004</div>
+              <div className="text-gray-600 text-xs mt-1">Since 2004</div>
             </div>
           </div>
         </div>
       </section>
 
       {/* Services Section */}
-      <section id="services" className="py-16 sm:py-20 bg-gray-50">
+      <section id="services" className="py-16 sm:py-20 bg-surface-page">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12 sm:mb-16 animate-fade-in">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
@@ -116,9 +114,9 @@ export default function Home() {
               href="/services/data-destruction"
               className="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 group cursor-pointer sm:col-span-2"
             >
-              <div className="w-16 h-16 bg-primary-green rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary-green-dark transition-colors">
+              <div className="w-16 h-16 bg-surface-tint rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-lime/40 transition-colors">
                 <svg
-                  className="w-8 h-8 text-white"
+                  className="w-8 h-8 text-primary-green"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -161,9 +159,9 @@ export default function Home() {
               href="/services/it-asset-value-recovery"
               className="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 group cursor-pointer sm:col-span-2"
             >
-              <div className="w-16 h-16 bg-primary-green rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary-green-dark transition-colors">
+              <div className="w-16 h-16 bg-surface-tint rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-lime/40 transition-colors">
                 <svg
-                  className="w-8 h-8 text-white"
+                  className="w-8 h-8 text-primary-green"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -206,9 +204,9 @@ export default function Home() {
               href="/services/data-center-decommissioning"
               className="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 group cursor-pointer sm:col-span-2"
             >
-              <div className="w-16 h-16 bg-primary-green rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary-green-dark transition-colors">
+              <div className="w-16 h-16 bg-surface-tint rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-lime/40 transition-colors">
                 <svg
-                  className="w-8 h-8 text-white"
+                  className="w-8 h-8 text-primary-green"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -250,9 +248,9 @@ export default function Home() {
               href="/services/free-it-equipment-pickup"
               className="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 group cursor-pointer sm:col-span-2 lg:col-start-2"
             >
-              <div className="w-16 h-16 bg-primary-green rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary-green-dark transition-colors">
+              <div className="w-16 h-16 bg-surface-tint rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-lime/40 transition-colors">
                 <svg
-                  className="w-8 h-8 text-white"
+                  className="w-8 h-8 text-primary-green"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -295,9 +293,9 @@ export default function Home() {
               href="/services/responsible-electronics-recycling"
               className="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 group cursor-pointer sm:col-span-2 sm:col-start-2 lg:col-start-auto"
             >
-              <div className="w-16 h-16 bg-primary-green rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary-green-dark transition-colors">
+              <div className="w-16 h-16 bg-surface-tint rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-lime/40 transition-colors">
                 <svg
-                  className="w-8 h-8 text-white"
+                  className="w-8 h-8 text-primary-green"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -365,9 +363,9 @@ export default function Home() {
 
               <div className="space-y-6">
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-4 h-4 text-primary-green"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
@@ -390,9 +388,9 @@ export default function Home() {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-4 h-4 text-primary-green"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
@@ -416,9 +414,9 @@ export default function Home() {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-4 h-4 text-primary-green"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
@@ -443,13 +441,13 @@ export default function Home() {
             </div>
 
             <div className="relative mt-8 lg:mt-0">
-              <div className="bg-gradient-to-br from-primary-green to-primary-green-dark rounded-2xl p-6 sm:p-8 text-white">
+              <div className="bg-surface-deep rounded-2xl p-6 sm:p-8 text-white">
                 <h3 className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-center lg:text-left">
                   Our Certifications
                 </h3>
                 <div className="grid grid-cols-2 gap-4 sm:gap-6">
                   <div className="text-center">
-                    <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-3">
+                    <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-3">
                       <span className="text-2xl font-bold text-primary-green">
                         R2
                       </span>
@@ -457,7 +455,7 @@ export default function Home() {
                     <div className="font-semibold">R2v3 Certified</div>
                   </div>
                   <div className="text-center">
-                    <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-3">
+                    <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-3">
                       <span className="text-xl font-bold text-primary-green">
                         ISO
                       </span>
@@ -465,7 +463,7 @@ export default function Home() {
                     <div className="font-semibold">Multiple ISO Standards</div>
                   </div>
                   <div className="text-center">
-                    <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-3">
+                    <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-3">
                       <span className="text-xl font-bold text-primary-green">
                         B
                       </span>
@@ -475,7 +473,7 @@ export default function Home() {
                     </div>
                   </div>
                   <div className="text-center">
-                    <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-3">
+                    <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-3">
                       <span className="text-xl font-bold text-primary-green">
                         NIST
                       </span>
@@ -513,7 +511,7 @@ export default function Home() {
           >
             <button
               onClick={() => setShowPickupForm(false)}
-              className="absolute top-4 right-4 z-10 bg-gray-900 bg-opacity-80 text-white rounded-full p-2 shadow-lg hover:bg-opacity-100 transition-all duration-200"
+              className="absolute top-4 right-4 z-10 bg-gray-900/80 text-white rounded-full p-2 shadow-lg hover:bg-gray-900/100 transition-all duration-200"
             >
               <svg
                 className="w-6 h-6"

@@ -114,7 +114,7 @@ export default function ParticleBackground({
       color: string;
     }> = [];
 
-    const colors = ["#22c55e", "#16a34a", "#8dc442", "#116839"];
+    const colors = ["#106838", "#569A42", "#8BC441", "#106838"];
     const baseParticleCount = 270;
 
     // Initialize particles after canvas is sized
@@ -139,7 +139,7 @@ export default function ParticleBackground({
           vx: mobile ? 0 : (Math.random() - 0.5) * 0.2,
           vy: mobile ? 0 : (Math.random() - 0.5) * 0.2,
           size: Math.random() * 1.5 + 0.5,
-          opacity: Math.random() * 0.3 + 0.3,
+          opacity: Math.random() * 0.24 + 0.24,
           color: colors[Math.floor(Math.random() * colors.length)],
         });
       }
@@ -189,8 +189,8 @@ export default function ParticleBackground({
 
           if (distance < 100) {
             ctx.save();
-            ctx.globalAlpha = (1 - distance / 100) * 0.45;
-            ctx.strokeStyle = "#22c55e";
+            ctx.globalAlpha = (1 - distance / 100) * 0.36;
+            ctx.strokeStyle = "#569A42";
             ctx.lineWidth = 0.4;
             ctx.beginPath();
             ctx.moveTo(particle.x, particle.y);
