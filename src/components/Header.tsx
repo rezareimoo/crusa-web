@@ -115,10 +115,26 @@ export default function Header({ currentPage }: HeaderProps) {
     ));
 
   useEffect(() => {
+    // Collapsing the header shrinks the page by ~76px, and the browser's
+    // scroll anchoring shifts scrollY by that amount. With a single threshold
+    // that shift crosses the threshold again and the header flickers between
+    // states. Two thresholds further apart than the height change (hysteresis)
+    // keep each state stable.
+    const COLLAPSE_AT = 140;
+    const EXPAND_AT = 40;
+    let ticking = false;
     const handleScroll = () => {
-      const scrollTop = window.scrollY;
-      setIsScrolled(scrollTop > 100);
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        ticking = false;
+        const scrollTop = window.scrollY;
+        setIsScrolled((prev) =>
+          prev ? scrollTop > EXPAND_AT : scrollTop > COLLAPSE_AT
+        );
+      });
     };
+    handleScroll();
 
     const handleClickOutside = (event: MouseEvent) => {
       const target = event.target as Element;
