@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.crusallc.com/services/it-asset-value-recovery";
 
 const processSteps = [
   {
-    title: "Configuration-Based Estimate",
+    title: "Guided Estimate",
     description:
-      "Send us your asset list—make, model, CPU, memory, storage, quantity, and condition. We quote an estimated value before anything leaves your site.",
+      "Our team helps you gather the configuration details that drive value, from make and model to CPU, memory, and storage, then quotes an estimated value before anything leaves your site.",
   },
   {
     title: "Pickup",
@@ -58,6 +58,29 @@ const estimateDetails = [
   "Condition, age, and whether units power on",
 ];
 
+const planningPoints = [
+  {
+    title: "Retire at the Right Time",
+    description:
+      "IT equipment loses resale value as it ages. We help you time retirements so assets reach the secondary market while they still command strong prices.",
+  },
+  {
+    title: "Plan Efficient Pickups",
+    description:
+      "We help you group retirements into planned pickups, so equipment moves efficiently instead of sitting idle in a storage room losing value.",
+  },
+  {
+    title: "Choose a Value-Preserving Data Path",
+    description:
+      "Wherever your policy allows, we recommend certified sanitization over shredding, so drives and complete systems keep their resale value.",
+  },
+  {
+    title: "Keep Systems Complete",
+    description:
+      "Complete, working systems are typically worth more than stripped ones. We advise you on what to leave in place before pickup.",
+  },
+];
+
 const faqs = [
   {
     question: "What is IT asset value recovery?",
@@ -67,7 +90,12 @@ const faqs = [
   {
     question: "How do you estimate the value of our equipment?",
     answer:
-      "Estimates are based on the configuration of your assets: make, model, processor, memory, storage, quantity, and condition. Send us an asset list or spreadsheet before pickup and we will provide an estimate so you know what to expect before equipment leaves your site.",
+      "Estimates are based on the configuration of your assets: make, model, processor, memory, storage, quantity, and condition. You do not need a perfect inventory to get started. Our team works with you to gather and confirm these details, then provides an estimate before pickup so you know what to expect before equipment leaves your site.",
+  },
+  {
+    question: "Can you help us plan an IT retirement to maximize value?",
+    answer:
+      "Yes. We use our value recovery expertise to help you plan when and how equipment is retired: timing retirements before values drop, grouping assets into efficient pickups, choosing sanitization over shredding where your policy allows, and keeping systems complete. Good planning is often the biggest factor in how much value you recover.",
   },
   {
     question: "When do we get paid for our IT assets?",
@@ -216,7 +244,9 @@ export default function ItAssetValueRecovery() {
                 R2v3 certified IT asset disposition (ITAD) provider, Computer
                 Recyclers USA estimates that value up front, protects your data,
                 and remarkets eligible assets so the return goes back to your
-                organization.
+                organization. You don&apos;t have to figure it out alone: our
+                team guides you from gathering asset details to planning the
+                retirement itself.
               </p>
               <p className="text-lg text-gray-600 mb-8">
                 Every asset is handled under our R2v3 Appendix B certification.
@@ -251,7 +281,7 @@ export default function ItAssetValueRecovery() {
                     Estimate Before Pickup
                   </h3>
                   <p className="text-gray-600">
-                    Value based on your asset configurations
+                    We help gather the details that drive value
                   </p>
                 </div>
                 <div className="bg-gray-50 p-6 rounded-lg">
@@ -308,6 +338,30 @@ export default function ItAssetValueRecovery() {
                 </li>
               ))}
             </ol>
+          </div>
+
+          <div className="mb-16">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4 text-center">
+              Expert Retirement Planning for Maximum Value
+            </h2>
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto text-center mb-12">
+              Our value recovery expertise goes beyond the estimate. We work
+              with your team to plan when and how equipment is retired, so you
+              recover as much value as possible without disrupting operations.
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              {planningPoints.map((point) => (
+                <div
+                  key={point.title}
+                  className="bg-white border-2 border-gray-200 rounded-xl p-6 hover:border-primary-green transition-all duration-300"
+                >
+                  <h3 className="text-lg font-bold text-gray-900 mb-3">
+                    {point.title}
+                  </h3>
+                  <p className="text-gray-600">{point.description}</p>
+                </div>
+              ))}
+            </div>
           </div>
 
           <div className="mb-16">
@@ -372,8 +426,12 @@ export default function ItAssetValueRecovery() {
             </div>
             <div className="bg-gray-50 rounded-2xl p-8">
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
-                What We Need for Your Estimate
+                We Help You Build Your Estimate
               </h2>
+              <p className="text-gray-600 mb-6">
+                You don&apos;t need a perfect inventory to get started. Our
+                team works with you to gather the details that drive value:
+              </p>
               <ul className="space-y-3">
                 {estimateDetails.map((item) => (
                   <li key={item} className="flex items-start space-x-3">
@@ -383,8 +441,10 @@ export default function ItAssetValueRecovery() {
                 ))}
               </ul>
               <p className="text-gray-600 mt-6">
-                An asset list or spreadsheet is ideal. The more detail you
-                provide, the more accurate your estimate will be.
+                Share whatever you have, whether a rough list, a spreadsheet, or
+                photos of model labels, and we will help identify
+                configurations and fill in the gaps. A more complete picture
+                means a more accurate estimate.
               </p>
             </div>
           </div>

@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "IT Asset Value Recovery & Remarketing in Georgia",
     description:
-      "Get a configuration-based estimate before pickup. Certified data handling, audit reports, certificates of recycling, and payment after audit or before pickup.",
+      "Guided estimates before pickup and expert retirement planning to maximize value. Certified data handling, audits, certificates of recycling, and flexible payment.",
     url: PAGE_URL,
     siteName: "Computer Recyclers USA",
     locale: "en_US",
