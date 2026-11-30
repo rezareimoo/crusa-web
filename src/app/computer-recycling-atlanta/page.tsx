@@ -155,11 +155,9 @@ export default function ComputerRecyclingAtlantaPage() {
               Computer Recycling in Atlanta, GA
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
-              <strong>
-                R2v3-certified computer recycling, IT asset disposition, and
-                certified data destruction for metro Atlanta businesses, with
-                free business pickup and serialized certificates of destruction.
-              </strong>
+              R2v3-certified computer recycling, IT asset disposition, and
+              certified data destruction for metro Atlanta businesses, with
+              free business pickup and serialized certificates of destruction.
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -233,7 +231,7 @@ export default function ComputerRecyclingAtlantaPage() {
       </section>
 
       {/* How it works */}
-      <section className="py-16 sm:py-20 bg-gray-50">
+      <section className="py-16 sm:py-20 bg-surface-page">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-12 text-center">
             How Atlanta Computer Recycling Works
@@ -266,9 +264,9 @@ export default function ComputerRecyclingAtlantaPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3 max-w-3xl mx-auto mb-6">
             {ACCEPTED_EQUIPMENT.map((item) => (
               <div key={item} className="flex items-start space-x-3">
-                <div className="w-5 h-5 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+                <div className="w-5 h-5 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
                   <svg
-                    className="w-3 h-3 text-white"
+                    className="w-3 h-3 text-primary-green"
                     fill="currentColor"
                     viewBox="0 0 20 20"
                   >
@@ -291,7 +289,7 @@ export default function ComputerRecyclingAtlantaPage() {
       </section>
 
       {/* Certified Data Destruction */}
-      <section className="py-16 sm:py-20 bg-gray-50">
+      <section className="py-16 sm:py-20 bg-surface-page">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 text-center">
             Certified Data Destruction in Atlanta
@@ -437,7 +435,7 @@ export default function ComputerRecyclingAtlantaPage() {
       </section>
 
       {/* Serving Metro Atlanta */}
-      <section className="py-16 sm:py-20 bg-gray-50">
+      <section className="py-16 sm:py-20 bg-surface-page">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 text-center">
             Serving Metro Atlanta
@@ -487,7 +485,7 @@ export default function ComputerRecyclingAtlantaPage() {
       </section>
 
       {/* Individuals & Drop-Off */}
-      <section className="py-16 sm:py-20 bg-gray-50">
+      <section className="py-16 sm:py-20 bg-surface-page">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
             Individuals & Drop-Off
@@ -552,7 +550,7 @@ export default function ComputerRecyclingAtlantaPage() {
       {/* Pickup Form Modal — contact block is the shared Footer component */}
       {showPickupForm && (
         <div
-          className="fixed inset-0 z-[999999] bg-black bg-opacity-75 backdrop-blur-md transition-all duration-300 ease-out"
+          className="fixed inset-0 z-[999999] bg-black/75 backdrop-blur-md transition-all duration-300 ease-out"
           style={{ animation: "fadeIn 300ms ease-out forwards" }}
         >
           <div className="h-full w-full flex items-center justify-center p-0 sm:p-4">

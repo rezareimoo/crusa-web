@@ -91,7 +91,7 @@ export default function Header({ currentPage }: HeaderProps) {
         <Link
           href={service.href}
           onClick={closeDropdown}
-          className={`block px-4 ${dense ? "py-2" : "py-3"} text-sm text-gray-900 hover:bg-gray-50 hover:text-primary-green transition-colors`}
+          className={`block px-4 ${dense ? "py-2" : "py-3"} text-sm text-gray-900 hover:bg-surface-tint hover:text-primary-green transition-colors`}
         >
           <div className="font-medium">{service.name}</div>
           <div
@@ -105,20 +105,36 @@ export default function Header({ currentPage }: HeaderProps) {
             key={child.href}
             href={child.href}
             onClick={closeDropdown}
-            className={`block pl-8 pr-4 ${dense ? "py-2" : "py-2.5"} text-sm text-gray-700 hover:bg-gray-50 hover:text-primary-green transition-colors border-l-2 border-primary-green/30 ml-4`}
+            className={`block pl-8 pr-4 ${dense ? "py-2" : "py-2.5"} text-sm text-gray-700 hover:bg-surface-tint hover:text-primary-green transition-colors border-l-2 border-primary-green/30 ml-4`}
           >
             <div className="font-medium">{child.name}</div>
-            <div className="text-gray-500 text-xs">{child.description}</div>
+            <div className="text-gray-600 text-xs">{child.description}</div>
           </Link>
         ))}
       </div>
     ));
 
   useEffect(() => {
+    // Collapsing the header shrinks the page by ~76px, and the browser's
+    // scroll anchoring shifts scrollY by that amount. With a single threshold
+    // that shift crosses the threshold again and the header flickers between
+    // states. Two thresholds further apart than the height change (hysteresis)
+    // keep each state stable.
+    const COLLAPSE_AT = 140;
+    const EXPAND_AT = 40;
+    let ticking = false;
     const handleScroll = () => {
-      const scrollTop = window.scrollY;
-      setIsScrolled(scrollTop > 100);
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        ticking = false;
+        const scrollTop = window.scrollY;
+        setIsScrolled((prev) =>
+          prev ? scrollTop > EXPAND_AT : scrollTop > COLLAPSE_AT
+        );
+      });
     };
+    handleScroll();
 
     const handleClickOutside = (event: MouseEvent) => {
       const target = event.target as Element;
@@ -376,7 +392,7 @@ export default function Header({ currentPage }: HeaderProps) {
                           key={item.href}
                           href={item.href}
                           onClick={closeAboutDropdown}
-                          className="block px-4 py-2 text-sm text-gray-900 hover:bg-gray-50 hover:text-primary-green transition-colors"
+                          className="block px-4 py-2 text-sm text-gray-900 hover:bg-surface-tint hover:text-primary-green transition-colors"
                         >
                           <div className="font-medium">{item.name}</div>
                           <div className="text-gray-600 text-xs">
@@ -550,7 +566,7 @@ export default function Header({ currentPage }: HeaderProps) {
                           key={item.href}
                           href={item.href}
                           onClick={closeAboutDropdown}
-                          className="block px-4 py-3 text-sm text-gray-900 hover:bg-gray-50 hover:text-primary-green transition-colors"
+                          className="block px-4 py-3 text-sm text-gray-900 hover:bg-surface-tint hover:text-primary-green transition-colors"
                         >
                           <div className="font-medium">{item.name}</div>
                           <div className="text-gray-600 text-xs mt-1">
@@ -592,8 +608,8 @@ export default function Header({ currentPage }: HeaderProps) {
               onClick={() => setMobileMenuOpen(false)}
               className={`block px-3 py-2 text-base font-medium rounded-md transition-colors ${
                 currentPage === "home"
-                  ? "text-primary-green bg-gray-50"
-                  : "text-gray-900 hover:text-primary-green hover:bg-gray-50"
+                  ? "text-primary-green bg-surface-tint"
+                  : "text-gray-900 hover:text-primary-green hover:bg-surface-tint"
               }`}
             >
               HOME
@@ -603,7 +619,7 @@ export default function Header({ currentPage }: HeaderProps) {
               <div
                 className={`w-full flex items-center justify-between px-3 py-2 text-base font-medium rounded-md transition-colors ${
                   currentPage === "services"
-                    ? "text-primary-green bg-gray-50"
+                    ? "text-primary-green bg-surface-tint"
                     : "text-gray-900"
                 }`}
               >
@@ -647,7 +663,7 @@ export default function Header({ currentPage }: HeaderProps) {
                           setMobileMenuOpen(false);
                           setMobileServicesOpen(false);
                         }}
-                        className="block px-3 py-2 text-sm font-medium text-gray-700 hover:text-primary-green hover:bg-gray-50 rounded-md transition-colors"
+                        className="block px-3 py-2 text-sm font-medium text-gray-700 hover:text-primary-green hover:bg-surface-tint rounded-md transition-colors"
                       >
                         {service.name}
                       </Link>
@@ -659,7 +675,7 @@ export default function Header({ currentPage }: HeaderProps) {
                             setMobileMenuOpen(false);
                             setMobileServicesOpen(false);
                           }}
-                          className="block pl-6 pr-3 py-2 text-sm font-medium text-gray-600 hover:text-primary-green hover:bg-gray-50 rounded-md transition-colors"
+                          className="block pl-6 pr-3 py-2 text-sm font-medium text-gray-600 hover:text-primary-green hover:bg-surface-tint rounded-md transition-colors"
                         >
                           {child.name}
                         </Link>
@@ -674,7 +690,7 @@ export default function Header({ currentPage }: HeaderProps) {
               <div
                 className={`w-full flex items-center justify-between px-3 py-2 text-base font-medium rounded-md transition-colors ${
                   isAboutSectionActive
-                    ? "text-primary-green bg-gray-50"
+                    ? "text-primary-green bg-surface-tint"
                     : "text-gray-900"
                 }`}
               >
@@ -718,7 +734,7 @@ export default function Header({ currentPage }: HeaderProps) {
                         setMobileMenuOpen(false);
                         setMobileAboutOpen(false);
                       }}
-                      className="block px-3 py-2 text-sm font-medium text-gray-700 hover:text-primary-green hover:bg-gray-50 rounded-md transition-colors"
+                      className="block px-3 py-2 text-sm font-medium text-gray-700 hover:text-primary-green hover:bg-surface-tint rounded-md transition-colors"
                     >
                       {item.name}
                     </Link>
@@ -729,7 +745,7 @@ export default function Header({ currentPage }: HeaderProps) {
             <Link
               href="/#contact"
               onClick={() => setMobileMenuOpen(false)}
-              className="block px-3 py-2 text-base font-medium text-gray-900 hover:text-primary-green hover:bg-gray-50 rounded-md transition-colors"
+              className="block px-3 py-2 text-base font-medium text-gray-900 hover:text-primary-green hover:bg-surface-tint rounded-md transition-colors"
             >
               CONTACT
             </Link>
@@ -758,7 +774,7 @@ export default function Header({ currentPage }: HeaderProps) {
           >
             <button
               onClick={() => setShowPickupForm(false)}
-              className="absolute top-4 right-4 z-10 bg-gray-900 bg-opacity-80 text-white rounded-full p-2 shadow-lg hover:bg-opacity-100 transition-all duration-200"
+              className="absolute top-4 right-4 z-10 bg-gray-900/80 text-white rounded-full p-2 shadow-lg hover:bg-gray-900/100 transition-all duration-200"
             >
               <svg
                 className="w-6 h-6"

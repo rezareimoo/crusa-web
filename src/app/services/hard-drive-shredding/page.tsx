@@ -82,11 +82,9 @@ export default function HardDriveShredding() {
               in Atlanta and Georgia
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
-              <strong>
-                Physical destruction of HDDs, SSDs, and storage media under R2v3
-                Appendix B at our Suwanee facility—with serialized certificates
-                of destruction.
-              </strong>
+              Physical destruction of HDDs, SSDs, and storage media under R2v3
+              Appendix B at our Suwanee facility—with serialized certificates
+              of destruction.
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -182,16 +180,16 @@ export default function HardDriveShredding() {
             </div>
           </div>
 
-          <div className="mb-16 bg-primary-green rounded-2xl p-8 text-white">
+          <div className="mb-16 bg-surface-deep rounded-2xl p-8 text-white">
             <h2 className="text-3xl font-bold mb-8 text-center">
               NIST Methods Differ by Media Type
             </h2>
             <div className="grid md:grid-cols-2 gap-8">
               <div>
-                <h3 className="text-xl font-bold mb-3">
+                <h3 className="text-xl font-bold mb-3 text-brand-lime">
                   Magnetic HDDs & Tape
                 </h3>
-                <p className="text-gray-100">
+                <p className="text-ink-inverse-muted">
                   Magnetic hard disk drives and magnetic tape may include
                   degaussing as an approved NIST method for that media class.
                   Degaussing affects magnetic domains; it is not a universal
@@ -199,8 +197,8 @@ export default function HardDriveShredding() {
                 </p>
               </div>
               <div>
-                <h3 className="text-xl font-bold mb-3">SSDs & Flash Media</h3>
-                <p className="text-gray-100">
+                <h3 className="text-xl font-bold mb-3 text-brand-lime">SSDs & Flash Media</h3>
+                <p className="text-ink-inverse-muted">
                   Solid-state drives store data in NAND flash, not magnetic
                   media. NIST SP 800-88 is explicit that degaussing is
                   ineffective on flash. SSDs and similar flash media require
@@ -295,7 +293,7 @@ export default function HardDriveShredding() {
 
       {showPickupForm && (
         <div
-          className="fixed inset-0 z-[999999] bg-black bg-opacity-75 backdrop-blur-md transition-all duration-300 ease-out"
+          className="fixed inset-0 z-[999999] bg-black/75 backdrop-blur-md transition-all duration-300 ease-out"
           style={{ animation: "fadeIn 300ms ease-out forwards" }}
         >
           <div className="h-full w-full flex items-center justify-center p-0 sm:p-4">

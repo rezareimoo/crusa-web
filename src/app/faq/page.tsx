@@ -122,7 +122,7 @@ export default function FaqPage() {
             <button
               type="button"
               onClick={() => setShowPickupForm(false)}
-              className="absolute top-4 right-4 z-10 bg-gray-900 bg-opacity-80 text-white rounded-full p-2 shadow-lg hover:bg-opacity-100 transition-all duration-200"
+              className="absolute top-4 right-4 z-10 bg-gray-900/80 text-white rounded-full p-2 shadow-lg hover:bg-gray-900/100 transition-all duration-200"
               aria-label="Close form"
             >
               <svg

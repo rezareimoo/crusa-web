@@ -24,10 +24,8 @@ export default function AboutPageContent() {
               <span className="text-primary-green">Computer Recyclers USA</span>
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
-              <strong>
-                Georgia and Southeast&apos;s Leading R2 Certified Responsible
-                Electronics Recycling & Data Destruction Company Since 2004
-              </strong>
+              Georgia and Southeast&apos;s Leading R2 Certified Responsible
+              Electronics Recycling & Data Destruction Company Since 2004
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -51,12 +49,10 @@ export default function AboutPageContent() {
               </h2>
               <div className="space-y-6">
                 <p className="text-lg sm:text-xl text-gray-600">
-                  <strong>
-                    Founded in 2004 in Georgia, Computer Recyclers USA has built
-                    an unmatched reputation as Georgia and Southeast&apos;s most
-                    trusted partner for secure data destruction, IT Asset
-                    Disposition (ITAD), and responsible electronics recycling.
-                  </strong>
+                  Founded in 2004 in Georgia, Computer Recyclers USA has built
+                  an unmatched reputation as Georgia and Southeast&apos;s most
+                  trusted partner for secure data destruction, IT Asset
+                  Disposition (ITAD), and responsible electronics recycling.
                 </p>
                 <p className="text-base sm:text-lg text-gray-600">
                   What began as a Georgia company focused on secure IT
@@ -83,29 +79,29 @@ export default function AboutPageContent() {
               </div>
             </div>
             <div className="relative mt-8 lg:mt-0">
-              <div className="bg-gradient-to-br from-primary-green to-primary-green-dark rounded-2xl p-6 sm:p-8 text-white">
+              <div className="bg-surface-deep rounded-2xl p-6 sm:p-8 text-white">
                 <h3 className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-center lg:text-left">
                   Georgia&apos;s Trusted IT Recycling Leader
                 </h3>
                 <div className="grid grid-cols-2 gap-4 sm:gap-6">
                   <div className="text-center">
-                    <div className="text-4xl font-bold mb-2">20+</div>
-                    <div className="text-sm opacity-90">Years in Business</div>
+                    <div className="text-4xl font-bold mb-2 text-brand-lime">20+</div>
+                    <div className="text-sm text-ink-inverse-muted">Years in Business</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-4xl font-bold mb-2">5M+</div>
-                    <div className="text-sm opacity-90">Devices Processed</div>
-                    <div className="text-xs opacity-75 mt-1">Since 2004</div>
+                    <div className="text-4xl font-bold mb-2 text-brand-lime">5M+</div>
+                    <div className="text-sm text-ink-inverse-muted">Devices Processed</div>
+                    <div className="text-xs text-ink-inverse-muted mt-1">Since 2004</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-4xl font-bold mb-2">700+</div>
-                    <div className="text-sm opacity-90">Businesses Served</div>
-                    <div className="text-xs opacity-75 mt-1">Since 2004</div>
+                    <div className="text-4xl font-bold mb-2 text-brand-lime">700+</div>
+                    <div className="text-sm text-ink-inverse-muted">Businesses Served</div>
+                    <div className="text-xs text-ink-inverse-muted mt-1">Since 2004</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-4xl font-bold mb-2">100%</div>
+                    <div className="text-4xl font-bold mb-2 text-brand-lime">100%</div>
                     {/* CONFIRM: zero-landfill scope */}
-                    <div className="text-sm opacity-90">
+                    <div className="text-sm text-ink-inverse-muted">
                       Zero Landfill Policy
                     </div>
                   </div>
@@ -117,7 +113,7 @@ export default function AboutPageContent() {
       </section>
 
       {/* Certifications Section - SEO Optimized */}
-      <section className="py-16 sm:py-20 bg-gray-50">
+      <section className="py-16 sm:py-20 bg-surface-page">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12 sm:mb-16 animate-fade-in">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
@@ -131,8 +127,8 @@ export default function AboutPageContent() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             <div className="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 group text-center">
-              <div className="w-20 h-20 bg-primary-green rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-green-dark transition-colors">
-                <span className="text-2xl font-bold text-white">R2</span>
+              <div className="w-20 h-20 bg-surface-tint rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-lime/40 transition-colors">
+                <span className="text-2xl font-bold text-primary-green">R2</span>
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-4">
                 R2 v3 Certified Facility
@@ -145,8 +141,8 @@ export default function AboutPageContent() {
             </div>
 
             <div className="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 group text-center">
-              <div className="w-20 h-20 bg-primary-green rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-green-dark transition-colors">
-                <span className="text-lg font-bold text-white">ISO</span>
+              <div className="w-20 h-20 bg-surface-tint rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-lime/40 transition-colors">
+                <span className="text-lg font-bold text-primary-green">ISO</span>
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-4">
                 ISO 14001:2015 Environmental
@@ -157,8 +153,8 @@ export default function AboutPageContent() {
             </div>
 
             <div className="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 group text-center">
-              <div className="w-20 h-20 bg-primary-green rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-green-dark transition-colors">
-                <span className="text-lg font-bold text-white">ISO</span>
+              <div className="w-20 h-20 bg-surface-tint rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-lime/40 transition-colors">
+                <span className="text-lg font-bold text-primary-green">ISO</span>
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-4">
                 ISO 9001:2015 Quality
@@ -167,8 +163,8 @@ export default function AboutPageContent() {
             </div>
 
             <div className="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 group text-center">
-              <div className="w-20 h-20 bg-primary-green rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-green-dark transition-colors">
-                <span className="text-lg font-bold text-white">ISO</span>
+              <div className="w-20 h-20 bg-surface-tint rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-lime/40 transition-colors">
+                <span className="text-lg font-bold text-primary-green">ISO</span>
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-4">
                 ISO 45001:2018 Safety
@@ -190,20 +186,18 @@ export default function AboutPageContent() {
                 Sustainable Technology Lifecycle Management
               </h2>
               <p className="text-lg sm:text-xl text-gray-600 mb-6 sm:mb-8">
-                <strong>
-                  Computer Recyclers USA empowers businesses to implement
-                  sustainable technology lifecycle management. Beyond responsible
-                  electronics recycling, we help organizations develop
-                  comprehensive IT Asset Disposition (ITAD) strategies that
-                  protect data and the environment.
-                </strong>
+                Computer Recyclers USA empowers businesses to implement
+                sustainable technology lifecycle management. Beyond responsible
+                electronics recycling, we help organizations develop
+                comprehensive IT Asset Disposition (ITAD) strategies that
+                protect data and the environment.
               </p>
 
               <div className="space-y-6">
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-4 h-4 text-primary-green"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
@@ -230,9 +224,9 @@ export default function AboutPageContent() {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-4 h-4 text-primary-green"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
@@ -292,9 +286,9 @@ export default function AboutPageContent() {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-4 h-4 text-primary-green"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
@@ -335,7 +329,7 @@ export default function AboutPageContent() {
       </section>
 
       {/* Speed and Service Section - SEO Optimized */}
-      <section className="pt-8 pb-2 sm:pt-12 sm:pb-3 bg-gray-50">
+      <section className="pt-8 pb-2 sm:pt-12 sm:pb-3 bg-surface-page">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <div className="relative order-2 lg:order-1 hidden sm:block">
@@ -353,20 +347,18 @@ export default function AboutPageContent() {
                 IT Equipment Pickup & Data Destruction
               </h2>
               <p className="text-lg sm:text-xl text-gray-600 mb-6 sm:mb-8">
-                <strong>
-                  Computer Recyclers USA prides itself on rapid response times
-                  throughout Georgia. When businesses need urgent data
-                  destruction or IT equipment removal, we deliver secure
-                  solutions without compromising quality or compliance
-                  standards.
-                </strong>
+                Computer Recyclers USA prides itself on rapid response times
+                throughout Georgia. When businesses need urgent data
+                destruction or IT equipment removal, we deliver secure
+                solutions without compromising quality or compliance
+                standards.
               </p>
 
               <div className="space-y-6">
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-4 h-4 text-primary-green"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
@@ -392,9 +384,9 @@ export default function AboutPageContent() {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-4 h-4 text-primary-green"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
@@ -421,9 +413,9 @@ export default function AboutPageContent() {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <div className="w-8 h-8 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-4 h-4 text-primary-green"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
@@ -510,7 +502,7 @@ export default function AboutPageContent() {
       </section>
 
       {/* Contact Information Section - SEO Optimized */}
-      <section className="py-16 sm:py-20 bg-gray-50">
+      <section className="py-16 sm:py-20 bg-surface-page">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12 sm:mb-16 animate-fade-in">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
@@ -532,9 +524,9 @@ export default function AboutPageContent() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <div className="w-16 h-16 bg-primary-green rounded-lg flex items-center justify-center flex-shrink-0 hover:bg-primary-green-dark transition-colors duration-300 cursor-pointer">
+                  <div className="w-16 h-16 bg-surface-tint rounded-lg flex items-center justify-center flex-shrink-0 hover:bg-brand-lime/40 transition-colors duration-300 cursor-pointer">
                     <svg
-                      className="w-8 h-8 text-white"
+                      className="w-8 h-8 text-primary-green"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -578,9 +570,9 @@ export default function AboutPageContent() {
 
               <div className="flex items-start space-x-6">
                 <a href="tel:770-840-0805">
-                  <div className="w-16 h-16 bg-primary-green rounded-lg flex items-center justify-center flex-shrink-0 hover:bg-primary-green-dark transition-colors duration-300 cursor-pointer">
+                  <div className="w-16 h-16 bg-surface-tint rounded-lg flex items-center justify-center flex-shrink-0 hover:bg-brand-lime/40 transition-colors duration-300 cursor-pointer">
                     <svg
-                      className="w-8 h-8 text-white"
+                      className="w-8 h-8 text-primary-green"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -642,7 +634,7 @@ export default function AboutPageContent() {
           >
             <button
               onClick={() => setShowPickupForm(false)}
-              className="absolute top-4 right-4 z-10 bg-gray-900 bg-opacity-80 text-white rounded-full p-2 shadow-lg hover:bg-opacity-100 transition-all duration-200"
+              className="absolute top-4 right-4 z-10 bg-gray-900/80 text-white rounded-full p-2 shadow-lg hover:bg-gray-900/100 transition-all duration-200"
             >
               <svg
                 className="w-6 h-6"

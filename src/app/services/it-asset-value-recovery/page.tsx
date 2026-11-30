@@ -116,9 +116,9 @@ const faqs = [
 
 function CheckIcon() {
   return (
-    <div className="w-5 h-5 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+    <div className="w-5 h-5 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
       <svg
-        className="w-3 h-3 text-white"
+        className="w-3 h-3 text-primary-green"
         fill="currentColor"
         viewBox="0 0 20 20"
         aria-hidden="true"
@@ -213,11 +213,9 @@ export default function ItAssetValueRecovery() {
               in Georgia
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
-              <strong>
-                Turn retired servers, laptops, and networking equipment into a
-                return. Know the estimated value before pickup, with certified
-                data security from start to finish.
-              </strong>
+              Turn retired servers, laptops, and networking equipment into a
+              return. Know the estimated value before pickup, with certified
+              data security from start to finish.
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -323,7 +321,7 @@ export default function ItAssetValueRecovery() {
             </div>
           </div>
 
-          <div className="mb-16 bg-primary-green rounded-2xl p-8 text-white">
+          <div className="mb-16 bg-surface-deep rounded-2xl p-8 text-white">
             <h2 className="text-3xl font-bold mb-8 text-center">
               Our IT Asset Value Recovery Process
             </h2>
@@ -333,8 +331,8 @@ export default function ItAssetValueRecovery() {
                   <div className="w-12 h-12 bg-white text-primary-green-darker rounded-full flex items-center justify-center font-bold text-xl mb-4">
                     {index + 1}
                   </div>
-                  <h3 className="text-xl font-bold mb-3">{step.title}</h3>
-                  <p className="text-gray-100">{step.description}</p>
+                  <h3 className="text-xl font-bold mb-3 text-brand-lime">{step.title}</h3>
+                  <p className="text-ink-inverse-muted">{step.description}</p>
                 </li>
               ))}
             </ol>
@@ -555,7 +553,7 @@ export default function ItAssetValueRecovery() {
 
       {showPickupForm && (
         <div
-          className="fixed inset-0 z-[999999] bg-black bg-opacity-75 backdrop-blur-md transition-all duration-300 ease-out"
+          className="fixed inset-0 z-[999999] bg-black/75 backdrop-blur-md transition-all duration-300 ease-out"
           style={{ animation: "fadeIn 300ms ease-out forwards" }}
         >
           <div className="h-full w-full flex items-center justify-center p-0 sm:p-4">

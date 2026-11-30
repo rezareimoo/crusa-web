@@ -23,18 +23,16 @@ export default function Services() {
               Our <span className="text-primary-green">ITAD Services</span>
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
-              <strong>
-                Certified data destruction, IT asset value recovery, data
-                center decommissioning, and responsible electronics recycling
-                for{" "}
-                <Link
-                  href="/service-area/georgia"
-                  className="text-primary-green hover:text-primary-green-dark font-bold"
-                >
-                  Georgia
-                </Link>{" "}
-                and Southeast businesses of all sizes
-              </strong>
+              Certified data destruction, IT asset value recovery, data
+              center decommissioning, and responsible electronics recycling
+              for{" "}
+              <Link
+                href="/service-area/georgia"
+                className="text-primary-green hover:text-primary-green-dark font-bold"
+              >
+                Georgia
+              </Link>{" "}
+              and Southeast businesses of all sizes
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -56,9 +54,9 @@ export default function Services() {
             <div className="grid lg:grid-cols-2 gap-8 sm:gap-12 lg:gap-16 items-center">
               <div className="order-2 lg:order-1">
                 <div className="flex flex-col sm:flex-row items-start sm:items-center mb-4 sm:mb-6">
-                  <div className="w-14 h-14 sm:w-16 sm:h-16 bg-primary-green rounded-lg flex items-center justify-center mb-4 sm:mb-0 sm:mr-4 lg:mr-6 flex-shrink-0">
+                  <div className="w-14 h-14 sm:w-16 sm:h-16 bg-surface-tint rounded-lg flex items-center justify-center mb-4 sm:mb-0 sm:mr-4 lg:mr-6 flex-shrink-0">
                     <svg
-                      className="w-7 h-7 sm:w-8 sm:h-8 text-white"
+                      className="w-7 h-7 sm:w-8 sm:h-8 text-primary-green"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -76,19 +74,17 @@ export default function Services() {
                   </h2>
                 </div>
                 <p className="text-base sm:text-lg lg:text-xl text-gray-600 mb-6 sm:mb-8">
-                  <strong>
-                    NIST SP 800-88 data destruction in Georgia under R2v3
-                    Appendix B. Choose physical shredding or logical
-                    sanitization based on media type, sensitivity, and whether
-                    you need reuse value.
-                  </strong>
+                  NIST SP 800-88 data destruction in Georgia under R2v3
+                  Appendix B. Choose physical shredding or logical
+                  sanitization based on media type, sensitivity, and whether
+                  you need reuse value.
                 </p>
 
                 <div className="space-y-6">
                   <div className="flex items-start space-x-4">
-                    <div className="w-6 h-6 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-6 h-6 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                       <svg
-                        className="w-3 h-3 text-white"
+                        className="w-3 h-3 text-primary-green"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                       >
@@ -104,25 +100,23 @@ export default function Services() {
                         Hard Drive & SSD Shredding
                       </h3>
                       <p className="text-gray-600">
-                        <strong>
-                          Physical destruction at our Suwanee facility with
-                          serialized certificates.{" "}
-                          <Link
-                            href="/services/hard-drive-shredding"
-                            className="text-primary-green hover:text-primary-green-dark"
-                          >
-                            Hard drive shredding Atlanta
-                          </Link>
-                          .
-                        </strong>
+                        Physical destruction at our Suwanee facility with
+                        serialized certificates.{" "}
+                        <Link
+                          href="/services/hard-drive-shredding"
+                          className="text-primary-green hover:text-primary-green-dark"
+                        >
+                          Hard drive shredding Atlanta
+                        </Link>
+                        .
                       </p>
                     </div>
                   </div>
 
                   <div className="flex items-start space-x-4">
-                    <div className="w-6 h-6 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-6 h-6 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                       <svg
-                        className="w-3 h-3 text-white"
+                        className="w-3 h-3 text-primary-green"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                       >
@@ -138,25 +132,23 @@ export default function Services() {
                         Certified Data Sanitization
                       </h3>
                       <p className="text-gray-600">
-                        <strong>
-                          Logical erasure under Appendix B so drives retain
-                          resale value.{" "}
-                          <Link
-                            href="/services/data-sanitization"
-                            className="text-primary-green hover:text-primary-green-dark"
-                          >
-                            Data sanitization
-                          </Link>{" "}
-                          with independent verification sampling.
-                        </strong>
+                        Logical erasure under Appendix B so drives retain
+                        resale value.{" "}
+                        <Link
+                          href="/services/data-sanitization"
+                          className="text-primary-green hover:text-primary-green-dark"
+                        >
+                          Data sanitization
+                        </Link>{" "}
+                        with independent verification sampling.
                       </p>
                     </div>
                   </div>
 
                   <div className="flex items-start space-x-4">
-                    <div className="w-6 h-6 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-6 h-6 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                       <svg
-                        className="w-3 h-3 text-white"
+                        className="w-3 h-3 text-primary-green"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                       >
@@ -172,11 +164,9 @@ export default function Services() {
                         Regulatory Compliance
                       </h3>
                       <p className="text-gray-600">
-                        <strong>
-                          Processes align with HIPAA, SOX, GLBA, and FACTA.
-                          Certificates of destruction and audit reports in 5–10
-                          business days from pickup.
-                        </strong>
+                        Processes align with HIPAA, SOX, GLBA, and FACTA.
+                        Certificates of destruction and audit reports in 5–10
+                        business days from pickup.
                       </p>
                     </div>
                   </div>
@@ -237,9 +227,9 @@ export default function Services() {
 
               <div className="order-1 lg:order-2">
                 <div className="flex flex-col sm:flex-row items-start sm:items-center mb-4 sm:mb-6">
-                  <div className="w-14 h-14 sm:w-16 sm:h-16 bg-primary-green rounded-lg flex items-center justify-center mb-4 sm:mb-0 sm:mr-4 lg:mr-6 flex-shrink-0">
+                  <div className="w-14 h-14 sm:w-16 sm:h-16 bg-surface-tint rounded-lg flex items-center justify-center mb-4 sm:mb-0 sm:mr-4 lg:mr-6 flex-shrink-0">
                     <svg
-                      className="w-7 h-7 sm:w-8 sm:h-8 text-white"
+                      className="w-7 h-7 sm:w-8 sm:h-8 text-primary-green"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -257,18 +247,16 @@ export default function Services() {
                   </h2>
                 </div>
                 <p className="text-base sm:text-lg lg:text-xl text-gray-600 mb-6 sm:mb-8">
-                  <strong>
-                    Turn retired IT equipment into a return. We estimate value
-                    from your asset configurations before pickup, protect your
-                    data, and remarket eligible assets.
-                  </strong>
+                  Turn retired IT equipment into a return. We estimate value
+                  from your asset configurations before pickup, protect your
+                  data, and remarket eligible assets.
                 </p>
 
                 <div className="space-y-6">
                   <div className="flex items-start space-x-4">
-                    <div className="w-6 h-6 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-6 h-6 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                       <svg
-                        className="w-3 h-3 text-white"
+                        className="w-3 h-3 text-primary-green"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                       >
@@ -284,17 +272,15 @@ export default function Services() {
                         Estimate Before Pickup
                       </h3>
                       <p className="text-gray-600">
-                        <strong>
-                          Share make, model, CPU, memory, storage, and condition,
-                          and we quote an estimated value up front.
-                        </strong>
+                        Share make, model, CPU, memory, storage, and condition,
+                        and we quote an estimated value up front.
                       </p>
                     </div>
                   </div>
                   <div className="flex items-start space-x-4">
-                    <div className="w-6 h-6 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-6 h-6 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                       <svg
-                        className="w-3 h-3 text-white"
+                        className="w-3 h-3 text-primary-green"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                       >
@@ -310,17 +296,15 @@ export default function Services() {
                         Audits & Certificates
                       </h3>
                       <p className="text-gray-600">
-                        <strong>
-                          Serialized audit reports, certificates of destruction,
-                          and certificates of recycling for every pickup.
-                        </strong>
+                        Serialized audit reports, certificates of destruction,
+                        and certificates of recycling for every pickup.
                       </p>
                     </div>
                   </div>
                   <div className="flex items-start space-x-4">
-                    <div className="w-6 h-6 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-6 h-6 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                       <svg
-                        className="w-3 h-3 text-white"
+                        className="w-3 h-3 text-primary-green"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                       >
@@ -336,10 +320,8 @@ export default function Services() {
                         Flexible Payment
                       </h3>
                       <p className="text-gray-600">
-                        <strong>
-                          Paid after your assets are audited, or in special cases
-                          before pickup, as a percentage or the full estimate.
-                        </strong>
+                        Paid after your assets are audited, or in special cases
+                        before pickup, as a percentage or the full estimate.
                       </p>
                     </div>
                   </div>
@@ -375,9 +357,9 @@ export default function Services() {
             <div className="grid lg:grid-cols-2 gap-8 sm:gap-12 lg:gap-16 items-center">
               <div className="order-2 lg:order-1">
                 <div className="flex flex-col sm:flex-row items-start sm:items-center mb-4 sm:mb-6">
-                  <div className="w-14 h-14 sm:w-16 sm:h-16 bg-primary-green rounded-lg flex items-center justify-center mb-4 sm:mb-0 sm:mr-4 lg:mr-6 flex-shrink-0">
+                  <div className="w-14 h-14 sm:w-16 sm:h-16 bg-surface-tint rounded-lg flex items-center justify-center mb-4 sm:mb-0 sm:mr-4 lg:mr-6 flex-shrink-0">
                     <svg
-                      className="w-7 h-7 sm:w-8 sm:h-8 text-white"
+                      className="w-7 h-7 sm:w-8 sm:h-8 text-primary-green"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -395,18 +377,16 @@ export default function Services() {
                   </h2>
                 </div>
                 <p className="text-base sm:text-lg lg:text-xl text-gray-600 mb-6 sm:mb-8">
-                  <strong>
-                    Retire servers, storage, and network equipment with an R2v3
-                    certified partner based in Suwanee, GA, minutes from metro
-                    Atlanta&apos;s data center corridor.
-                  </strong>
+                  Retire servers, storage, and network equipment with an R2v3
+                  certified partner based in Suwanee, GA, minutes from metro
+                  Atlanta&apos;s data center corridor.
                 </p>
 
                 <div className="space-y-6">
                   <div className="flex items-start space-x-4">
-                    <div className="w-6 h-6 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-6 h-6 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                       <svg
-                        className="w-3 h-3 text-white"
+                        className="w-3 h-3 text-primary-green"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                       >
@@ -422,17 +402,15 @@ export default function Services() {
                         Full Asset Testing
                       </h3>
                       <p className="text-gray-600">
-                        <strong>
-                          Every server, array, and switch is tested, with its
-                          configuration recorded by serial number.
-                        </strong>
+                        Every server, array, and switch is tested, with its
+                        configuration recorded by serial number.
                       </p>
                     </div>
                   </div>
                   <div className="flex items-start space-x-4">
-                    <div className="w-6 h-6 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-6 h-6 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                       <svg
-                        className="w-3 h-3 text-white"
+                        className="w-3 h-3 text-primary-green"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                       >
@@ -448,17 +426,15 @@ export default function Services() {
                         Enterprise Sanitization or Shredding
                       </h3>
                       <p className="text-gray-600">
-                        <strong>
-                          R2v3 Appendix B sanitization to preserve value, or
-                          physical shredding when your policy requires it.
-                        </strong>
+                        R2v3 Appendix B sanitization to preserve value, or
+                        physical shredding when your policy requires it.
                       </p>
                     </div>
                   </div>
                   <div className="flex items-start space-x-4">
-                    <div className="w-6 h-6 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-6 h-6 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                       <svg
-                        className="w-3 h-3 text-white"
+                        className="w-3 h-3 text-primary-green"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                       >
@@ -474,10 +450,8 @@ export default function Services() {
                         Value Recovery
                       </h3>
                       <p className="text-gray-600">
-                        <strong>
-                          Eligible equipment is remarketed so your decommission
-                          offsets its own cost.
-                        </strong>
+                        Eligible equipment is remarketed so your decommission
+                        offsets its own cost.
                       </p>
                     </div>
                   </div>
@@ -537,9 +511,9 @@ export default function Services() {
 
               <div className="order-1 lg:order-2">
                 <div className="flex flex-col sm:flex-row items-start sm:items-center mb-4 sm:mb-6">
-                  <div className="w-14 h-14 sm:w-16 sm:h-16 bg-primary-green rounded-lg flex items-center justify-center mb-4 sm:mb-0 sm:mr-4 lg:mr-6 flex-shrink-0">
+                  <div className="w-14 h-14 sm:w-16 sm:h-16 bg-surface-tint rounded-lg flex items-center justify-center mb-4 sm:mb-0 sm:mr-4 lg:mr-6 flex-shrink-0">
                     <svg
-                      className="w-7 h-7 sm:w-8 sm:h-8 text-white"
+                      className="w-7 h-7 sm:w-8 sm:h-8 text-primary-green"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -557,20 +531,18 @@ export default function Services() {
                   </h2>
                 </div>
                 <p className="text-base sm:text-lg lg:text-xl text-gray-600 mb-6 sm:mb-8">
-                  <strong>
-                    We provide complimentary pickup for businesses and corporate
-                    organizations throughout Georgia and Southeast States for all
-                    types of IT equipment, regardless of age or condition. Our
-                    professional team handles the logistics so you can focus on
-                    your business operations.
-                  </strong>
+                  We provide complimentary pickup for businesses and corporate
+                  organizations throughout Georgia and Southeast States for all
+                  types of IT equipment, regardless of age or condition. Our
+                  professional team handles the logistics so you can focus on
+                  your business operations.
                 </p>
 
                 <div className="space-y-6">
                   <div className="flex items-start space-x-4">
-                    <div className="w-6 h-6 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-6 h-6 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                       <svg
-                        className="w-3 h-3 text-white"
+                        className="w-3 h-3 text-primary-green"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                       >
@@ -586,19 +558,17 @@ export default function Services() {
                         Statewide Coverage
                       </h3>
                       <p className="text-gray-600">
-                        <strong>
-                          Serving all cities and counties across Georgia and
-                          Southeast States with reliable pickup scheduling that
-                          works around your business hours and requirements.
-                        </strong>
+                        Serving all cities and counties across Georgia and
+                        Southeast States with reliable pickup scheduling that
+                        works around your business hours and requirements.
                       </p>
                     </div>
                   </div>
 
                   <div className="flex items-start space-x-4">
-                    <div className="w-6 h-6 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-6 h-6 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                       <svg
-                        className="w-3 h-3 text-white"
+                        className="w-3 h-3 text-primary-green"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                       >
@@ -614,19 +584,17 @@ export default function Services() {
                         All Equipment Types
                       </h3>
                       <p className="text-gray-600">
-                        <strong>
-                          Computers, servers, laptops, monitors, printers,
-                          networking equipment, and all other electronic devices
-                          - working or non-working condition accepted.
-                        </strong>
+                        Computers, servers, laptops, monitors, printers,
+                        networking equipment, and all other electronic devices
+                        - working or non-working condition accepted.
                       </p>
                     </div>
                   </div>
 
                   <div className="flex items-start space-x-4">
-                    <div className="w-6 h-6 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-6 h-6 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                       <svg
-                        className="w-3 h-3 text-white"
+                        className="w-3 h-3 text-primary-green"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                       >
@@ -642,11 +610,9 @@ export default function Services() {
                         Flexible Scheduling
                       </h3>
                       <p className="text-gray-600">
-                        <strong>
-                          Convenient appointment times including evenings and
-                          weekends to minimize disruption to your business
-                          operations.
-                        </strong>
+                        Convenient appointment times including evenings and
+                        weekends to minimize disruption to your business
+                        operations.
                       </p>
                     </div>
                   </div>
@@ -682,9 +648,9 @@ export default function Services() {
             <div className="grid lg:grid-cols-2 gap-8 sm:gap-12 lg:gap-16 items-center">
               <div className="order-2 lg:order-1">
                 <div className="flex flex-col sm:flex-row items-start sm:items-center mb-4 sm:mb-6">
-                  <div className="w-14 h-14 sm:w-16 sm:h-16 bg-primary-green rounded-lg flex items-center justify-center mb-4 sm:mb-0 sm:mr-4 lg:mr-6 flex-shrink-0">
+                  <div className="w-14 h-14 sm:w-16 sm:h-16 bg-surface-tint rounded-lg flex items-center justify-center mb-4 sm:mb-0 sm:mr-4 lg:mr-6 flex-shrink-0">
                     <svg
-                      className="w-7 h-7 sm:w-8 sm:h-8 text-white"
+                      className="w-7 h-7 sm:w-8 sm:h-8 text-primary-green"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -702,19 +668,17 @@ export default function Services() {
                   </h2>
                 </div>
                 <p className="text-base sm:text-lg lg:text-xl text-gray-600 mb-6 sm:mb-8">
-                  <strong>
-                    Our R2v3 certified facility ensures environmentally
-                    responsible recycling of all electronic equipment using
-                    industry-leading processes that minimize environmental
-                    impact while maximizing material recovery.
-                  </strong>
+                  Our R2v3 certified facility ensures environmentally
+                  responsible recycling of all electronic equipment using
+                  industry-leading processes that minimize environmental
+                  impact while maximizing material recovery.
                 </p>
 
                 <div className="space-y-6">
                   <div className="flex items-start space-x-4">
-                    <div className="w-6 h-6 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-6 h-6 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                       <svg
-                        className="w-3 h-3 text-white"
+                        className="w-3 h-3 text-primary-green"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                       >
@@ -730,19 +694,17 @@ export default function Services() {
                         Zero Landfill Guarantee
                       </h3>
                       <p className="text-gray-600">
-                        <strong>
-                          100% of materials are either refurbished for reuse or
-                          broken down into raw materials for manufacturing -
-                          nothing goes to landfills.
-                        </strong>
+                        100% of materials are either refurbished for reuse or
+                        broken down into raw materials for manufacturing -
+                        nothing goes to landfills.
                       </p>
                     </div>
                   </div>
 
                   <div className="flex items-start space-x-4">
-                    <div className="w-6 h-6 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-6 h-6 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                       <svg
-                        className="w-3 h-3 text-white"
+                        className="w-3 h-3 text-primary-green"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                       >
@@ -758,19 +720,17 @@ export default function Services() {
                         R2v3 Appendix B — Data Sanitization
                       </h3>
                       <p className="text-gray-600">
-                        <strong>
-                          Certified physical shredding and logical sanitization
-                          under R2v3 Appendix B, with documented downstream
-                          tracking for recycled materials.
-                        </strong>
+                        Certified physical shredding and logical sanitization
+                        under R2v3 Appendix B, with documented downstream
+                        tracking for recycled materials.
                       </p>
                     </div>
                   </div>
 
                   <div className="flex items-start space-x-4">
-                    <div className="w-6 h-6 bg-primary-green rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-6 h-6 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                       <svg
-                        className="w-3 h-3 text-white"
+                        className="w-3 h-3 text-primary-green"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                       >
@@ -786,12 +746,10 @@ export default function Services() {
                         Detailed Reporting
                       </h3>
                       <p className="text-gray-600">
-                        <strong>
-                          Comprehensive recycling reports showing exactly how
-                          your equipment was processed, including weight
-                          diverted from landfills and environmental impact
-                          metrics.
-                        </strong>
+                        Comprehensive recycling reports showing exactly how
+                        your equipment was processed, including weight
+                        diverted from landfills and environmental impact
+                        metrics.
                       </p>
                     </div>
                   </div>
@@ -839,7 +797,7 @@ export default function Services() {
       {/* Pickup Form Modal */}
       {showPickupForm && (
         <div
-          className="fixed inset-0 z-[999999] bg-black bg-opacity-75 backdrop-blur-md transition-all duration-300 ease-out"
+          className="fixed inset-0 z-[999999] bg-black/75 backdrop-blur-md transition-all duration-300 ease-out"
           style={{ animation: "fadeIn 300ms ease-out forwards" }}
         >
           {/* Mobile: Full screen, Desktop: Centered */}

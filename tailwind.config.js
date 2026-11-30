@@ -1,10 +1,11 @@
+// NOTE: Not loaded by Tailwind v4 (no @config). Source of truth is src/app/globals.css.
 module.exports = {
   theme: {
     extend: {
       colors: {
-        "primary-green": "#22c55e", // Tailwind green-500
-        "primary-green-dark": "#16a34a", // Tailwind green-600
-        "primary-green-darker": "#15803d", // darker for link/header readability
+        "primary-green": "#106838", // logo forest green
+        "primary-green-dark": "#0b4f2a", // forest hover/active
+        "primary-green-darker": "#0b4f2a", // same as dark
         "hero-overlay": "rgba(0,0,0,0.2)",
       },
     },

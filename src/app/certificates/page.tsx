@@ -194,11 +194,9 @@ export default function Certificates() {
               Our <span className="text-primary-green">Certifications</span>
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
-              <strong>
-                Computer Recyclers USA is fully certified and compliant with
-                industry-leading standards for quality, environmental
-                responsibility, and occupational safety.
-              </strong>
+              Computer Recyclers USA is fully certified and compliant with
+              industry-leading standards for quality, environmental
+              responsibility, and occupational safety.
             </p>
           </div>
         </div>
@@ -215,7 +213,7 @@ export default function Certificates() {
                 style={{ animationDelay: `${index * 100}ms` }}
               >
                 <div className="flex items-start space-x-6 mb-6">
-                  <div className="w-16 h-16 bg-primary-green rounded-lg flex items-center justify-center flex-shrink-0">
+                  <div className="w-16 h-16 bg-surface-tint rounded-lg flex items-center justify-center flex-shrink-0">
                     {cert.icon}
                   </div>
                   <div className="flex-1">
@@ -276,7 +274,7 @@ export default function Certificates() {
       </section>
 
       {/* Additional Information Section */}
-      <section className="py-16 sm:py-20 bg-gray-50">
+      <section className="py-16 sm:py-20 bg-surface-page">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
@@ -291,8 +289,8 @@ export default function Certificates() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center">
-              <div className="w-16 h-16 bg-primary-green rounded-full flex items-center justify-center mx-auto mb-4">
-                <span className="text-2xl font-bold text-white">R2v3</span>
+              <div className="w-16 h-16 bg-surface-tint rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-2xl font-bold text-primary-green">R2v3</span>
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-2">
                 Responsible Recycling
@@ -304,8 +302,8 @@ export default function Certificates() {
             </div>
 
             <div className="text-center">
-              <div className="w-16 h-16 bg-primary-green rounded-full flex items-center justify-center mx-auto mb-4">
-                <span className="text-xl font-bold text-white">ISO</span>
+              <div className="w-16 h-16 bg-surface-tint rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-xl font-bold text-primary-green">ISO</span>
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-2">
                 Quality Management
@@ -317,8 +315,8 @@ export default function Certificates() {
             </div>
 
             <div className="text-center">
-              <div className="w-16 h-16 bg-primary-green rounded-full flex items-center justify-center mx-auto mb-4">
-                <span className="text-xl font-bold text-white">ISO</span>
+              <div className="w-16 h-16 bg-surface-tint rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-xl font-bold text-primary-green">ISO</span>
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-2">
                 Environmental Care
@@ -330,8 +328,8 @@ export default function Certificates() {
             </div>
 
             <div className="text-center">
-              <div className="w-16 h-16 bg-primary-green rounded-full flex items-center justify-center mx-auto mb-4">
-                <span className="text-xl font-bold text-white">ISO</span>
+              <div className="w-16 h-16 bg-surface-tint rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-xl font-bold text-primary-green">ISO</span>
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-2">
                 Safety First
@@ -348,7 +346,7 @@ export default function Certificates() {
       {/* Certificate Modal/Lightbox */}
       {selectedCertificate !== null && (
         <div
-          className="fixed inset-0 z-[999999] flex items-center justify-center p-4 bg-black bg-opacity-75 backdrop-blur-sm transition-all duration-300 ease-out"
+          className="fixed inset-0 z-[999999] flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm transition-all duration-300 ease-out"
           onClick={() => setSelectedCertificate(null)}
           style={{ animation: "fadeIn 200ms ease-out forwards" }}
         >
@@ -360,7 +358,7 @@ export default function Certificates() {
             {/* Close Button */}
             <button
               onClick={() => setSelectedCertificate(null)}
-              className="absolute top-4 right-4 z-10 bg-gray-900 bg-opacity-80 text-white rounded-full p-2 shadow-lg hover:bg-opacity-100 transition-all duration-200"
+              className="absolute top-4 right-4 z-10 bg-gray-900/80 text-white rounded-full p-2 shadow-lg hover:bg-gray-900/100 transition-all duration-200"
               aria-label="Close certificate view"
             >
               <svg
