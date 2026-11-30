@@ -25,6 +25,16 @@ export const serviceNavLinks: ServiceLink[] = [
     ],
   },
   {
+    name: "IT Asset Value Recovery",
+    href: "/services/it-asset-value-recovery",
+    description: "Estimate before pickup, remarketing for value",
+  },
+  {
+    name: "Data Center Decommissioning",
+    href: "/services/data-center-decommissioning",
+    description: "Asset testing, sanitization, and value recovery",
+  },
+  {
     name: "Free IT Equipment Pickup",
     href: "/services/free-it-equipment-pickup",
     description: "Complimentary pickup throughout Georgia",
@@ -49,6 +59,14 @@ export const footerServiceLinks: { name: string; href: string }[] = [
   {
     name: "Data Sanitization",
     href: "/services/data-sanitization",
+  },
+  {
+    name: "IT Asset Value Recovery",
+    href: "/services/it-asset-value-recovery",
+  },
+  {
+    name: "Data Center Decommissioning",
+    href: "/services/data-center-decommissioning",
   },
   {
     name: "Free IT Equipment Pickup",

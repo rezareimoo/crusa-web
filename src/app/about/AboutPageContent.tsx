@@ -271,7 +271,22 @@ export default function AboutPageContent() {
                       >
                         logical data sanitization
                       </Link>{" "}
-                      under R2v3 Appendix B.
+                      under R2v3 Appendix B, which lets us return value on
+                      eligible equipment through{" "}
+                      <Link
+                        href="/services/it-asset-value-recovery"
+                        className="text-primary-green hover:text-primary-green-dark font-semibold"
+                      >
+                        IT asset value recovery
+                      </Link>{" "}
+                      and{" "}
+                      <Link
+                        href="/services/data-center-decommissioning"
+                        className="text-primary-green hover:text-primary-green-dark font-semibold"
+                      >
+                        data center decommissioning
+                      </Link>
+                      .
                     </p>
                   </div>
                 </div>

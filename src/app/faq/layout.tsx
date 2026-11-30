@@ -127,6 +127,30 @@ const faqStructuredData = {
     },
     {
       "@type": "Service",
+      name: "IT Asset Value Recovery",
+      description:
+        "IT asset value recovery and remarketing in Georgia. Configuration-based estimate before pickup, certified data sanitization, audits and certificates of recycling, and payment after audit or before pickup in select cases.",
+      url: "https://www.crusallc.com/services/it-asset-value-recovery",
+      areaServed: {
+        "@type": "State",
+        name: "Georgia",
+      },
+      provider: { "@id": ORGANIZATION_ID },
+    },
+    {
+      "@type": "Service",
+      name: "Data Center Decommissioning",
+      description:
+        "Data center decommissioning in Suwanee, Atlanta, and across Georgia with full asset testing, enterprise data sanitization or shredding, and IT asset value recovery.",
+      url: "https://www.crusallc.com/services/data-center-decommissioning",
+      areaServed: {
+        "@type": "State",
+        name: "Georgia",
+      },
+      provider: { "@id": ORGANIZATION_ID },
+    },
+    {
+      "@type": "Service",
       name: "Free IT Equipment Pickup Services",
       description:
         "Complimentary B2B IT equipment pickup for businesses and corporate organizations throughout Georgia. Professional packing assistance and fully audited reports provided.",

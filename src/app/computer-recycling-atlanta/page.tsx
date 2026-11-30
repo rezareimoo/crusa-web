@@ -364,7 +364,22 @@ export default function ComputerRecyclingAtlantaPage() {
           </div>
           <p className="text-lg text-gray-600 text-center max-w-3xl mx-auto">
             Onsite witnessed destruction is available on request for
-            organizations with witness requirements.
+            organizations with witness requirements. Retiring servers or a full
+            server room? See{" "}
+            <Link
+              href="/services/data-center-decommissioning"
+              className="text-primary-green hover:text-primary-green-dark font-semibold"
+            >
+              data center decommissioning in Atlanta
+            </Link>{" "}
+            and{" "}
+            <Link
+              href="/services/it-asset-value-recovery"
+              className="text-primary-green hover:text-primary-green-dark font-semibold"
+            >
+              IT asset value recovery
+            </Link>
+            .
           </p>
         </div>
       </section>

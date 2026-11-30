@@ -51,6 +51,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: "https://www.crusallc.com/services/it-asset-value-recovery",
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: "https://www.crusallc.com/services/data-center-decommissioning",
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: "https://www.crusallc.com/services/free-it-equipment-pickup",
       lastModified: new Date(),
       changeFrequency: "monthly",

@@ -73,6 +73,26 @@ export default function StructuredData({ data }: StructuredDataProps) {
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
+            name: "IT Asset Value Recovery",
+            description:
+              "IT asset remarketing with a configuration-based estimate before pickup and certified data handling",
+            url: "https://www.crusallc.com/services/it-asset-value-recovery",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Data Center Decommissioning",
+            description:
+              "Data center decommissioning with full asset testing, enterprise data sanitization or shredding, and value recovery",
+            url: "https://www.crusallc.com/services/data-center-decommissioning",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
             name: "Computer Recycling",
             description:
               "Professional computer and IT equipment recycling services",

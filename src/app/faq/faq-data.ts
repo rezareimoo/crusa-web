@@ -10,7 +10,7 @@ export interface FaqSection {
 
 /** Shared with layout metadata and JSON-LD WebPage */
 export const FAQ_PAGE_DESCRIPTION =
-  "Frequently asked questions about data destruction, NIST 800-88, R2v3 certification, free IT pickup across Georgia, equipment we accept, compliance documentation, and more from Computer Recyclers USA.";
+  "Frequently asked questions about data destruction, NIST 800-88, R2v3 certification, free IT pickup across Georgia, IT asset value recovery, data center decommissioning, equipment we accept, compliance documentation, and more from Computer Recyclers USA.";
 
 export const faqSections: FaqSection[] = [
   {
@@ -107,6 +107,21 @@ export const faqSections: FaqSection[] = [
         question: "Do you accept TVs and what are the recycling fees?",
         answer:
           "Yes, we accept televisions for recycling. A $25 fee applies to TVs under 65 inches. TVs 65 inches and larger are $45. Any CRT television carries a $150 recycling fee. Contact us if you have questions about drop-off or volume.",
+      },
+    ],
+  },
+  {
+    heading: "IT Asset Value Recovery & Data Centers",
+    items: [
+      {
+        question: "Can we get paid for our retired IT equipment?",
+        answer:
+          "Yes. Through IT asset value recovery, we give you an estimate based on the configuration of your assets before pickup. After pickup, we securely handle the data, send audits and certificates of recycling, and prepare eligible assets for remarketing. Value is paid after the assets are audited, or in some special cases before the pickup occurs, either a percentage of the estimated value or the whole estimated value.",
+      },
+      {
+        question: "Do you handle data center decommissioning?",
+        answer:
+          "Yes. We decommission servers, storage, and network equipment for data centers, server rooms, and colocation spaces across Georgia. Projects include full asset testing and enterprise data sanitization or shredding. Sanitization is recommended where your policy allows it, because sanitized equipment keeps more of its value for recovery.",
       },
     ],
   },
