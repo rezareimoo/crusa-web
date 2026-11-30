@@ -326,7 +326,21 @@ export default function DataDestructionHub() {
                   Georgia
                 </Link>{" "}
                 and Southeast states, subject to logistics-based volume
-                minimums.
+                minimums. Sanitized equipment can also return value through{" "}
+                <Link
+                  href="/services/it-asset-value-recovery"
+                  className="text-primary-green hover:text-primary-green-dark font-bold"
+                >
+                  IT asset value recovery
+                </Link>
+                , including full{" "}
+                <Link
+                  href="/services/data-center-decommissioning"
+                  className="text-primary-green hover:text-primary-green-dark font-bold"
+                >
+                  data center decommissioning
+                </Link>{" "}
+                projects.
               </p>
             </div>
             <div className="text-center">

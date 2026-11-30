@@ -170,16 +170,20 @@ export default function DataSanitization() {
               </div>
             </div>
 
-            <div className="relative hidden md:block">
+            <figure className="relative hidden md:block">
               <Image
-                src="/shredder-nobg.png"
-                alt="Certified data sanitization and hard drive wiping process in Georgia"
-                width={600}
-                height={400}
-                className="w-full h-auto"
+                src="/sample-certificate-of-destruction.png"
+                alt="Sample serialized certificate of destruction listing each drive's serial number, NIST 800-88 sanitization method, status, and time of completion"
+                width={1984}
+                height={1144}
+                className="w-full h-auto rounded-xl border border-gray-200 shadow-xl"
                 priority
               />
-            </div>
+              <figcaption className="mt-4 text-sm text-gray-500 text-center">
+                Sample certificate: every drive is listed by serial number with
+                its sanitization method and completion time.
+              </figcaption>
+            </figure>
           </div>
 
           <div className="mb-16 bg-primary-green rounded-2xl p-8 text-white">
@@ -220,7 +224,22 @@ export default function DataSanitization() {
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto text-center mb-12">
               Sanitized drives retain resale value. Shredded drives return scrap
-              value only. Certification is what makes responsible reuse possible.
+              value only. Certification is what makes responsible reuse
+              possible, and what powers our{" "}
+              <Link
+                href="/services/it-asset-value-recovery"
+                className="text-primary-green hover:text-primary-green-dark font-bold"
+              >
+                IT asset value recovery
+              </Link>{" "}
+              and{" "}
+              <Link
+                href="/services/data-center-decommissioning"
+                className="text-primary-green hover:text-primary-green-dark font-bold"
+              >
+                data center decommissioning
+              </Link>{" "}
+              programs.
             </p>
             <div className="grid md:grid-cols-2 gap-8">
               <div className="bg-white border-2 border-gray-200 rounded-xl p-8">
