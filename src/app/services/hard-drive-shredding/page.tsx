@@ -18,7 +18,7 @@ export default function HardDriveShredding() {
     "@type": "Service",
     name: "Hard Drive & SSD Shredding",
     description:
-      "Hard drive shredding in Atlanta and Georgia. Physical destruction of HDDs, SSDs, and storage media under R2v3 Appendix B with serialized certificates of destruction.",
+      "Hard drive shredding in Atlanta and Georgia. Physical destruction of HDDs, SSDs, and storage media under R2v3 Appendix B with a serialized certificate of destruction for every data-bearing device.",
     provider: {
       "@id": "https://www.crusallc.com/#organization",
     },
@@ -83,8 +83,8 @@ export default function HardDriveShredding() {
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
               Physical destruction of HDDs, SSDs, and storage media under R2v3
-              Appendix B at our Suwanee facility—with serialized certificates
-              of destruction.
+              Appendix B at our Suwanee facility—with a serialized certificate
+              of destruction for every data-bearing device.
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -108,7 +108,7 @@ export default function HardDriveShredding() {
               <p className="text-lg text-gray-600 mb-4">
                 Hard drive shredding in Atlanta and across Georgia is performed
                 at our certified Suwanee facility under R2v3 Appendix B scope.
-                Destruction methods follow NIST SP 800-88. The standard
+                Destruction methods follow NIST SP 800-88 Rev. 2. The standard
                 specifies distinct approved methods per media type—magnetic hard
                 disk, solid state, optical, and magnetic tape are not treated
                 identically.
@@ -200,7 +200,7 @@ export default function HardDriveShredding() {
                 <h3 className="text-xl font-bold mb-3 text-brand-lime">SSDs & Flash Media</h3>
                 <p className="text-ink-inverse-muted">
                   Solid-state drives store data in NAND flash, not magnetic
-                  media. NIST SP 800-88 is explicit that degaussing is
+                  media. NIST SP 800-88 Rev. 2 is explicit that degaussing is
                   ineffective on flash. SSDs and similar flash media require
                   physical destruction methods appropriate to solid-state
                   storage—not degaussing.
@@ -228,14 +228,15 @@ export default function HardDriveShredding() {
                   Facility Processing
                 </h3>
                 <p className="text-gray-600">
-                  Destruction at our R2v3 certified Suwanee facility after{" "}
+                  Destruction at our R2v3-certified Suwanee facility after{" "}
                   <Link
                     href="/services/free-it-equipment-pickup"
                     className="text-primary-green hover:text-primary-green-dark font-semibold"
                   >
                     free business pickup
                   </Link>{" "}
-                  or individual drop-off.
+                  or individual drop-off. Free for qualifying business pickups;
+                  minimums vary by location.
                 </p>
               </div>
               <div className="bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-primary-green transition-all duration-300">
@@ -274,9 +275,10 @@ export default function HardDriveShredding() {
                 Pickup & Drop-Off Across Georgia
               </h2>
               <ServiceAreaCallout>
-                Free business pickup, subject to logistics-based volume
-                minimums. Individuals may drop off at our Suwanee facility, 3644
-                Burnette Road, during business hours (Mon–Fri 9:30AM–4:30PM EST).
+                Free business pickup. Free for qualifying business pickups;
+                minimums vary by location. Individuals may drop off at our
+                Suwanee facility, 3644 Burnette Road, during business hours
+                (Mon-Fri 9:30AM-4:30PM ET).
               </ServiceAreaCallout>
             </div>
             <div className="text-center mt-8">

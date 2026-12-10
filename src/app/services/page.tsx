@@ -32,7 +32,7 @@ export default function Services() {
               >
                 Georgia
               </Link>{" "}
-              and Southeast businesses of all sizes
+              businesses of all sizes
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -74,7 +74,7 @@ export default function Services() {
                   </h2>
                 </div>
                 <p className="text-base sm:text-lg lg:text-xl text-gray-600 mb-6 sm:mb-8">
-                  NIST SP 800-88 data destruction in Georgia under R2v3
+                  NIST SP 800-88 Rev. 2 data destruction in Georgia under R2v3
                   Appendix B. Choose physical shredding or logical
                   sanitization based on media type, sensitivity, and whether
                   you need reuse value.
@@ -100,8 +100,9 @@ export default function Services() {
                         Hard Drive & SSD Shredding
                       </h3>
                       <p className="text-gray-600">
-                        Physical destruction at our Suwanee facility with
-                        serialized certificates.{" "}
+                        Physical destruction at our Suwanee facility with a
+                        serialized certificate of destruction for every
+                        data-bearing device.{" "}
                         <Link
                           href="/services/hard-drive-shredding"
                           className="text-primary-green hover:text-primary-green-dark"
@@ -165,8 +166,9 @@ export default function Services() {
                       </h3>
                       <p className="text-gray-600">
                         Processes align with HIPAA, SOX, GLBA, and FACTA.
-                        Certificates of destruction and audit reports in 5–10
-                        business days from pickup.
+                        A serialized certificate of destruction for every
+                        data-bearing device and an audit report for each
+                        pickup, in 5–10 business days from pickup.
                       </p>
                     </div>
                   </div>
@@ -199,7 +201,7 @@ export default function Services() {
                 <div className="hidden sm:flex rounded-2xl h-48 sm:h-64 md:h-80 lg:h-96 items-center justify-center overflow-hidden">
                   <Image
                     src="/shredder-nobg.png"
-                    alt="R2 certified data destruction and sanitization equipment in Georgia"
+                    alt="R2v3-certified data destruction and sanitization equipment in Georgia"
                     width={600}
                     height={400}
                     className="w-full h-full object-cover object-center transform scale-75 sm:scale-87 md:scale-100 lg:scale-112 xl:scale-75"
@@ -296,8 +298,9 @@ export default function Services() {
                         Audits & Certificates
                       </h3>
                       <p className="text-gray-600">
-                        Serialized audit reports, certificates of destruction,
-                        and certificates of recycling for every pickup.
+                        Serialized audit reports and certificates of recycling
+                        for every pickup, plus a serialized certificate of
+                        destruction for every data-bearing device.
                       </p>
                     </div>
                   </div>
@@ -377,8 +380,8 @@ export default function Services() {
                   </h2>
                 </div>
                 <p className="text-base sm:text-lg lg:text-xl text-gray-600 mb-6 sm:mb-8">
-                  Retire servers, storage, and network equipment with an R2v3
-                  certified partner based in Suwanee, GA, minutes from metro
+                  Retire servers, storage, and network equipment with an R2v3-certified
+                  partner based in Suwanee, GA, minutes from metro
                   Atlanta&apos;s data center corridor.
                 </p>
 
@@ -532,8 +535,9 @@ export default function Services() {
                 </div>
                 <p className="text-base sm:text-lg lg:text-xl text-gray-600 mb-6 sm:mb-8">
                   We provide complimentary pickup for businesses and corporate
-                  organizations throughout Georgia and Southeast States for all
-                  types of IT equipment, regardless of age or condition. Our
+                  organizations throughout Georgia for all types of IT
+                  equipment, regardless of age or condition. Free for
+                  qualifying business pickups; minimums vary by location. Our
                   professional team handles the logistics so you can focus on
                   your business operations.
                 </p>
@@ -558,9 +562,9 @@ export default function Services() {
                         Statewide Coverage
                       </h3>
                       <p className="text-gray-600">
-                        Serving all cities and counties across Georgia and
-                        Southeast States with reliable pickup scheduling that
-                        works around your business hours and requirements.
+                        Serving all cities and counties across Georgia, with
+                        pickups scheduled Monday–Friday during business hours,
+                        typically within 24–48 hours.
                       </p>
                     </div>
                   </div>
@@ -584,9 +588,10 @@ export default function Services() {
                         All Equipment Types
                       </h3>
                       <p className="text-gray-600">
-                        Computers, servers, laptops, monitors, printers,
-                        networking equipment, and all other electronic devices
-                        - working or non-working condition accepted.
+                        Desktops and laptops, servers, storage devices,
+                        networking equipment, monitors, printers, phones,
+                        peripherals, and other end-of-life or surplus IT and
+                        electronics - working or non-working condition accepted.
                       </p>
                     </div>
                   </div>
@@ -610,9 +615,9 @@ export default function Services() {
                         Flexible Scheduling
                       </h3>
                       <p className="text-gray-600">
-                        Convenient appointment times including evenings and
-                        weekends to minimize disruption to your business
-                        operations.
+                        Pickups are scheduled Monday–Friday during business
+                        hours, typically within 24–48 hours. Early-morning
+                        pickups are available on request.
                       </p>
                     </div>
                   </div>
@@ -668,7 +673,7 @@ export default function Services() {
                   </h2>
                 </div>
                 <p className="text-base sm:text-lg lg:text-xl text-gray-600 mb-6 sm:mb-8">
-                  Our R2v3 certified facility ensures environmentally
+                  Our R2v3-certified facility ensures environmentally
                   responsible recycling of all electronic equipment using
                   industry-leading processes that minimize environmental
                   impact while maximizing material recovery.
@@ -691,12 +696,12 @@ export default function Services() {
                     </div>
                     <div>
                       <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                        Zero Landfill Guarantee
+                        Zero Landfill for Hazardous Materials
                       </h3>
                       <p className="text-gray-600">
-                        100% of materials are either refurbished for reuse or
-                        broken down into raw materials for manufacturing -
-                        nothing goes to landfills.
+                        Equipment is refurbished for reuse or broken down into
+                        raw materials for manufacturing, with zero landfill for
+                        hazardous materials.
                       </p>
                     </div>
                   </div>
@@ -723,33 +728,6 @@ export default function Services() {
                         Certified physical shredding and logical sanitization
                         under R2v3 Appendix B, with documented downstream
                         tracking for recycled materials.
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="flex items-start space-x-4">
-                    <div className="w-6 h-6 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                      <svg
-                        className="w-3 h-3 text-primary-green"
-                        fill="currentColor"
-                        viewBox="0 0 20 20"
-                      >
-                        <path
-                          fillRule="evenodd"
-                          d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                          clipRule="evenodd"
-                        />
-                      </svg>
-                    </div>
-                    <div>
-                      <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                        Detailed Reporting
-                      </h3>
-                      <p className="text-gray-600">
-                        Comprehensive recycling reports showing exactly how
-                        your equipment was processed, including weight
-                        diverted from landfills and environmental impact
-                        metrics.
                       </p>
                     </div>
                   </div>

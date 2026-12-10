@@ -24,8 +24,8 @@ export default function AboutPageContent() {
               <span className="text-primary-green">Computer Recyclers USA</span>
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
-              Georgia and Southeast&apos;s Leading R2 Certified Responsible
-              Electronics Recycling & Data Destruction Company Since 2004
+              R2v3-Certified Responsible Electronics Recycling & Data
+              Destruction for Georgia Businesses Since 2004
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -45,45 +45,42 @@ export default function AboutPageContent() {
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center animate-slide-up">
             <div>
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 sm:mb-8">
-                20+ Years of Excellence in Georgia Electronics Recycling
+                20+ Years in Georgia Electronics Recycling
               </h2>
               <div className="space-y-6">
                 <p className="text-lg sm:text-xl text-gray-600">
-                  Founded in 2004 in Georgia, Computer Recyclers USA has built
-                  an unmatched reputation as Georgia and Southeast&apos;s most
-                  trusted partner for secure data destruction, IT Asset
-                  Disposition (ITAD), and responsible electronics recycling.
+                  Founded in 2004 in Georgia, Computer Recyclers USA provides
+                  secure data destruction, IT Asset Disposition (ITAD), and
+                  responsible electronics recycling for Georgia businesses.
                 </p>
                 <p className="text-base sm:text-lg text-gray-600">
                   What began as a Georgia company focused on secure IT
-                  equipment disposal has evolved into a premier R2 v3 certified
-                  recycling facility. We serve businesses of all sizes across
-                  Georgia, more than 700 since 2004.
+                  equipment disposal is now an R2v3-certified recycling
+                  facility. We serve businesses of all sizes across Georgia:
+                  more than 700 businesses and more than 5 million devices
+                  processed since 2004.
                 </p>
                 <p className="text-base sm:text-lg text-gray-600">
-                  Our deep Georgia roots give us unique insight into local
-                  business needs. Whether you&apos;re in Atlanta, Marietta,
-                  Augusta, Columbus, Macon, or elsewhere in the region, we
-                  understand the regional business landscape. This local
-                  expertise, combined with our industry-leading R2 v3, ISO
-                  14001, ISO 9001, and ISO 45001 certifications, makes Computer
-                  Recyclers USA the clear choice for secure responsible
-                  electronics recycling and data destruction services in Georgia.
+                  Whether you&apos;re in Atlanta, Marietta, Augusta, Columbus,
+                  Macon, or elsewhere in Georgia, we provide secure,
+                  responsible electronics recycling and data destruction
+                  services backed by R2v3, ISO 14001, ISO 9001, and ISO 45001
+                  certifications.
                 </p>
                 <p className="text-base sm:text-lg text-gray-600">
                   Our Suwanee facility, conveniently located at 3644 Burnette
                   Road (near I-85 and GA-316), serves as the hub for our
                   regional operations, offering free IT equipment pickup for
-                  businesses throughout Georgia.
+                  businesses throughout Georgia. Free for qualifying business pickups; minimums vary by location.
                 </p>
               </div>
             </div>
             <div className="relative mt-8 lg:mt-0">
               <div className="bg-surface-deep rounded-2xl p-6 sm:p-8 text-white">
                 <h3 className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-center lg:text-left">
-                  Georgia&apos;s Trusted IT Recycling Leader
+                  By the Numbers
                 </h3>
-                <div className="grid grid-cols-2 gap-4 sm:gap-6">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
                   <div className="text-center">
                     <div className="text-4xl font-bold mb-2 text-brand-lime">20+</div>
                     <div className="text-sm text-ink-inverse-muted">Years in Business</div>
@@ -98,13 +95,6 @@ export default function AboutPageContent() {
                     <div className="text-sm text-ink-inverse-muted">Businesses Served</div>
                     <div className="text-xs text-ink-inverse-muted mt-1">Since 2004</div>
                   </div>
-                  <div className="text-center">
-                    <div className="text-4xl font-bold mb-2 text-brand-lime">100%</div>
-                    {/* CONFIRM: zero-landfill scope */}
-                    <div className="text-sm text-ink-inverse-muted">
-                      Zero Landfill Policy
-                    </div>
-                  </div>
                 </div>
               </div>
             </div>
@@ -117,7 +107,7 @@ export default function AboutPageContent() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12 sm:mb-16 animate-fade-in">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-              Industry-Leading Certifications
+              Our Certifications
             </h2>
             <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto px-2">
               Our certifications give customers independent assurance of data
@@ -131,7 +121,7 @@ export default function AboutPageContent() {
                 <span className="text-2xl font-bold text-primary-green">R2</span>
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-4">
-                R2 v3 Certified Facility
+                R2v3-Certified Facility
               </h3>
               <p className="text-gray-600">
                 Independently audited standard for responsible electronics
@@ -214,11 +204,9 @@ export default function AboutPageContent() {
                     </h3>
                     <p className="text-gray-600">
                       Every electronic device we process at our Suwanee facility
-                      follows strict environmental protocols.{" "}
-                      {/* CONFIRM: zero-landfill scope */}
-                      Our zero landfill policy ensures 100% of materials are
-                      responsibly recycled, refurbished, or properly disposed of,
-                      protecting the environment for future generations.
+                      follows strict environmental protocols. Equipment is
+                      refurbished for reuse or responsibly recycled, with zero
+                      landfill for hazardous materials.
                     </p>
                   </div>
                 </div>
@@ -243,7 +231,7 @@ export default function AboutPageContent() {
                     </h3>
                     <p className="text-gray-600">
                       We help businesses meet corporate sustainability goals
-                      while maintaining the highest data security standards. Our{" "}
+                      while keeping their data secure. Our{" "}
                       <Link
                         href="/services/data-destruction"
                         className="text-primary-green hover:text-primary-green-dark font-semibold"
@@ -405,9 +393,9 @@ export default function AboutPageContent() {
                       Free IT equipment pickup is available for businesses
                       throughout Georgia, from Marietta to Columbus and Augusta
                       to Macon. Pickups are typically scheduled within 24–48
-                      hours. Free pickup is subject to minimums based on
-                      location, routing, and loading, and we&apos;ll confirm
-                      yours when you call.
+                      hours. Free for qualifying business pickups; minimums
+                      vary by location, and we&apos;ll confirm yours when you
+                      call.
                     </p>
                   </div>
                 </div>
@@ -432,9 +420,10 @@ export default function AboutPageContent() {
                     </h3>
                     <p className="text-gray-600">
                       Every pickup includes a serialized certificate of
-                      destruction, recording make, model, serial number, method,
-                      and date as applicable, plus an audit report for your
-                      compliance records. Typical turnaround is 5–10 business
+                      destruction for every data-bearing device, recording
+                      make, model, serial number, method, and date as
+                      applicable, plus an audit report for your compliance
+                      records. Typical turnaround is 5–10 business
                       days from pickup.
                     </p>
                   </div>
@@ -509,9 +498,8 @@ export default function AboutPageContent() {
               Visit Our Secure Suwanee, Georgia Facility
             </h2>
             <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto px-2">
-              Located in Suwanee, Georgia, our R2 certified facility features
-              state-of-the-art technology for secure data destruction and
-              responsible electronics recycling. Convenient access from I-85 and
+              Located in Suwanee, Georgia, our R2v3-certified facility handles
+              secure data destruction and responsible electronics recycling. Convenient access from I-85 and
               GA-316 serves all of metro Atlanta and the surrounding region.
             </p>
           </div>
@@ -598,7 +586,7 @@ export default function AboutPageContent() {
                   <p className="text-gray-600">
                     Speak directly with our team of certified electronics
                     recycling specialists, Monday through Friday, 9:30AM to
-                    4:30PM EST.
+                    4:30PM ET.
                   </p>
                 </div>
               </div>

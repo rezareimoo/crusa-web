@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Data Center Decommissioning in Georgia",
     description:
-      "Server, storage, and network decommissioning from an R2v3 certified ITAD provider in Suwanee, GA. Full asset testing, sanitization or shredding, and value recovery.",
+      "Server, storage, and network decommissioning from an R2v3-certified ITAD provider in Suwanee, GA. Full asset testing, sanitization or shredding, and value recovery.",
     url: PAGE_URL,
     siteName: "Computer Recyclers USA",
     locale: "en_US",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Data Center Decommissioning Georgia | Data Center ITAD",
     description:
-      "Full asset testing, enterprise data sanitization or shredding, and value recovery. R2v3 certified facility in Suwanee, GA.",
+      "Full asset testing, enterprise data sanitization or shredding, and value recovery. R2v3-certified facility in Suwanee, GA.",
     images: ["https://www.crusallc.com/logo.png"],
   },
   robots: {

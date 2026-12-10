@@ -79,9 +79,8 @@ export default function FreeITEquipmentPickup() {
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
               Complimentary IT equipment pickup for businesses and corporate
-              organizations throughout Georgia and the Southeast. Professional,
-              convenient, and free when your project meets location-based
-              minimum volume requirements.
+              organizations throughout Georgia. Professional and convenient.
+              Free for qualifying business pickups; minimums vary by location.
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -105,15 +104,17 @@ export default function FreeITEquipmentPickup() {
               </h2>
               <p className="text-lg text-gray-600 mb-4">
                 We provide complimentary pickup for businesses and corporate
-                organizations throughout Georgia and Southeast States for all
-                types of IT equipment, regardless of age or condition. Our
-                professional team handles the logistics so you can focus on
-                your business operations.
+                organizations throughout Georgia for all types of IT
+                equipment, regardless of age or condition. Free for qualifying
+                business pickups; minimums vary by location. Pickups are
+                typically scheduled within 24–48 hours. Our professional team
+                handles the logistics so you can focus on your business
+                operations.
               </p>
               <p className="text-sm text-gray-500 mb-8">
                 Complimentary pickup is for businesses and corporate
                 organizations. Individuals may drop off equipment at our
-                Suwanee facility, 3644 Burnette Road, Mon–Fri 9:30AM–4:30PM EST.
+                Suwanee facility, 3644 Burnette Road, Mon-Fri 9:30AM-4:30PM ET.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
@@ -192,8 +193,9 @@ export default function FreeITEquipmentPickup() {
                 </div>
                 <h3 className="text-xl font-bold mb-3 text-brand-lime">Schedule Pickup</h3>
                 <p className="text-ink-inverse-muted">
-                  We&apos;ll arrange a convenient pickup time that works with
-                  your schedule, including evenings and weekends if needed.
+                  We&apos;ll schedule your pickup Monday–Friday during
+                  business hours, typically within 24–48 hours. Early-morning
+                  pickups are available on request.
                 </p>
               </div>
               <div className="text-center">
@@ -321,7 +323,8 @@ export default function FreeITEquipmentPickup() {
                     <p className="text-gray-600">
                       Receive comprehensive documentation including detailed
                       inventory lists, pickup receipts, and processing reports
-                      for compliance and audit purposes.
+                      for compliance and audit purposes, plus a serialized
+                      certificate of destruction for every data-bearing device.
                     </p>
                   </div>
                 </div>
@@ -345,9 +348,9 @@ export default function FreeITEquipmentPickup() {
                       Flexible Scheduling
                     </h3>
                     <p className="text-gray-600">
-                      Convenient appointment times including evenings and
-                      weekends to minimize disruption to your business
-                      operations.
+                      Pickups are scheduled Monday–Friday during business
+                      hours, typically within 24–48 hours. Early-morning
+                      pickups are available on request.
                     </p>
                   </div>
                 </div>
@@ -371,9 +374,10 @@ export default function FreeITEquipmentPickup() {
                       All Equipment Types Accepted
                     </h3>
                     <p className="text-gray-600">
-                      Computers, servers, laptops, monitors, printers,
-                      networking equipment, and all other electronic devices -
-                      working or non-working condition accepted.
+                      Desktops and laptops, servers, storage devices,
+                      networking equipment, monitors, printers, phones,
+                      peripherals, and other end-of-life or surplus IT and
+                      electronics - working or non-working condition accepted.
                     </p>
                   </div>
                 </div>
@@ -388,27 +392,25 @@ export default function FreeITEquipmentPickup() {
                 Equipment We Pick Up
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                We accept all types of IT and electronic equipment from business
+                We accept the IT and electronic equipment below from business
                 locations or individual drop-offs at our facility, regardless of
                 age, condition, or working status. Everything is processed
-                responsibly at our R2 certified facility.
+                responsibly at our R2v3-certified facility. Business TVs are
+                quoted case by case; contact us.
               </p>
             </div>
 
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
               {[
-                "Desktop Computers",
-                "Laptops & Notebooks",
-                "Servers & Workstations",
-                "Monitors & Displays",
-                "Printers & Scanners",
-                "Networking Equipment",
-                "Storage Devices",
-                "Mobile Devices",
-                "Audio/Video Equipment",
-                "Telecom Equipment",
-                "UPS Systems",
-                "Cables & Components",
+                "Desktops and laptops",
+                "Servers",
+                "Storage devices",
+                "Networking equipment (switches, routers, and rack equipment)",
+                "Monitors",
+                "Printers",
+                "Phones",
+                "Peripherals",
+                "Other end-of-life or surplus IT and electronics",
               ].map((equipment) => (
                 <div
                   key={equipment}
@@ -439,7 +441,10 @@ export default function FreeITEquipmentPickup() {
               <h2 className="text-3xl font-bold text-gray-900 mb-6 sm:mb-8">
                 Free Pickup Throughout Georgia
               </h2>
-              <ServiceAreaCallout />
+              <ServiceAreaCallout>
+                Outside Georgia? Contact us about service elsewhere in the
+                Southeast.
+              </ServiceAreaCallout>
             </div>
           </div>
         </div>

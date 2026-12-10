@@ -3,14 +3,14 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Electronics Recycling & Data Destruction Georgia | Computer Recyclers USA",
   description:
-    "Statewide electronics recycling and data destruction for Georgia businesses. R2 certified, HIPAA-aligned. Data sanitization, free pickup, responsible recycling across Georgia.",
+    "Statewide electronics recycling and data destruction for Georgia businesses. R2v3-certified, HIPAA-aligned. Data sanitization, free pickup, responsible recycling across Georgia.",
   alternates: {
     canonical: "https://www.crusallc.com/service-area/georgia",
   },
   openGraph: {
     title: "Electronics Recycling & Data Destruction Services in Georgia",
     description:
-      "Statewide electronics recycling and data destruction for Georgia businesses. R2 certified, compliance-focused. Serving Atlanta metro, North, Central, and South Georgia.",
+      "Statewide electronics recycling and data destruction for Georgia businesses. R2v3-certified, compliance-focused. Serving Atlanta metro, North, Central, and South Georgia.",
     url: "https://www.crusallc.com/service-area/georgia",
     siteName: "Computer Recyclers USA",
     locale: "en_US",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Electronics Recycling & Data Destruction Services in Georgia",
     description:
-      "Statewide electronics recycling and data destruction for Georgia businesses. R2 certified, compliance-focused.",
+      "Statewide electronics recycling and data destruction for Georgia businesses. R2v3-certified, compliance-focused.",
     images: ["https://www.crusallc.com/logo.png"],
   },
   robots: {

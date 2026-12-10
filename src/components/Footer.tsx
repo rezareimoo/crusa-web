@@ -28,7 +28,8 @@ export default function Footer() {
               </Link>{" "}
               businesses who trust Computer Recyclers USA for secure data
               destruction, IT equipment pickup, and responsible electronics
-              recycling. Free business pickup available throughout Georgia.
+              recycling. Free business pickup available throughout Georgia. Free
+              for qualifying business pickups; minimums vary by location.
             </p>
           </div>
 
@@ -53,7 +54,7 @@ export default function Footer() {
               </a>
               <h3 className="text-xl font-bold mb-2">Call Us</h3>
               <p className="text-white mb-2">770-840-0805</p>
-              <p className="text-sm text-ink-inverse-muted">Mon-Fri 9:30AM-4:30PM EST</p>
+              <p className="text-sm text-ink-inverse-muted">Mon-Fri 9:30AM-4:30PM ET</p>
             </div>
 
             <div className="text-center">

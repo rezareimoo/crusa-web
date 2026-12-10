@@ -243,7 +243,7 @@ export default function Header({ currentPage }: HeaderProps) {
               >
                 <div className="flex flex-col items-center p-2 hover:bg-gray-50 rounded-lg transition-colors">
                   <div className="font-semibold text-primary-green text-sm">
-                    R2 v3
+                    R2v3
                   </div>
                   <div className="text-xs text-gray-900">Certified</div>
                 </div>

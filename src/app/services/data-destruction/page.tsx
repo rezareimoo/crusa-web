@@ -17,7 +17,7 @@ export default function DataDestructionHub() {
     "@type": "Service",
     name: "Certified Data Destruction & Sanitization",
     description:
-      "NIST SP 800-88 data destruction in Georgia with R2v3 Appendix B physical shredding and logical sanitization. Certificates and audit reports in 5–10 business days.",
+      "NIST SP 800-88 Rev. 2 data destruction in Georgia with R2v3 Appendix B physical shredding and logical sanitization. Certificates and audit reports in 5–10 business days.",
     provider: {
       "@id": "https://www.crusallc.com/#organization",
     },
@@ -76,7 +76,7 @@ export default function DataDestructionHub() {
               in Georgia
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
-              Choose the right NIST SP 800-88 path for your media—physical
+              Choose the right NIST SP 800-88 Rev. 2 path for your media—physical
               shredding or logical sanitization—under R2v3 Appendix B at our
               Suwanee facility.
             </p>
@@ -113,7 +113,7 @@ export default function DataDestructionHub() {
               </p>
               <p className="text-lg text-gray-600 mb-8">
                 Method is selected by media type and data sensitivity per NIST
-                SP 800-88 Rev. 1, not applied uniformly. NIST defines three
+                SP 800-88 Rev. 2, not applied uniformly. NIST defines three
                 levels: Clear, Purge, and Destroy. R2v3 sets the required level
                 of logical sanitization between NIST Clear and Purge.
               </p>
@@ -157,7 +157,7 @@ export default function DataDestructionHub() {
             <div className="relative hidden md:block">
               <Image
                 src="/shredder-nobg.png"
-                alt="R2 certified data destruction equipment at Computer Recyclers USA in Suwanee Georgia"
+                alt="R2v3-certified data destruction equipment at Computer Recyclers USA in Suwanee Georgia"
                 width={600}
                 height={400}
                 className="w-full h-auto"
@@ -187,7 +187,8 @@ export default function DataDestructionHub() {
                 <p className="text-gray-600 mb-6">
                   Hard drive and SSD shredding under R2v3 Appendix B at our
                   Suwanee facility. NIST-approved physical methods by media
-                  type. Serialized certificate of destruction.
+                  type. Serialized certificate of destruction for every
+                  data-bearing device.
                 </p>
                 <span className="inline-flex items-center text-primary-green font-semibold">
                   Hard drive shredding Atlanta
@@ -250,8 +251,8 @@ export default function DataDestructionHub() {
                   Certificate of Destruction
                 </h3>
                 <p className="text-ink-inverse-muted">
-                  Serialized documentation for each pickup—make, model,
-                  serial, method, and date as applicable.
+                  Serialized certificate for every data-bearing device—make,
+                  model, serial, method, and date as applicable.
                 </p>
               </div>
               <div className="text-center">
@@ -305,7 +306,7 @@ export default function DataDestructionHub() {
           <div className="mb-16">
             <div className="text-center mb-8">
               <h2 className="text-3xl font-bold text-gray-900 mb-4">
-                Suwanee Facility — Serving Georgia & the Southeast
+                Suwanee Facility — Serving Georgia
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
                 Processing at{" "}
@@ -322,9 +323,9 @@ export default function DataDestructionHub() {
                   className="text-primary-green hover:text-primary-green-dark font-bold"
                 >
                   Georgia
-                </Link>{" "}
-                and Southeast states, subject to logistics-based volume
-                minimums. Sanitized equipment can also return value through{" "}
+                </Link>
+                . Free for qualifying business pickups; minimums vary by
+                location. Sanitized equipment can also return value through{" "}
                 <Link
                   href="/services/it-asset-value-recovery"
                   className="text-primary-green hover:text-primary-green-dark font-bold"

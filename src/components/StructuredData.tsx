@@ -10,7 +10,7 @@ export default function StructuredData({ data }: StructuredDataProps) {
     name: "Computer Recyclers USA",
     alternateName: "CRUSA",
     description:
-      "Georgia's premier R2 v3 certified electronics recycling and secure data destruction company. Serving Atlanta and all of Georgia since 2004 with free IT equipment pickup, ITAD services, and responsible e-waste disposal.",
+      "Georgia's premier R2v3-certified electronics recycling and secure data destruction company. Serving Atlanta and all of Georgia since 2004 with free IT equipment pickup, ITAD services, and responsible e-waste disposal.",
     url: "https://www.crusallc.com",
     foundingDate: "2004",
     slogan:
@@ -101,7 +101,7 @@ export default function StructuredData({ data }: StructuredDataProps) {
       ],
     },
     certification: [
-      "R2 v3 Certified",
+      "R2v3 Certified",
       "ISO 14001:2015 Environmental Management",
       "ISO 9001:2015 Quality Management",
       "ISO 45001:2018 Occupational Health and Safety",
