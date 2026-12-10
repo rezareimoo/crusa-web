@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Hard Drive Shredding Atlanta | Computer Recyclers USA",
+  title: "Hard Drive Shredding & Destruction in Atlanta, GA | Computer Recyclers USA",
   description:
-    "Hard drive shredding Atlanta and Georgia. HDD & SSD physical destruction under R2v3 Appendix B. Serialized certificates, free business pickup. Schedule today.",
+    "Hard drive & SSD shredding and destruction for Atlanta businesses. R2v3 Appendix B, NIST SP 800-88 Rev. 2, serialized certificates. Free qualifying pickup.",
   alternates: {
     canonical: "https://www.crusallc.com/services/hard-drive-shredding",
   },
   openGraph: {
-    title: "Hard Drive & SSD Shredding in Atlanta and Georgia",
+    title: "Hard Drive Shredding & Destruction in Atlanta, GA",
     description:
-      "Physical destruction of HDDs, SSDs, and storage media under R2v3 Appendix B. NIST 800-88 methods by media type. Serialized certificates of destruction.",
+      "Physical destruction of HDDs, SSDs, and laptop drives under R2v3 Appendix B. NIST SP 800-88 Rev. 2 methods by media type. Serialized certificates of destruction.",
     url: "https://www.crusallc.com/services/hard-drive-shredding",
     siteName: "Computer Recyclers USA",
     locale: "en_US",
@@ -20,15 +20,15 @@ export const metadata: Metadata = {
         url: "https://www.crusallc.com/logo.png",
         width: 1200,
         height: 630,
-        alt: "Computer Recyclers USA - Hard Drive Shredding Atlanta",
+        alt: "Computer Recyclers USA - Hard Drive Shredding & Destruction in Atlanta, GA",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hard Drive Shredding Atlanta Georgia",
+    title: "Hard Drive Shredding & Destruction in Atlanta, GA",
     description:
-      "HDD & SSD shredding at our R2v3 Appendix B certified Suwanee facility. Serialized COD, free business pickup.",
+      "HDD & SSD shredding at our R2v3 Appendix B certified Suwanee facility. Serialized certificate of destruction, free qualifying business pickup.",
     images: ["https://www.crusallc.com/logo.png"],
   },
   robots: {

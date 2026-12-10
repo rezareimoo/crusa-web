@@ -19,7 +19,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Is my data actually destroyed, or just deleted?",
         answer:
-          'Deletion or reformatting leaves recoverable data on drives. We offer both physical destruction (for example, shredding or crushing media so it cannot be reused) and logical sanitization that follows NIST SP 800-88 Rev. 2 guidelines for clearing and purging. That means data is not merely "deleted" in a superficial sense. Depending on your media type, compliance needs, and witness requirements, we can use one approach or both.',
+          'Deletion or reformatting leaves recoverable data on drives. We offer both physical destruction (shredding, with magnetic hard drives degaussed first) and logical sanitization that follows NIST SP 800-88 Rev. 2 guidelines for clearing and purging. That means data is not merely "deleted" in a superficial sense. Depending on your media type, compliance needs, and witness requirements, we can use one approach or both.',
       },
       {
         question: "What NIST standard do you follow for data destruction?",

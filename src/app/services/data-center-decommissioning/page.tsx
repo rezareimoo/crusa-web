@@ -319,16 +319,15 @@ export default function DataCenterDecommissioning() {
                 <h3 className="text-xl font-bold mb-3 text-brand-lime">Physical Shredding</h3>
                 <p className="text-ink-inverse-muted">
                   When your policy requires the NIST SP 800-88 Rev. 2 Destroy outcome,
-                  hard drives, SSDs, and other media are shredded at our
-                  Suwanee facility, with each destroyed drive recorded by serial
-                  number. Onsite{" "}
+                  hard drives and SSDs are shredded at our Suwanee facility,
+                  with each destroyed drive recorded by serial number.{" "}
                   <Link
-                    href="/services/hard-drive-shredding#onsite-witnessed-destruction"
+                    href="/services/hard-drive-shredding#witnessed-destruction"
                     className="underline font-semibold hover:text-brand-lime"
                   >
-                    witnessed destruction
+                    Witnessed destruction
                   </Link>{" "}
-                  is available on request.
+                  at our Suwanee facility is available on request.
                 </p>
               </div>
             </div>
