@@ -7,7 +7,56 @@ import PickupForm from "@/components/PickupForm";
 import Header from "@/components/Header";
 import ParticleBackground from "@/components/ParticleBackground";
 import StructuredData from "@/components/StructuredData";
+import MetroCityList from "@/components/MetroCityList";
+import FaqAccordion from "@/components/FaqAccordion";
+import { faqPageSchema } from "@/lib/faq-schema";
 import { Analytics } from "@vercel/analytics/react";
+
+const PROCESS_STEPS = [
+  {
+    title: "Schedule",
+    body: "Call 770-840-0805 or use Schedule Pickup. Tell us your device count and address, and we'll confirm your pickup minimum.",
+  },
+  {
+    title: "Pickup or drop-off",
+    body: "Pickups are typically scheduled within 24–48 hours, with early-morning pickups on request. You can also drop equipment off at our Suwanee facility.",
+  },
+  {
+    title: "Destruction",
+    body: "At our Suwanee facility, each data-bearing device is shredded or logically sanitized under R2v3 Appendix B, depending on media type and your reuse goals.",
+  },
+  {
+    title: "Documentation",
+    body: "You receive a serialized certificate of destruction for every data-bearing device and an audit report for the pickup, typically within 5–10 business days.",
+  },
+] as const;
+
+const FAQ_ITEMS = [
+  {
+    question: "Which data destruction method do I need?",
+    answer:
+      "It depends on the media type, how sensitive the data is, and whether you want the device to keep reuse value. NIST SP 800-88 Rev. 2 defines three levels: Clear, Purge and Destroy. R2v3 sets the required level of logical sanitization between Clear and Purge.",
+  },
+  {
+    question: "Are you certified for data destruction?",
+    answer:
+      "Yes. We are R2v3 certified with Appendix B for both physical and logical sanitization, and we also hold ISO 9001, ISO 14001 and ISO 45001 certifications. See our certificates page for details.",
+    link: { text: "certificates page", href: "/certificates" },
+  },
+  {
+    question: "What documentation do I get?",
+    answer:
+      "Every pickup comes with a serialized certificate of destruction for each data-bearing device and an audit report, typically delivered 5–10 business days after pickup.",
+  },
+  {
+    question: "Do you serve businesses outside Atlanta?",
+    answer:
+      "Yes. We provide data destruction services to businesses across Georgia from our Suwanee facility. Free for qualifying business pickups; minimums vary by location.",
+  },
+] as const;
+
+const linkClass =
+  "text-primary-green hover:text-primary-green-dark font-semibold";
 
 export default function DataDestructionHub() {
   const [showPickupForm, setShowPickupForm] = useState(false);
@@ -17,14 +66,14 @@ export default function DataDestructionHub() {
     "@type": "Service",
     name: "Certified Data Destruction & Sanitization",
     description:
-      "NIST SP 800-88 Rev. 2 data destruction in Georgia with R2v3 Appendix B physical shredding and logical sanitization. Certificates and audit reports in 5–10 business days.",
+      "Certified data destruction services for Atlanta and Georgia businesses: NIST SP 800-88 Rev. 2 physical shredding and logical sanitization under R2v3 Appendix B. Certificates and audit reports in 5–10 business days.",
     provider: {
       "@id": "https://www.crusallc.com/#organization",
     },
-    areaServed: {
-      "@type": "State",
-      name: "Georgia",
-    },
+    areaServed: [
+      { "@type": "City", name: "Atlanta" },
+      { "@type": "State", name: "Georgia" },
+    ],
     serviceType: "Data Destruction",
     offers: {
       "@type": "Offer",
@@ -32,6 +81,8 @@ export default function DataDestructionHub() {
         "Physical destruction and logical sanitization under R2v3 Appendix B with certificates of destruction and audit reporting",
     },
   };
+
+  const faqStructuredData = faqPageSchema(FAQ_ITEMS);
 
   const breadcrumbStructuredData = {
     "@context": "https://schema.org",
@@ -61,6 +112,7 @@ export default function DataDestructionHub() {
   return (
     <div className="min-h-screen bg-white">
       <StructuredData data={structuredData} />
+      <StructuredData data={faqStructuredData} />
       <StructuredData data={breadcrumbStructuredData} />
       <Header currentPage="services" />
 
@@ -71,14 +123,15 @@ export default function DataDestructionHub() {
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-4 sm:mb-6">
               Certified{" "}
               <span className="text-primary-green">
-                Data Destruction & Sanitization
+                Data Destruction Services
               </span>{" "}
-              in Georgia
+              in Atlanta & Georgia
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
               Choose the right NIST SP 800-88 Rev. 2 path for your media—physical
               shredding or logical sanitization—under R2v3 Appendix B at our
-              Suwanee facility.
+              Suwanee facility, serving businesses across metro Atlanta and
+              Georgia.
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4 px-4">
               <Link
@@ -100,7 +153,7 @@ export default function DataDestructionHub() {
 
       <section className="py-16 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center mb-16">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div>
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
                 R2v3 Appendix B — Physical and Logical Sanitization
@@ -121,7 +174,7 @@ export default function DataDestructionHub() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
                 <div className="bg-gray-50 p-6 rounded-lg">
                   <h3 className="font-bold text-lg text-gray-900 mb-2">
-                    NIST 800-88
+                    NIST SP 800-88 Rev. 2
                   </h3>
                   <p className="text-gray-600">
                     Clear, Purge, and Destroy—matched to media and sensitivity
@@ -140,7 +193,8 @@ export default function DataDestructionHub() {
                     Certificates & Audit
                   </h3>
                   <p className="text-gray-600">
-                    COD and audit report in 5–10 business days from pickup
+                    Certificate of destruction and audit report in 5–10
+                    business days from pickup
                   </p>
                 </div>
                 <div className="bg-gray-50 p-6 rounded-lg">
@@ -165,9 +219,60 @@ export default function DataDestructionHub() {
               />
             </div>
           </div>
+        </div>
+      </section>
 
-          <div className="mb-16">
-            <h2 className="text-3xl font-bold text-gray-900 mb-4 text-center">
+      {/* How it works */}
+      <section className="py-16 sm:py-20 bg-surface-page">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-12 text-center">
+            How Our Data Destruction Service Works
+          </h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+            {PROCESS_STEPS.map((step, index) => (
+              <div
+                key={step.title}
+                className="bg-white rounded-xl p-6 border border-gray-100 shadow-sm"
+              >
+                <div className="w-10 h-10 bg-primary-green rounded-lg flex items-center justify-center mb-4 text-white font-bold">
+                  {index + 1}
+                </div>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">
+                  {step.title}
+                </h3>
+                <p className="text-gray-600 text-sm sm:text-base">{step.body}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* What We Destroy */}
+      <section className="py-16 sm:py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 text-center">
+            What We Destroy
+          </h2>
+          <p className="text-lg text-gray-600 max-w-3xl mx-auto text-center">
+            Physical destruction through our{" "}
+            <Link href="/services/hard-drive-shredding" className={linkClass}>
+              hard drive shredding
+            </Link>{" "}
+            service covers hard drives, including laptop drives, and SSDs, with
+            hard drives degaussed and then shredded.{" "}
+            <Link href="/services/data-sanitization" className={linkClass}>
+              Certified data sanitization
+            </Link>{" "}
+            is the path for drives that should keep their resale value.
+          </p>
+        </div>
+      </section>
+
+      {/* Two Paths */}
+      <section className="py-16 sm:py-20 bg-surface-page">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4 text-center">
               Two Paths — Choose by Outcome
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto text-center mb-12">
@@ -191,7 +296,7 @@ export default function DataDestructionHub() {
                   data-bearing device.
                 </p>
                 <span className="inline-flex items-center text-primary-green font-semibold">
-                  Hard drive shredding Atlanta
+                  Hard drive shredding in Atlanta
                   <svg
                     className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform"
                     fill="none"
@@ -239,10 +344,25 @@ export default function DataDestructionHub() {
                 </span>
               </Link>
             </div>
+            <p className="text-lg text-gray-600 text-center max-w-3xl mx-auto mt-8">
+              Need to watch it happen?{" "}
+              <Link
+                href="/services/hard-drive-shredding#witnessed-destruction"
+                className={linkClass}
+              >
+                Witnessed destruction
+              </Link>{" "}
+              is available at our Suwanee facility on request.
+            </p>
           </div>
+        </div>
+      </section>
 
-          <div className="mb-16 bg-surface-deep rounded-2xl p-8 text-white">
-            <h2 className="text-3xl font-bold mb-8 text-center">
+      {/* What Every Pickup Includes */}
+      <section className="py-16 sm:py-20 bg-surface-deep text-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-8 text-center">
               What Every Pickup Includes
             </h2>
             <div className="grid md:grid-cols-3 gap-8">
@@ -271,16 +391,22 @@ export default function DataDestructionHub() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
 
-          <div className="mb-16 bg-gray-50 rounded-2xl p-8">
-            <h2 className="text-3xl font-bold text-gray-900 mb-6 text-center">
+      {/* Certifications & Compliance */}
+      <section className="py-16 sm:py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="bg-gray-50 rounded-2xl p-8">
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 text-center">
               Certifications & Compliance
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto text-center mb-8">
               Beyond R2v3 Appendix B, Computer Recyclers USA maintains ISO
               9001:2015, ISO 14001:2015, and ISO 45001:2018. Our processes align
               with HIPAA, SOX, GLBA, and FACTA requirements for regulated
-              industries.
+              industries; your compliance team should confirm fit for your
+              specific obligations.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm font-semibold text-gray-900">
               {[
@@ -302,10 +428,51 @@ export default function DataDestructionHub() {
               ))}
             </div>
           </div>
+        </div>
+      </section>
 
-          <div className="mb-16">
+      {/* Atlanta & Georgia */}
+      <section className="py-16 sm:py-20 bg-surface-page">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 text-center">
+            Data Destruction for Atlanta and Georgia Businesses
+          </h2>
+          <p className="text-lg text-gray-600 text-center max-w-3xl mx-auto mb-8">
+            Our data destruction services cover businesses throughout metro
+            Atlanta, with every device processed at our Suwanee facility.
+            Current clients include businesses in:
+          </p>
+          <MetroCityList />
+          <p className="text-lg text-gray-600 text-center max-w-3xl mx-auto">
+            Retiring whole computers too? See{" "}
+            <Link href="/computer-recycling-atlanta" className={linkClass}>
+              computer recycling in Atlanta
+            </Link>
+            . Outside the metro, we serve businesses across{" "}
+            <Link href="/service-area/georgia" className={linkClass}>
+              all of Georgia
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-16 sm:py-20 bg-white">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-8 text-center">
+            Data Destruction FAQ
+          </h2>
+          <FaqAccordion items={FAQ_ITEMS} />
+        </div>
+      </section>
+
+      {/* Suwanee facility CTA */}
+      <section className="py-16 sm:py-20 bg-surface-page">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div>
             <div className="text-center mb-8">
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
                 Suwanee Facility — Serving Georgia
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">

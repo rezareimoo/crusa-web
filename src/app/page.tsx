@@ -351,7 +351,7 @@ export default function Home() {
                 destruction, responsible electronics recycling, and IT Asset
                 Disposition (ITAD) services.
               </p>
-              <p className="text-base sm:text-lg text-gray-600 mb-6 sm:mb-8 px-2 sm:px-0">
+              <p className="text-base sm:text-lg text-gray-600 mb-3 px-2 sm:px-0">
                 Looking for{" "}
                 <Link
                   href="/computer-recycling-atlanta"
@@ -360,6 +360,23 @@ export default function Home() {
                   computer recycling in Atlanta
                 </Link>
                 ? We pick up from businesses across the metro area.
+              </p>
+              <p className="text-base sm:text-lg text-gray-600 mb-6 sm:mb-8 px-2 sm:px-0">
+                Need drives destroyed? See{" "}
+                <Link
+                  href="/services/hard-drive-shredding"
+                  className="text-primary-green hover:text-primary-green-dark font-semibold"
+                >
+                  hard drive shredding in Atlanta
+                </Link>{" "}
+                or our{" "}
+                <Link
+                  href="/services/data-destruction"
+                  className="text-primary-green hover:text-primary-green-dark font-semibold"
+                >
+                  data destruction services
+                </Link>
+                .
               </p>
 
               <div className="space-y-6">

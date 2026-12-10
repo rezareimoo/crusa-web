@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Electronics Recycling & Data Destruction Georgia | Computer Recyclers USA",
+  title: "Electronics Recycling & ITAD Across Georgia | Service Area | Computer Recyclers USA",
   description:
-    "Statewide electronics recycling and data destruction for Georgia businesses. R2v3-certified, HIPAA-aligned. Data sanitization, free pickup, responsible recycling across Georgia.",
+    "Business electronics recycling, data destruction and IT asset disposition wherever your business is in Georgia. R2v3 facility in Suwanee. Free for qualifying business pickups.",
   alternates: {
     canonical: "https://www.crusallc.com/service-area/georgia",
   },
   openGraph: {
-    title: "Electronics Recycling & Data Destruction Services in Georgia",
+    title: "Electronics Recycling & ITAD Across Georgia",
     description:
-      "Statewide electronics recycling and data destruction for Georgia businesses. R2v3-certified, compliance-focused. Serving Atlanta metro, North, Central, and South Georgia.",
+      "Business electronics recycling, data destruction and IT asset disposition wherever your business is in Georgia, from our R2v3-certified facility in Suwanee.",
     url: "https://www.crusallc.com/service-area/georgia",
     siteName: "Computer Recyclers USA",
     locale: "en_US",
@@ -20,15 +20,15 @@ export const metadata: Metadata = {
         url: "https://www.crusallc.com/logo.png",
         width: 1200,
         height: 630,
-        alt: "Computer Recyclers USA - Electronics Recycling & Data Destruction in Georgia",
+        alt: "Computer Recyclers USA - Electronics Recycling & ITAD Across Georgia",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Electronics Recycling & Data Destruction Services in Georgia",
+    title: "Electronics Recycling & ITAD Across Georgia",
     description:
-      "Statewide electronics recycling and data destruction for Georgia businesses. R2v3-certified, compliance-focused.",
+      "Business electronics recycling, data destruction and IT asset disposition across Georgia. R2v3-certified facility in Suwanee.",
     images: ["https://www.crusallc.com/logo.png"],
   },
   robots: {

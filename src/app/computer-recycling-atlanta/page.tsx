@@ -6,6 +6,10 @@ import PickupForm from "@/components/PickupForm";
 import Header from "@/components/Header";
 import ParticleBackground from "@/components/ParticleBackground";
 import StructuredData from "@/components/StructuredData";
+import StatBand from "@/components/StatBand";
+import MetroCityList from "@/components/MetroCityList";
+import FaqAccordion from "@/components/FaqAccordion";
+import { faqPageSchema } from "@/lib/faq-schema";
 import { Analytics } from "@vercel/analytics/react";
 
 const FAQ_ITEMS = [
@@ -53,20 +57,6 @@ const ACCEPTED_EQUIPMENT = [
   "Other end-of-life or surplus IT and electronics",
 ] as const;
 
-const METRO_CITIES = [
-  "Atlanta",
-  "Marietta",
-  "Alpharetta",
-  "Roswell",
-  "Sandy Springs",
-  "Decatur",
-  "Vinings",
-  "Johns Creek",
-  "Duluth",
-  "Lawrenceville",
-  "Suwanee",
-] as const;
-
 const PROCESS_STEPS = [
   {
     title: "Schedule",
@@ -107,18 +97,7 @@ export default function ComputerRecyclingAtlantaPage() {
     serviceType: "Computer Recycling",
   };
 
-  const faqStructuredData = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: FAQ_ITEMS.map((item) => ({
-      "@type": "Question",
-      name: item.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: item.answer,
-      },
-    })),
-  };
+  const faqStructuredData = faqPageSchema(FAQ_ITEMS);
 
   const breadcrumbStructuredData = {
     "@context": "https://schema.org",
@@ -173,37 +152,7 @@ export default function ComputerRecyclingAtlantaPage() {
         </div>
       </section>
 
-      {/* Stat band */}
-      <section className="bg-white text-gray-900 border-y border-gray-200/80 py-4 sm:py-6">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 text-center">
-            <div>
-              <div className="font-bold text-lg sm:text-xl text-primary-green">
-                Since 2004
-              </div>
-              <div className="text-gray-600 text-xs sm:text-sm">
-                Serving Georgia businesses
-              </div>
-            </div>
-            <div>
-              <div className="font-bold text-lg sm:text-xl text-primary-green">
-                5M+
-              </div>
-              <div className="text-gray-600 text-xs sm:text-sm">
-                Devices Processed
-              </div>
-            </div>
-            <div>
-              <div className="font-bold text-lg sm:text-xl text-primary-green">
-                700+
-              </div>
-              <div className="text-gray-600 text-xs sm:text-sm">
-                Businesses Served
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <StatBand />
 
       {/* Computer Disposal for Atlanta Businesses */}
       <section className="py-16 sm:py-20 bg-white">
@@ -297,8 +246,14 @@ export default function ComputerRecyclingAtlantaPage() {
             Certified Data Destruction in Atlanta
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto text-center mb-12">
-            Every hard drive and data-bearing device is handled under NIST SP
-            800-88 Rev. 2 at our Suwanee facility. We&apos;re certified under R2v3
+            Every hard drive and data-bearing device goes through{" "}
+            <Link
+              href="/services/data-destruction"
+              className="text-primary-green hover:text-primary-green-dark font-semibold"
+            >
+              data destruction
+            </Link>{" "}
+            under NIST SP 800-88 Rev. 2 at our Suwanee facility. We&apos;re certified under R2v3
             Appendix B for both physical and logical sanitization, so you can
             choose the path that fits your media and reuse goals.
           </p>
@@ -317,7 +272,7 @@ export default function ComputerRecyclingAtlantaPage() {
                 href="/services/hard-drive-shredding"
                 className="inline-flex items-center text-primary-green font-semibold hover:text-primary-green-dark"
               >
-                Hard drive shredding
+                Hard drive shredding in Atlanta
                 <svg
                   className="w-4 h-4 ml-2"
                   fill="none"
@@ -364,8 +319,13 @@ export default function ComputerRecyclingAtlantaPage() {
             </div>
           </div>
           <p className="text-lg text-gray-600 text-center max-w-3xl mx-auto">
-            Onsite witnessed destruction is available on request for
-            organizations with witness requirements. Retiring servers or a full
+            <Link
+              href="/services/hard-drive-shredding#witnessed-destruction"
+              className="text-primary-green hover:text-primary-green-dark font-semibold"
+            >
+              Witnessed destruction
+            </Link>{" "}
+            is available at our Suwanee facility on request. Retiring servers or a full
             server room? See{" "}
             <Link
               href="/services/data-center-decommissioning"
@@ -447,18 +407,7 @@ export default function ComputerRecyclingAtlantaPage() {
             We serve businesses throughout metro Atlanta and surrounding
             counties, including:
           </p>
-          <p className="text-center text-xl sm:text-2xl font-semibold text-gray-900 leading-relaxed tracking-tight mb-8">
-            {METRO_CITIES.map((city, i) => (
-              <span key={city}>
-                {i > 0 && (
-                  <span className="mx-2 sm:mx-3 text-primary-green/40 font-light select-none">
-                    ·
-                  </span>
-                )}
-                <span className="text-primary-green">{city}</span>
-              </span>
-            ))}
-          </p>
+          <MetroCityList linkAtlanta={false} />
           <p className="text-lg text-gray-600 text-center max-w-2xl mx-auto">
             Outside the metro area? We serve businesses across{" "}
             <Link
@@ -518,37 +467,7 @@ export default function ComputerRecyclingAtlantaPage() {
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-8 text-center">
             Atlanta Computer Recycling FAQ
           </h2>
-          <div className="space-y-3">
-            {FAQ_ITEMS.map((item) => (
-              <details
-                key={item.question}
-                className="group border border-gray-200 rounded-xl bg-white shadow-sm open:shadow-md transition-shadow"
-              >
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 sm:px-5 sm:py-[1.125rem] text-left text-base font-semibold text-gray-900 marker:content-none min-h-[44px] [&::-webkit-details-marker]:hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-green focus-visible:ring-offset-2 rounded-xl">
-                  <span className="pr-2">{item.question}</span>
-                  <span className="flex-shrink-0 text-primary-green transition-transform group-open:rotate-180">
-                    <svg
-                      className="w-6 h-6"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                      aria-hidden
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={2}
-                        d="M19 9l-7 7-7-7"
-                      />
-                    </svg>
-                  </span>
-                </summary>
-                <div className="px-4 pb-5 sm:px-5 border-t border-gray-100 pt-4 text-gray-700 leading-relaxed">
-                  {item.answer}
-                </div>
-              </details>
-            ))}
-          </div>
+          <FaqAccordion items={FAQ_ITEMS} />
         </div>
       </section>
 
