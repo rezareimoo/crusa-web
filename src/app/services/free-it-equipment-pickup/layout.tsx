@@ -3,13 +3,13 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Free IT Equipment Pickup Atlanta Georgia | Computer Recyclers USA",
   description:
-    "Free business IT equipment pickup in Atlanta and Georgia. R2 certified, professional service for corporate organizations. Schedule complimentary pickup today.",
+    "Free business IT equipment pickup in Atlanta and Georgia. R2v3-certified, professional service for corporate organizations. Schedule complimentary pickup today.",
   alternates: {
     canonical: "https://www.crusallc.com/services/free-it-equipment-pickup",
   },
   openGraph: {
     title: "Free IT Equipment Pickup Throughout Georgia",
-    description: "Complimentary B2B IT equipment pickup for businesses and corporate organizations throughout Georgia. R2 certified, professional service.",
+    description: "Complimentary B2B IT equipment pickup for businesses and corporate organizations throughout Georgia. R2v3-certified, professional service.",
     url: "https://www.crusallc.com/services/free-it-equipment-pickup",
     siteName: "Computer Recyclers USA",
     locale: "en_US",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Free IT Equipment Pickup Georgia",
-    description: "Complimentary B2B IT equipment pickup for businesses and corporate organizations throughout Georgia. R2 certified, professional service.",
+    description: "Complimentary B2B IT equipment pickup for businesses and corporate organizations throughout Georgia. R2v3-certified, professional service.",
     images: ["https://www.crusallc.com/logo.png"],
   },
   robots: {

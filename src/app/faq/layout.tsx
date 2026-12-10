@@ -23,7 +23,7 @@ export const metadata: Metadata = {
         url: "https://www.crusallc.com/logo.png",
         width: 1200,
         height: 630,
-        alt: "Computer Recyclers USA, R2 Certified Electronics Recycling",
+        alt: "Computer Recyclers USA, R2v3-Certified Electronics Recycling",
       },
     ],
   },
@@ -93,7 +93,7 @@ const faqStructuredData = {
       "@type": "Service",
       name: "Certified Data Destruction & Sanitization",
       description:
-        "NIST SP 800-88 data destruction in Georgia with R2v3 Appendix B physical shredding and logical sanitization. Certificates and audit reports provided.",
+        "NIST SP 800-88 Rev. 2 data destruction in Georgia with R2v3 Appendix B physical shredding and logical sanitization. Certificates and audit reports provided.",
       url: "https://www.crusallc.com/services/data-destruction",
       areaServed: {
         "@type": "State",
@@ -165,7 +165,7 @@ const faqStructuredData = {
       "@type": "Service",
       name: "Responsible Electronics Recycling Services",
       description:
-        "R2 v3 certified electronics recycling in Georgia. Zero landfill guarantee, documented downstream tracking, detailed environmental impact reporting.",
+        "R2v3-certified electronics recycling in Georgia. Zero landfill for hazardous materials and documented downstream tracking.",
       url: "https://www.crusallc.com/services/responsible-electronics-recycling",
       areaServed: {
         "@type": "State",

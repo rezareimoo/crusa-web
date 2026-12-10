@@ -29,7 +29,7 @@ export default function DataSanitization() {
     offers: {
       "@type": "Offer",
       description:
-        "Certified logical sanitization for device reuse with serialized certificates and physical destruction fallback",
+        "Certified logical sanitization for device reuse with a serialized certificate of destruction for every data-bearing device and physical destruction fallback",
     },
   };
 
@@ -209,8 +209,8 @@ export default function DataSanitization() {
                   party, demonstrating that data is not recoverable using
                   commercial data recovery software. If logical sanitization
                   fails, the device is physically destroyed under physical
-                  sanitization methods. A serialized certificate is issued per
-                  device.
+                  sanitization methods. A serialized certificate of destruction
+                  is issued for every data-bearing device.
                 </p>
               </div>
             </div>
@@ -287,9 +287,10 @@ export default function DataSanitization() {
                   className="text-primary-green hover:text-primary-green-dark font-bold"
                 >
                   Georgia
-                </Link>{" "}
-                and the Southeast. Also ISO 9001, ISO 14001, and ISO 45001
-                certified; processes align with HIPAA, SOX, GLBA, and FACTA.
+                </Link>
+                . Free for qualifying business pickups; minimums vary by
+                location. Also ISO 9001, ISO 14001, and ISO 45001 certified;
+                processes align with HIPAA, SOX, GLBA, and FACTA.
               </p>
             </div>
             <div className="text-center">

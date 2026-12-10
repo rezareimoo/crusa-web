@@ -22,12 +22,12 @@ const FAQ_ITEMS = [
   {
     question: "What happens to the hard drives?",
     answer:
-      "Data-bearing devices are either physically shredded or logically sanitized under R2v3 Appendix B, following NIST SP 800-88. If logical sanitization is unsuccessful, the device is physically destroyed.",
+      "Data-bearing devices are either physically shredded or logically sanitized under R2v3 Appendix B, following NIST SP 800-88 Rev. 2. If logical sanitization is unsuccessful, the device is physically destroyed.",
   },
   {
     question: "How long until I get my certificate of destruction?",
     answer:
-      "Typical turnaround is 5–10 business days from pickup through to your audit report and serialized certificate of destruction.",
+      "Typical turnaround is 5–10 business days from pickup through to your audit report and a serialized certificate of destruction for every data-bearing device.",
   },
   {
     question: "Do you accept servers and networking equipment?",
@@ -37,7 +37,7 @@ const FAQ_ITEMS = [
   {
     question: "Can I drop off equipment instead?",
     answer:
-      "Yes. Anyone can drop off IT equipment for free at 3644 Burnette Road, Suwanee, GA 30024, Mon–Fri 9:30AM–4:30PM EST. Only TVs carry a recycling fee.",
+      "Yes. Anyone can drop off IT equipment for free at 3644 Burnette Road, Suwanee, GA 30024, Mon-Fri 9:30AM-4:30PM ET. Only TVs carry a recycling fee.",
   },
 ] as const;
 
@@ -82,7 +82,7 @@ const PROCESS_STEPS = [
   },
   {
     title: "Documentation",
-    body: "You receive a serialized certificate of destruction and an audit report, typically within 5–10 business days of pickup.",
+    body: "You receive a serialized certificate of destruction for every data-bearing device and an audit report for each pickup, typically within 5–10 business days of pickup.",
   },
 ] as const;
 
@@ -96,7 +96,7 @@ export default function ComputerRecyclingAtlantaPage() {
     "@type": "Service",
     name: "Computer Recycling Atlanta",
     description:
-      "R2v3-certified computer recycling, IT asset disposition, and certified data destruction for metro Atlanta businesses, with free business pickup and serialized certificates of destruction.",
+      "R2v3-certified computer recycling, IT asset disposition, and certified data destruction for metro Atlanta businesses, with free business pickup and a serialized certificate of destruction for every data-bearing device.",
     provider: {
       "@id": "https://www.crusallc.com/#organization",
     },
@@ -157,7 +157,9 @@ export default function ComputerRecyclingAtlantaPage() {
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
               R2v3-certified computer recycling, IT asset disposition, and
               certified data destruction for metro Atlanta businesses, with
-              free business pickup and serialized certificates of destruction.
+              free business pickup and a serialized certificate of destruction
+              for every data-bearing device. Free for qualifying business
+              pickups; minimums vary by location.
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -221,8 +223,8 @@ export default function ComputerRecyclingAtlantaPage() {
             </p>
             <p>
               Free pickup is available for businesses and corporate
-              organizations, subject to minimums based on location, routing, and
-              loading. There&apos;s no maximum. We regularly handle large
+              organizations. Free for qualifying business pickups; minimums vary
+              by location. There&apos;s no maximum. We regularly handle large
               removals, and equipment is accepted in any condition, including
               units that no longer power on.
             </p>
@@ -296,7 +298,7 @@ export default function ComputerRecyclingAtlantaPage() {
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto text-center mb-12">
             Every hard drive and data-bearing device is handled under NIST SP
-            800-88 at our Suwanee facility. We&apos;re certified under R2v3
+            800-88 Rev. 2 at our Suwanee facility. We&apos;re certified under R2v3
             Appendix B for both physical and logical sanitization, so you can
             choose the path that fits your media and reuse goals.
           </p>
@@ -307,8 +309,9 @@ export default function ComputerRecyclingAtlantaPage() {
               </h3>
               <p className="text-gray-600 mb-6">
                 Physical destruction of HDDs, SSDs, and storage media, with
-                methods matched to media type per NIST SP 800-88. Serialized
-                certificate of destruction for every device.
+                methods matched to media type per NIST SP 800-88 Rev. 2.
+                Serialized certificate of destruction for every data-bearing
+                device.
               </p>
               <Link
                 href="/services/hard-drive-shredding"
@@ -492,16 +495,18 @@ export default function ComputerRecyclingAtlantaPage() {
           </h2>
           <div className="space-y-4 text-lg text-gray-600 max-w-3xl">
             <p>
-              Free pickup is for businesses and corporate organizations.
+              Free pickup is for businesses and corporate organizations. Free
+              for qualifying business pickups; minimums vary by location.
               Individuals can drop off IT equipment for free at our Suwanee
               facility, 3644 Burnette Road, Suwanee, GA 30024, Monday–Friday,
-              9:30AM–4:30PM EST. That includes computers, laptops, monitors,
+              9:30AM–4:30PM ET. That includes computers, laptops, monitors,
               printers, phones, and peripherals.
             </p>
             <p>
-              TVs are the only items with a recycling fee: $25 for TVs under
-              65&quot;, $45 for TVs 65&quot; and larger, and $150 for any CRT
-              television.
+              For individual drop-off, TVs are the only items with a recycling
+              fee: $25 for TVs under 65&quot;, $45 for TVs 65&quot; and larger,
+              and $150 for any CRT television. Business TVs are quoted case by
+              case; contact us.
             </p>
           </div>
         </div>

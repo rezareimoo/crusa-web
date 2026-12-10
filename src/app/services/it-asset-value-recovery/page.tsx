@@ -21,7 +21,7 @@ const processSteps = [
   {
     title: "Pickup",
     description:
-      "Once you approve the estimate, our team picks up your equipment and transports it to our R2v3 certified facility in Suwanee, GA.",
+      "Once you approve the estimate, our team picks up your equipment and transports it to our R2v3-certified facility in Suwanee, GA.",
   },
   {
     title: "Secure Data Handling",
@@ -31,7 +31,7 @@ const processSteps = [
   {
     title: "Audit & Certificates",
     description:
-      "Each asset is audited by serial number. You receive audit reports, certificates of destruction, and certificates of recycling.",
+      "Each asset is audited by serial number. You receive audit reports and certificates of recycling, plus a serialized certificate of destruction for every data-bearing device.",
   },
   {
     title: "Remarketing & Payment",
@@ -110,7 +110,7 @@ const faqs = [
   {
     question: "What happens to equipment that has no resale value?",
     answer:
-      "Equipment that cannot be remarketed is recycled responsibly at our R2v3 certified facility with documented downstream tracking and a certificate of recycling, so every asset is accounted for.",
+      "Equipment that cannot be remarketed is recycled responsibly at our R2v3-certified facility with documented downstream tracking and a certificate of recycling, so every asset is accounted for.",
   },
 ];
 
@@ -239,7 +239,7 @@ export default function ItAssetValueRecovery() {
               <p className="text-lg text-gray-600 mb-4">
                 Retired IT equipment is not always a cost. Servers, business
                 laptops, and network gear often have real resale value. As an
-                R2v3 certified IT asset disposition (ITAD) provider, Computer
+                R2v3-certified IT asset disposition (ITAD) provider, Computer
                 Recyclers USA estimates that value up front, protects your data,
                 and remarkets eligible assets so the return goes back to your
                 organization. You don&apos;t have to figure it out alone: our
@@ -466,8 +466,9 @@ export default function ItAssetValueRecovery() {
                   Certificate of Destruction
                 </h3>
                 <p className="text-gray-600">
-                  Sanitization or destruction method recorded per drive serial
-                  number for audit-ready{" "}
+                  Serialized certificate of destruction for every data-bearing
+                  device, with sanitization or destruction method recorded by
+                  serial number for audit-ready{" "}
                   <Link
                     href="/services/data-destruction"
                     className="text-primary-green hover:text-primary-green-dark font-semibold"
@@ -483,7 +484,7 @@ export default function ItAssetValueRecovery() {
                 </h3>
                 <p className="text-gray-600">
                   Confirmation that every asset was remarketed or recycled
-                  responsibly through our R2v3 certified process.
+                  responsibly through our R2v3-certified process.
                 </p>
               </div>
             </div>
@@ -528,7 +529,7 @@ export default function ItAssetValueRecovery() {
                 IT Asset Recovery Across Georgia
               </h2>
               <ServiceAreaCallout>
-                Value recovery from our R2v3 certified facility at 3644
+                Value recovery from our R2v3-certified facility at 3644
                 Burnette Road, Suwanee, GA, with{" "}
                 <Link
                   href="/services/free-it-equipment-pickup"
@@ -536,7 +537,8 @@ export default function ItAssetValueRecovery() {
                 >
                   free business pickup
                 </Link>{" "}
-                across Georgia and the Southeast.
+                across Georgia. Free for qualifying business pickups; minimums
+                vary by location.
               </ServiceAreaCallout>
             </div>
             <div className="text-center">

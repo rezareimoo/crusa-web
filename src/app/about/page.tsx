@@ -2,18 +2,18 @@ import AboutPageContent from "./AboutPageContent";
 import type { Metadata } from "next";
 
 const ABOUT_DESCRIPTION =
-  "R2v3 and ISO certified IT recycling and data destruction since 2004. Suwanee, GA facility serving Atlanta and all of Georgia with free business pickup.";
+  "R2v3- and ISO-certified IT recycling and data destruction since 2004. Suwanee, GA facility serving Atlanta and all of Georgia with free business pickup.";
 
 export const metadata: Metadata = {
   title:
-    "About Computer Recyclers USA | R2 Certified IT Recycling Georgia Since 2004",
+    "About Computer Recyclers USA | R2v3-Certified IT Recycling Georgia Since 2004",
   description: ABOUT_DESCRIPTION,
   alternates: {
     canonical: "https://www.crusallc.com/about",
   },
   openGraph: {
     title:
-      "About Computer Recyclers USA | R2 Certified IT Recycling Georgia Since 2004",
+      "About Computer Recyclers USA | R2v3-Certified IT Recycling Georgia Since 2004",
     description: ABOUT_DESCRIPTION,
     url: "https://www.crusallc.com/about",
     siteName: "Computer Recyclers USA",
@@ -24,14 +24,14 @@ export const metadata: Metadata = {
         url: "https://www.crusallc.com/logo.png",
         width: 1200,
         height: 630,
-        alt: "Computer Recyclers USA - R2 Certified Electronics Recycling",
+        alt: "Computer Recyclers USA - R2v3-Certified Electronics Recycling",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     title:
-      "About Computer Recyclers USA | R2 Certified IT Recycling Georgia Since 2004",
+      "About Computer Recyclers USA | R2v3-Certified IT Recycling Georgia Since 2004",
     description: ABOUT_DESCRIPTION,
     images: ["https://www.crusallc.com/logo.png"],
   },
@@ -62,7 +62,7 @@ export default function About() {
             url: "https://www.crusallc.com/about",
             name: "About Computer Recyclers USA",
             description:
-              "Learn about Computer Recyclers USA, Georgia's leading R2 certified electronics recycling and data destruction company with over 20 years of experience.",
+              "Learn about Computer Recyclers USA, an R2v3-certified electronics recycling and data destruction company serving Georgia businesses since 2004.",
             breadcrumb: {
               "@type": "BreadcrumbList",
               itemListElement: [
@@ -88,7 +88,7 @@ export default function About() {
               url: "https://www.crusallc.com",
               logo: "https://www.crusallc.com/logo.png",
               description:
-                "Georgia's premier R2 v3 certified responsible electronics recycling and data destruction company, serving businesses throughout the region since 2004.",
+                "R2v3-certified responsible electronics recycling and data destruction company serving Georgia businesses since 2004.",
               foundingDate: "2004",
               foundingLocation: {
                 "@type": "Place",
@@ -111,10 +111,6 @@ export default function About() {
                     { "@type": "City", name: "Macon" },
                     { "@type": "City", name: "Suwanee" },
                   ],
-                },
-                {
-                  "@type": "AdministrativeArea",
-                  name: "Southeast United States",
                 },
               ],
               address: {
@@ -141,7 +137,7 @@ export default function About() {
                 {
                   "@type": "EducationalOccupationalCredential",
                   credentialCategory: "certification",
-                  name: "R2 v3 Certification",
+                  name: "R2v3 Certification",
                   description:
                     "Responsible Recycling certification for electronics recyclers",
                 },
@@ -175,7 +171,7 @@ export default function About() {
                 "Hard drive shredding",
                 "Secure data wiping",
                 "Environmental compliance",
-                "R2 certification standards",
+                "R2v3 certification standards",
               ],
             },
           }),

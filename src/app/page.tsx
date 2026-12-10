@@ -33,7 +33,8 @@ export default function Home() {
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
               R2v3-certified ITAD for Georgia businesses — certified data
               destruction, logical data sanitization, and value recovery on
-              retired IT assets. Free pickup statewide.
+              retired IT assets. Free pickup statewide. Free for qualifying
+              business pickups; minimums vary by location.
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -60,7 +61,7 @@ export default function Home() {
               >
                 <Image
                   src="/r2v3.jpg"
-                  alt="R2 certification"
+                  alt="R2v3 certification"
                   width={100}
                   height={50}
                   className="animate-pulse-gentle h-[50px] w-auto sm:h-[60px] object-contain"
@@ -68,7 +69,7 @@ export default function Home() {
               </Link>
               <div>
                 <div className="text-base sm:text-lg font-bold text-primary-green">
-                  R2v3 Certified Data Destruction
+                  R2v3-Certified Data Destruction
                 </div>
                 <div className="text-xs sm:text-sm text-gray-600">
                   Secure • Compliant • Reliable
@@ -133,8 +134,8 @@ export default function Home() {
                 Data Destruction & Sanitization
               </h3>
               <p className="text-gray-600 mb-6 group-hover:text-gray-700 transition-colors">
-                NIST 800-88 physical shredding or logical sanitization under
-                R2v3 Appendix B—choose the path that fits your media and reuse
+                NIST SP 800-88 Rev. 2 physical shredding or logical
+                sanitization under R2v3 Appendix B—choose the path that fits your media and reuse
                 goals.
               </p>
               <div className="flex items-center text-primary-green font-semibold group-hover:text-primary-green-dark transition-colors">
@@ -269,7 +270,7 @@ export default function Home() {
               <p className="text-gray-600 mb-6 group-hover:text-gray-700 transition-colors">
                 Complimentary pickup for businesses and corporate organizations
                 throughout Georgia, regardless of condition. Convenient scheduling
-                aligned with your operations.
+                aligned with your operations. Free for qualifying business pickups; minimums vary by location.
               </p>
               <div className="flex items-center text-primary-green font-semibold group-hover:text-primary-green-dark transition-colors">
                 Learn More
@@ -314,7 +315,7 @@ export default function Home() {
               <p className="text-gray-600 mb-6 group-hover:text-gray-700 transition-colors">
                 Environmentally responsible recycling of electronic equipment
                 with documented downstream tracking and zero landfill for
-                hazardous material.
+                hazardous materials.
               </p>
               <div className="flex items-center text-primary-green font-semibold group-hover:text-primary-green-dark transition-colors">
                 Learn More
@@ -346,7 +347,7 @@ export default function Home() {
                 Why Choose Computer Recyclers USA?
               </h2>
               <p className="text-lg sm:text-xl text-gray-600 mb-4 sm:mb-6 px-2 sm:px-0">
-                Serving Georgia and Southeast businesses with reliable data
+                Serving Georgia businesses with reliable data
                 destruction, responsible electronics recycling, and IT Asset
                 Disposition (ITAD) services.
               </p>
@@ -378,7 +379,7 @@ export default function Home() {
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                      R2v3 Certified Facility
+                      R2v3-Certified Facility
                     </h3>
                     <p className="text-gray-600">
                       Our facility meets the highest industry standards for
@@ -406,9 +407,10 @@ export default function Home() {
                       Comprehensive Compliance
                     </h3>
                     <p className="text-gray-600">
-                      Documented chain of custody and NIST 800-88 sanitization
-                      supporting HIPAA, SOX, GLBA, and FACTA requirements.
-                      Serialized certificate of destruction on every device.
+                      Documented chain of custody and NIST SP 800-88 Rev. 2
+                      sanitization supporting HIPAA, SOX, GLBA, and FACTA
+                      requirements. Serialized certificate of destruction for
+                      every data-bearing device.
                     </p>
                   </div>
                 </div>
@@ -445,7 +447,7 @@ export default function Home() {
                 <h3 className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-center lg:text-left">
                   Our Certifications
                 </h3>
-                <div className="grid grid-cols-2 gap-4 sm:gap-6">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
                   <div className="text-center">
                     <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-3">
                       <span className="text-2xl font-bold text-primary-green">
@@ -471,14 +473,6 @@ export default function Home() {
                     <div className="font-semibold leading-tight">
                       R2v3 Appendix B — Data Sanitization
                     </div>
-                  </div>
-                  <div className="text-center">
-                    <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-3">
-                      <span className="text-xl font-bold text-primary-green">
-                        NIST
-                      </span>
-                    </div>
-                    <div className="font-semibold">NIST 800-88</div>
                   </div>
                 </div>
               </div>

@@ -18,7 +18,7 @@ export default function GeorgiaServiceArea() {
     url: "https://www.crusallc.com/service-area/georgia",
     name: "Electronics Recycling & Data Destruction Services in Georgia",
     description:
-      "Statewide electronics recycling and data destruction for Georgia businesses. R2 certified, compliance-focused. Serving Atlanta metro, North, Central, and South Georgia.",
+      "Statewide electronics recycling and data destruction for Georgia businesses. R2v3-certified, compliance-focused. Serving Atlanta metro, North, Central, and South Georgia.",
     isPartOf: {
       "@type": "WebSite",
       name: "Computer Recyclers USA",
@@ -70,7 +70,7 @@ export default function GeorgiaServiceArea() {
         name: "Do you offer electronics recycling and data destruction across all of Georgia?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. We provide data destruction and sanitization, free IT equipment pickup, and responsible electronics recycling statewide in Georgia, including Atlanta metro, North Georgia, Central Georgia, and South Georgia. No city or county is excluded from our service area.",
+          text: "Yes. We provide data destruction and sanitization, free IT equipment pickup, and responsible electronics recycling statewide in Georgia, including Atlanta metro, North Georgia, Central Georgia, and South Georgia. No city or county is excluded from our service area. Free for qualifying business pickups; minimums vary by location.",
         },
       },
       {
@@ -86,7 +86,7 @@ export default function GeorgiaServiceArea() {
         name: "Are your data destruction and recycling practices compliant with industry standards?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Our processes align with HIPAA, FACTA, and NIST 800-88 guidelines where applicable. We provide certificates of destruction and audit reporting. Our facility is R2 v3 certified. For full certification details, see our certificates page.",
+          text: "Yes. Our processes align with HIPAA, SOX, GLBA, and FACTA requirements and NIST SP 800-88 Rev. 2 guidelines where applicable. We provide a serialized certificate of destruction for every data-bearing device and an audit report for each pickup. Our facility holds R2v3 certification. For full certification details, see our certificates page.",
         },
       },
       {
@@ -94,7 +94,7 @@ export default function GeorgiaServiceArea() {
         name: "Is pickup available for businesses outside the Atlanta area?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Free IT equipment pickup is available statewide in Georgia. We schedule pickups across all regions; contact us or submit a pickup request to arrange service at your location.",
+          text: "Yes. Free IT equipment pickup is available statewide in Georgia. Free for qualifying business pickups; minimums vary by location. We schedule pickups across all regions; contact us or submit a pickup request to arrange service at your location.",
         },
       },
     ],
@@ -115,7 +115,7 @@ export default function GeorgiaServiceArea() {
               Electronics Recycling & Data Destruction Services in Georgia
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
-              Statewide service for Georgia-based businesses. R2 certified
+              Statewide service for Georgia-based businesses. R2v3-certified
               facility, compliance-focused processes, and consistent coverage
               from Atlanta metro through North, Central, and South Georgia.
             </p>
@@ -187,7 +187,7 @@ export default function GeorgiaServiceArea() {
           <div className="bg-gray-50 rounded-2xl p-8">
             <h3 className="font-bold text-lg text-gray-900 mb-4">Common asset types we handle</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-2">
-              {["Desktops, laptops, servers", "Storage devices and networking equipment", "Monitors, printers, and peripherals", "End-of-life or surplus IT and electronics"].map((item) => (
+              {["Desktops, laptops, servers", "Storage devices and networking equipment", "Monitors, printers, phones, and peripherals", "End-of-life or surplus IT and electronics"].map((item) => (
                 <div key={item} className="flex items-start space-x-3">
                   <div className="w-5 h-5 bg-surface-tint rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
                     <svg className="w-3 h-3 text-primary-green" fill="currentColor" viewBox="0 0 20 20">
@@ -232,7 +232,7 @@ export default function GeorgiaServiceArea() {
                 Data destruction & sanitization
               </h3>
               <p className="text-gray-600 mb-6">
-                NIST 800-88 physical shredding or logical sanitization under R2v3 Appendix B. Certificates and audit reports. Available statewide.
+                NIST SP 800-88 Rev. 2 physical shredding or logical sanitization under R2v3 Appendix B. Serialized certificate of destruction for every data-bearing device and an audit report per pickup. Available statewide.
               </p>
               <span className="inline-flex items-center text-primary-green-darker font-semibold group-hover:translate-x-1 transition-transform">
                 Learn more
@@ -301,7 +301,7 @@ export default function GeorgiaServiceArea() {
                 Free IT equipment pickup
               </h3>
               <p className="text-gray-600 mb-6">
-                Complimentary B2B pickup for businesses and corporate organizations throughout Georgia. Minimum volume varies by location—contact us to confirm. Processed at our R2 facility.
+                Complimentary B2B pickup for businesses and corporate organizations throughout Georgia. Free for qualifying business pickups; minimums vary by location. Processed at our R2v3-certified facility.
               </p>
               <span className="inline-flex items-center text-primary-green-darker font-semibold group-hover:translate-x-1 transition-transform">
                 Learn more
@@ -324,7 +324,7 @@ export default function GeorgiaServiceArea() {
                 Responsible electronics recycling
               </h3>
               <p className="text-gray-600 mb-6">
-                R2 v3 certified facility. Maximized reuse and material recovery; no landfill. Reporting available for sustainability tracking.
+                R2v3-certified facility. Maximized reuse and material recovery, with zero landfill for hazardous materials.
               </p>
               <span className="inline-flex items-center text-primary-green-darker font-semibold group-hover:translate-x-1 transition-transform">
                 Learn more
@@ -356,8 +356,8 @@ export default function GeorgiaServiceArea() {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.031 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                 </svg>
               </div>
-              <h3 className="font-bold text-gray-900 mb-2">HIPAA, FACTA, NIST 800-88</h3>
-              <p className="text-gray-600 text-sm">We address requirements relevant to health and consumer information and follow NIST 800-88 guidelines for media sanitization.</p>
+              <h3 className="font-bold text-gray-900 mb-2">HIPAA, SOX, GLBA, FACTA, NIST 800-88</h3>
+              <p className="text-gray-600 text-sm">Our processes align with HIPAA, SOX, GLBA, and FACTA requirements and follow NIST SP 800-88 Rev. 2 guidelines for media sanitization.</p>
             </div>
             <div className="bg-gray-50 p-6 rounded-xl border border-gray-100">
               <div className="w-12 h-12 bg-surface-tint rounded-lg flex items-center justify-center mb-4">
@@ -366,7 +366,7 @@ export default function GeorgiaServiceArea() {
                 </svg>
               </div>
               <h3 className="font-bold text-gray-900 mb-2">Audit reporting</h3>
-              <p className="text-gray-600 text-sm">Certificates of destruction and audit reports typically delivered within 5–10 business days from pickup.</p>
+              <p className="text-gray-600 text-sm">A serialized certificate of destruction for every data-bearing device and an audit report for each pickup, typically delivered within 5–10 business days from pickup.</p>
             </div>
             <div className="bg-gray-50 p-6 rounded-xl border border-gray-100">
               <div className="w-12 h-12 bg-surface-tint rounded-lg flex items-center justify-center mb-4">
@@ -375,12 +375,12 @@ export default function GeorgiaServiceArea() {
                 </svg>
               </div>
               <h3 className="font-bold text-gray-900 mb-2">Certificates of destruction</h3>
-              <p className="text-gray-600 text-sm">Documentation includes certificates with serial numbers and destruction method for due diligence.</p>
+              <p className="text-gray-600 text-sm">A serialized certificate of destruction for every data-bearing device, with serial numbers and destruction method for due diligence.</p>
             </div>
           </div>
 
           <p className="text-lg text-gray-600 text-center">
-            For facility and program certifications—R2 v3, ISO 14001, ISO 9001, ISO 45001—see our{" "}
+            For facility and program certifications—R2v3, ISO 14001, ISO 9001, ISO 45001—see our{" "}
             <Link href="/certificates" className="text-primary-green-darker hover:text-primary-green-dark font-bold">
               certificates
             </Link>{" "}
@@ -438,7 +438,7 @@ export default function GeorgiaServiceArea() {
           </div>
 
           <p className="text-lg text-gray-600 text-center max-w-2xl mx-auto">
-            Data destruction and sanitization, free pickup, and recycling are available wherever your business or facilities are located. Outside the metro area, we coordinate scheduling and routing so service remains practical and efficient.
+            Data destruction and sanitization, free pickup, and recycling are available wherever your business or facilities are located in Georgia. Free for qualifying business pickups; minimums vary by location. Outside the metro area, we coordinate scheduling and routing so service remains practical and efficient. Outside Georgia? Contact us about service elsewhere in the Southeast.
           </p>
         </div>
       </section>

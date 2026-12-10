@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Certified Data Destruction & Sanitization in Georgia",
     description:
-      "Choose NIST 800-88 physical destruction or logical sanitization. R2v3 Appendix B certified for both. Serving Georgia and the Southeast.",
+      "Choose NIST 800-88 physical destruction or logical sanitization. R2v3 Appendix B certified for both. Serving Georgia.",
     url: "https://www.crusallc.com/services/data-destruction",
     siteName: "Computer Recyclers USA",
     locale: "en_US",

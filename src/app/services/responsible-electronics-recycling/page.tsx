@@ -17,7 +17,7 @@ export default function ResponsibleElectronicsRecycling() {
     "@type": "Service",
     name: "Responsible Electronics Recycling Services",
     description:
-      "R2 v3 certified electronics recycling in Georgia. Zero landfill guarantee, documented downstream tracking, detailed environmental impact reporting.",
+      "R2v3-certified electronics recycling in Georgia. Zero landfill for hazardous materials and documented downstream tracking.",
     provider: {
       "@id": "https://www.crusallc.com/#organization",
     },
@@ -29,7 +29,7 @@ export default function ResponsibleElectronicsRecycling() {
     offers: {
       "@type": "Offer",
       description:
-        "Environmentally responsible electronics recycling with zero landfill guarantee",
+        "Environmentally responsible electronics recycling with zero landfill for hazardous materials",
     },
   };
 
@@ -76,9 +76,9 @@ export default function ResponsibleElectronicsRecycling() {
               Georgia
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-6 sm:mb-8 px-2">
-              R2 v3 certified electronics recycling with zero landfill
-              guarantee and 95%+ material recovery throughout Georgia and
-              Southeast States.
+              R2v3-certified electronics recycling with zero landfill for
+              hazardous materials and 95%+ material recovery throughout
+              Georgia.
             </p>
             <div className="flex justify-center px-4">
               <button
@@ -101,27 +101,20 @@ export default function ResponsibleElectronicsRecycling() {
                 Leading the Way in Environmental Responsibility
               </h2>
               <p className="text-lg text-gray-600 mb-8">
-                Our R2 v3 certified facility ensures environmentally
+                Our R2v3-certified facility ensures environmentally
                 responsible recycling of all electronic equipment using
                 industry-leading processes that minimize environmental impact
-                while maximizing material recovery throughout Georgia and
-                Southeast States.
+                while maximizing material recovery throughout Georgia.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
-                <div className="bg-gray-50 p-6 rounded-lg">
-                  <h3 className="font-bold text-lg text-gray-900 mb-2">
-                    Zero Landfill Guarantee
-                  </h3>
-                  <p className="text-gray-600">100% diversion from landfills</p>
-                </div>
                 <div className="bg-gray-50 p-6 rounded-lg">
                   <h3 className="font-bold text-lg text-gray-900 mb-2">
                     Downstream Tracking
                   </h3>
                   <p className="text-gray-600">
                     Documented downstream tracking and zero landfill for
-                    hazardous material
+                    hazardous materials
                   </p>
                 </div>
                 <div className="bg-gray-50 p-6 rounded-lg">
@@ -130,9 +123,9 @@ export default function ResponsibleElectronicsRecycling() {
                   </h3>
                   <p className="text-gray-600">Maximum resource conservation</p>
                 </div>
-                <div className="bg-gray-50 p-6 rounded-lg">
+                <div className="bg-gray-50 p-6 rounded-lg sm:col-span-2">
                   <h3 className="font-bold text-lg text-gray-900 mb-2">
-                    R2 v3 Certified
+                    R2v3 Certified
                   </h3>
                   <p className="text-gray-600">Highest industry standards</p>
                 </div>
@@ -142,7 +135,7 @@ export default function ResponsibleElectronicsRecycling() {
             <div className="relative hidden md:block">
               <Image
                 src="/upscale-c-2.svg"
-                alt="R2 certified electronics recycling facility in Suwanee GA"
+                alt="R2v3-certified electronics recycling facility in Suwanee GA"
                 width={600}
                 height={600}
                 className="w-full h-auto"
@@ -156,7 +149,7 @@ export default function ResponsibleElectronicsRecycling() {
             <h2 className="text-3xl font-bold mb-8 text-center text-gray-900">
               Your Environmental Impact
             </h2>
-            <div className="grid md:grid-cols-3 gap-8 text-center">
+            <div className="grid md:grid-cols-2 gap-8 text-center">
               <div className="bg-white rounded-xl p-6 shadow-lg border-2 border-primary-green">
                 <div className="text-4xl font-bold text-primary-green mb-2">
                   95%+
@@ -171,18 +164,6 @@ export default function ResponsibleElectronicsRecycling() {
               </div>
               <div className="bg-white rounded-xl p-6 shadow-lg border-2 border-primary-green">
                 <div className="text-4xl font-bold text-primary-green mb-2">
-                  0
-                </div>
-                <div className="text-lg font-semibold text-gray-900 mb-2">
-                  Landfill Waste
-                </div>
-                <p className="text-gray-600">
-                  Absolutely nothing goes to landfills - everything is reused or
-                  recycled
-                </p>
-              </div>
-              <div className="bg-white rounded-xl p-6 shadow-lg border-2 border-primary-green">
-                <div className="text-4xl font-bold text-primary-green mb-2">
                   100%
                 </div>
                 <div className="text-lg font-semibold text-gray-900 mb-2">
@@ -190,7 +171,7 @@ export default function ResponsibleElectronicsRecycling() {
                 </div>
                 <p className="text-gray-600">
                   Documented downstream tracking and zero landfill for hazardous
-                  material
+                  materials
                 </p>
               </div>
             </div>
@@ -456,11 +437,11 @@ export default function ResponsibleElectronicsRecycling() {
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                      Impact Reporting
+                      Certificates & Audit Reports
                     </h3>
                     <p className="text-gray-600">
-                      Comprehensive reports show exactly how your equipment was
-                      processed and its environmental benefit
+                      A serialized certificate of destruction for every
+                      data-bearing device and an audit report for each pickup
                     </p>
                   </div>
                 </div>

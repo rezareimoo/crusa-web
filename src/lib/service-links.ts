@@ -42,7 +42,7 @@ export const serviceNavLinks: ServiceLink[] = [
   {
     name: "Responsible Electronics Recycling",
     href: "/services/responsible-electronics-recycling",
-    description: "R2 v3 certified environmental recycling",
+    description: "R2v3-certified environmental recycling",
   },
 ];
 

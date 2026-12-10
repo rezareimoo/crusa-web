@@ -22,7 +22,7 @@ const processSteps = [
   {
     title: "Pickup & Transport",
     description:
-      "Equipment is picked up and transported to our R2v3 certified facility in Suwanee, GA.",
+      "Equipment is picked up and transported to our R2v3-certified facility in Suwanee, GA.",
   },
   {
     title: "Full Asset Testing",
@@ -74,7 +74,7 @@ const faqs = [
   {
     question: "Where are you located relative to Atlanta's data centers?",
     answer:
-      "Our R2v3 certified facility is at 3644 Burnette Road in Suwanee, GA, the same city as the QTS Suwanee data center campus and within the metro Atlanta data center market. Being local keeps transport short and logistics simple for data centers across Gwinnett County and metro Atlanta.",
+      "Our R2v3-certified facility is at 3644 Burnette Road in Suwanee, GA, the same city as the QTS Suwanee data center campus and within the metro Atlanta data center market. Being local keeps transport short and logistics simple for data centers across Gwinnett County and metro Atlanta.",
   },
 ];
 
@@ -213,7 +213,7 @@ export default function DataCenterDecommissioning() {
                 Local to Georgia&apos;s Data Center Corridor
               </h2>
               <p className="text-lg text-gray-600 mb-4">
-                Our R2v3 certified facility is in Suwanee, GA, the same city as
+                Our R2v3-certified facility is in Suwanee, GA, the same city as
                 the QTS Suwanee data center campus and part of the metro Atlanta
                 data center market. When you decommission a data center, server
                 room, or colocation cage in Gwinnett County or metro Atlanta,
@@ -318,7 +318,7 @@ export default function DataCenterDecommissioning() {
               <div>
                 <h3 className="text-xl font-bold mb-3 text-brand-lime">Physical Shredding</h3>
                 <p className="text-ink-inverse-muted">
-                  When your policy requires the NIST 800-88 Destroy outcome,
+                  When your policy requires the NIST SP 800-88 Rev. 2 Destroy outcome,
                   hard drives, SSDs, and other media are shredded at our
                   Suwanee facility, with each destroyed drive recorded by serial
                   number. Onsite{" "}
@@ -381,7 +381,7 @@ export default function DataCenterDecommissioning() {
               <ul className="space-y-3">
                 {[
                   "Serialized asset audit and testing report",
-                  "Certificate of destruction for every drive, with sanitization or shredding method",
+                  "Serialized certificate of destruction for every data-bearing device, with sanitization or shredding method",
                   "Certificate of recycling for equipment that is not remarketed",
                 ].map((item) => (
                   <li key={item} className="flex items-start space-x-3">
@@ -447,7 +447,7 @@ export default function DataCenterDecommissioning() {
           <div className="mb-16">
             <div className="text-center mb-8">
               <h2 className="text-3xl font-bold text-gray-900 mb-6 sm:mb-8">
-                Decommissioning Across Georgia and the Southeast
+                Decommissioning Across Georgia
               </h2>
               <ServiceAreaCallout>
                 Based at 3644 Burnette Road, Suwanee, GA, with{" "}
@@ -457,7 +457,7 @@ export default function DataCenterDecommissioning() {
                 >
                   business pickup
                 </Link>{" "}
-                across Georgia and the Southeast. Tell us your timeline and
+                across Georgia. Tell us your timeline and
                 asset count, and we will plan the project with you.
               </ServiceAreaCallout>
             </div>

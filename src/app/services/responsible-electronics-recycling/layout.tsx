@@ -3,13 +3,13 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Recycle Electronics & E-Waste Georgia | Computer Recyclers USA",
   description:
-    "Recycle electronics and e-waste responsibly in Georgia. R2 certified facility, zero landfill, free pickup. Serving Atlanta metro & Southeast.",
+    "Recycle electronics and e-waste responsibly in Georgia. R2v3-certified facility, zero landfill for hazardous materials, free pickup. Serving Atlanta metro and all of Georgia.",
   alternates: {
     canonical: "https://www.crusallc.com/services/responsible-electronics-recycling",
   },
   openGraph: {
     title: "Recycle Electronics & E-Waste Georgia",
-    description: "Recycle electronics and e-waste responsibly in Georgia. R2 certified facility, zero landfill guarantee, free pickup throughout Georgia.",
+    description: "Recycle electronics and e-waste responsibly in Georgia. R2v3-certified facility, zero landfill for hazardous materials, free pickup throughout Georgia.",
     url: "https://www.crusallc.com/services/responsible-electronics-recycling",
     siteName: "Computer Recyclers USA",
     locale: "en_US",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Recycle Electronics & E-Waste Georgia",
-    description: "Recycle electronics and e-waste responsibly. R2 certified, zero landfill guarantee throughout Georgia.",
+    description: "Recycle electronics and e-waste responsibly. R2v3-certified, zero landfill for hazardous materials, throughout Georgia.",
     images: ["https://www.crusallc.com/logo.png"],
   },
   robots: {

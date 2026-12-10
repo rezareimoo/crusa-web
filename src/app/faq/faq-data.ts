@@ -19,12 +19,12 @@ export const faqSections: FaqSection[] = [
       {
         question: "Is my data actually destroyed, or just deleted?",
         answer:
-          'Deletion or reformatting leaves recoverable data on drives. We offer both physical destruction (for example, shredding or crushing media so it cannot be reused) and logical sanitization that follows NIST SP 800-88 guidelines for clearing and purging. That means data is not merely "deleted" in a superficial sense. Depending on your media type, compliance needs, and witness requirements, we can use one approach or both.',
+          'Deletion or reformatting leaves recoverable data on drives. We offer both physical destruction (for example, shredding or crushing media so it cannot be reused) and logical sanitization that follows NIST SP 800-88 Rev. 2 guidelines for clearing and purging. That means data is not merely "deleted" in a superficial sense. Depending on your media type, compliance needs, and witness requirements, we can use one approach or both.',
       },
       {
         question: "What NIST standard do you follow for data destruction?",
         answer:
-          "We follow NIST Special Publication 800-88 (Rev. 1) for media sanitization. That covers appropriate methods for clearing, purging, and destructive techniques, and it aligns with widely accepted federal guidance for protecting controlled unclassified and sensitive information.",
+          "We follow NIST SP 800-88 Rev. 2 for media sanitization. That covers appropriate methods for clearing, purging, and destructive techniques, and it aligns with widely accepted federal guidance for protecting controlled unclassified and sensitive information.",
       },
       {
         question:
@@ -40,7 +40,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "How do I schedule a free pickup?",
         answer:
-          "Free pickup is available for businesses and corporate organizations. Individuals may drop off equipment at our Suwanee facility, 3644 Burnette Road, Mon–Fri 9:30AM–4:30PM EST. To schedule a business pickup, call 770-840-0805 or use the Schedule Pickup button on this site. We will confirm details, coordinate a window that works for your location, and walk through next steps with you directly.",
+          "Free pickup is available for businesses and corporate organizations. Free for qualifying business pickups; minimums vary by location. Individuals may drop off equipment at our Suwanee facility, 3644 Burnette Road, Mon-Fri 9:30AM-4:30PM ET. To schedule a business pickup, call 770-840-0805 or use the Schedule Pickup button on this site. We will confirm details, coordinate a window that works for your location, and walk through next steps with you directly.",
       },
       {
         question:
@@ -56,12 +56,12 @@ export const faqSections: FaqSection[] = [
       {
         question: "How long does the pickup process take?",
         answer:
-          "Typical turnaround is about five to ten business days from pickup through to your audit report and certificate of destruction (COD). Timing can vary with volume and service type. When you schedule, we will give you a clear timeline.",
+          "Typical turnaround is about five to ten business days from pickup through to your audit report and a serialized certificate of destruction (COD) for every data-bearing device. Timing can vary with volume and service type. When you schedule, we will give you a clear timeline.",
       },
       {
         question: "Can individuals drop off equipment without scheduling pickup?",
         answer:
-          "Yes. Individuals may drop off IT and electronic equipment at our R2 certified Suwanee facility, 3644 Burnette Road, Suwanee, GA 30024, during business hours (Mon–Fri 9:30AM–4:30PM EST). Complimentary pickup at your location remains available for businesses and corporate organizations.",
+          "Yes. Individuals may drop off IT and electronic equipment at our R2v3-certified Suwanee facility, 3644 Burnette Road, Suwanee, GA 30024, during business hours (Mon-Fri 9:30AM-4:30PM ET). Complimentary pickup at your location remains available for businesses and corporate organizations. Free for qualifying business pickups; minimums vary by location.",
       },
     ],
   },
@@ -71,7 +71,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Do you serve businesses outside of Atlanta?",
         answer:
-          "Yes. We proudly serve Georgia businesses statewide, not only in Atlanta. Free IT equipment pickup, data destruction and sanitization, and recycling are available wherever your locations are in Georgia.",
+          "Yes. We proudly serve Georgia businesses statewide, not only in Atlanta. Free IT equipment pickup, data destruction and sanitization, and recycling are available wherever your locations are in Georgia. Free for qualifying business pickups; minimums vary by location.",
       },
       {
         question: "Which cities and states do you cover?",
@@ -91,7 +91,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "What types of equipment do you accept?",
         answer:
-          "We accept a wide range of IT and electronic equipment, including computers, laptops, monitors, printers, phones, peripherals, and other electronic devices. That matches how we describe our services elsewhere on this site.",
+          "We accept a wide range of IT and electronic equipment, including desktops and laptops, servers, storage devices, networking equipment (switches, routers, and rack equipment), monitors, printers, phones, peripherals, and other end-of-life or surplus IT and electronics. That matches how we describe our services elsewhere on this site.",
       },
       {
         question: "Do you accept servers and networking equipment?",
@@ -106,7 +106,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Do you accept TVs and what are the recycling fees?",
         answer:
-          "Yes, we accept televisions for recycling. A $25 fee applies to TVs under 65 inches. TVs 65 inches and larger are $45. Any CRT television carries a $150 recycling fee. Contact us if you have questions about drop-off or volume.",
+          "Yes, we accept televisions for recycling. For individual drop-off, a $25 fee applies to TVs under 65 inches, TVs 65 inches and larger are $45, and any CRT television carries a $150 recycling fee. Business TVs are quoted case by case; contact us.",
       },
     ],
   },
@@ -131,7 +131,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Can you provide documentation for our compliance audit?",
         answer:
-          "Yes. We provide documentation suited to vendor due diligence and audit support. That includes certificates of destruction with serial tracking where applicable, and reporting that aligns with expectations under HIPAA and FACTA as well as sanitization practices described by NIST where they apply. Your compliance team should map deliverables to your specific obligations.",
+          "Yes. We provide documentation suited to vendor due diligence and audit support. That includes a serialized certificate of destruction for every data-bearing device, an audit report for each pickup, and reporting that aligns with expectations under HIPAA, SOX, GLBA, and FACTA as well as sanitization practices described by NIST SP 800-88 Rev. 2 where they apply. Your compliance team should map deliverables to your specific obligations.",
       },
       {
         question:
