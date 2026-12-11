@@ -94,7 +94,6 @@ export default function About() {
                 "@type": "Place",
                 address: {
                   "@type": "PostalAddress",
-                  addressLocality: "Georgia",
                   addressRegion: "GA",
                   addressCountry: "US",
                 },
@@ -120,11 +119,6 @@ export default function About() {
                 addressRegion: "GA",
                 postalCode: "30024",
                 addressCountry: "US",
-              },
-              geo: {
-                "@type": "GeoCoordinates",
-                latitude: "34.0515",
-                longitude: "-84.0713",
               },
               telephone: "+1-770-840-0805",
               email: "info@crusallc.com",
