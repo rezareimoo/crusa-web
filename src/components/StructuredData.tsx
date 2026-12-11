@@ -38,15 +38,6 @@ export default function StructuredData({ data }: StructuredDataProps) {
       "@type": "State",
       name: "Georgia",
     },
-    serviceArea: {
-      "@type": "GeoCircle",
-      geoMidpoint: {
-        "@type": "GeoCoordinates",
-        latitude: "34.0515",
-        longitude: "-84.0713",
-      },
-      geoRadius: "80467", // 50 miles in meters to cover all of Georgia
-    },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Electronics Recycling Services",
@@ -100,12 +91,6 @@ export default function StructuredData({ data }: StructuredDataProps) {
         },
       ],
     },
-    certification: [
-      "R2v3 Certified",
-      "ISO 14001:2015 Environmental Management",
-      "ISO 9001:2015 Quality Management",
-      "ISO 45001:2018 Occupational Health and Safety",
-    ],
     sameAs: ["https://www.linkedin.com/company/computer-recyclers-usa-llc"],
   };
 

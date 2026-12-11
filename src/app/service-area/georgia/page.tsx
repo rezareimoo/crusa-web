@@ -28,8 +28,7 @@ export default function GeorgiaServiceArea() {
       "@type": "Service",
       name: "Electronics Recycling & Data Destruction",
       provider: {
-        "@type": "LocalBusiness",
-        name: "Computer Recyclers USA",
+        "@id": "https://www.crusallc.com/#organization",
       },
       areaServed: {
         "@type": "State",
